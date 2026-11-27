@@ -1,0 +1,44 @@
+# Clúster Spark Standalone: 1 master + 2 workers + 1 contenedor cliente (donde lanzas los jobs)
+x-spark: &spark
+  build: .
+  image: iberian-spark:1.0
+  volumes:
+    - ./data:/data          # los datos y el lakehouse se comparten entre todos los contenedores
+    - ./jobs:/app/jobs
+    - ./fabric:/app/fabric  # para generar el notebook de Fabric desde el contenedor
+  environment: &env
+    BASE_PATH: /data
+    TABLE_FORMAT: delta
+    SPARK_MASTER: spark://spark-master:7077
+    SPARK_DRIVER_HOST: spark-client      # los executors se conectan de vuelta al driver (contenedor client)
+    DELTA_JARS_PRESENT: "1"              # las jars de Delta ya están en la imagen
+    PYTHONPATH: /app/jobs
+
+services:
+  spark-master:
+    <<: *spark
+    container_name: spark-master
+    command: bash -c "$$SPARK_HOME/sbin/start-master.sh -h spark-master && tail -f /dev/null"
+    ports: ["8080:8080", "7077:7077"]      # 8080 = UI del master
+
+  spark-worker-1:
+    <<: *spark
+    container_name: spark-worker-1
+    command: bash -c "$$SPARK_HOME/sbin/start-worker.sh spark://spark-master:7077 -c 2 -m 1g && tail -f /dev/null"
+    depends_on: [spark-master]
+    ports: ["8081:8081"]
+
+  spark-worker-2:
+    <<: *spark
+    container_name: spark-worker-2
+    command: bash -c "$$SPARK_HOME/sbin/start-worker.sh spark://spark-master:7077 -c 2 -m 1g && tail -f /dev/null"
+    depends_on: [spark-master]
+    ports: ["8082:8081"]
+
+  client:                                   # aquí ejecutas: docker compose exec client ...
+    <<: *spark
+    container_name: spark-client
+    command: tail -f /dev/null
+    depends_on: [spark-master, spark-worker-1, spark-worker-2]
+    ports: ["4040:4040"]                    # Spark UI de la aplicación en ejecución
+    # el driver necesita ser alcanzable por los workers: mismo red de compose, nombre = container_name
