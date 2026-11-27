@@ -18,20 +18,20 @@ services:
   spark-master:
     <<: *spark
     container_name: spark-master
-    command: bash -c "$$SPARK_HOME/sbin/start-master.sh -h spark-master && tail -f /dev/null"
+    command: spark-class org.apache.spark.deploy.master.Master --host spark-master
     ports: ["8080:8080", "7077:7077"]      # 8080 = UI del master
 
   spark-worker-1:
     <<: *spark
     container_name: spark-worker-1
-    command: bash -c "$$SPARK_HOME/sbin/start-worker.sh spark://spark-master:7077 -c 2 -m 1g && tail -f /dev/null"
+    command: spark-class org.apache.spark.deploy.worker.Worker spark://spark-master:7077 -c 2 -m 1g
     depends_on: [spark-master]
     ports: ["8081:8081"]
 
   spark-worker-2:
     <<: *spark
     container_name: spark-worker-2
-    command: bash -c "$$SPARK_HOME/sbin/start-worker.sh spark://spark-master:7077 -c 2 -m 1g && tail -f /dev/null"
+    command: spark-class org.apache.spark.deploy.worker.Worker spark://spark-master:7077 -c 2 -m 1g
     depends_on: [spark-master]
     ports: ["8082:8081"]
 
