@@ -5,6 +5,7 @@ x-spark: &spark
   volumes:
     - ./data:/data          # los datos y el lakehouse se comparten entre todos los contenedores
     - ./jobs:/app/jobs
+    - ./scala:/app/scala
     - ./fabric:/app/fabric  # para generar el notebook de Fabric desde el contenedor
   environment: &env
     BASE_PATH: /data
