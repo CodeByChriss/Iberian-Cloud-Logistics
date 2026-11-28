@@ -1,0 +1,1978 @@
+﻿customer_id,full_name,city,segment,age,frequency_orders,monetary_ltv,avg_ticket,last_order_date,customer_on_time_experience_pct,recency_days,rfm_tier
+CUST-0881,Iván Gutiérrez,Barcelona,SIN_SEGMENTO,36,260,35984.29,138.4,2026-11-22,86.67,0,Champion
+CUST-0396,Carmen Vázquez López,Barcelona,BASICO,43,38,7647.53,201.25,2026-10-06,92.11,47,Champion
+CUST-0390,Francisco Gómez Avarro,Zaragoza,VIP,38,77,12716.96,165.16,2026-11-21,85.53,1,Champion
+CUST-1109,Sara Martínez,Málaga,BASICO,49,30,4183.25,139.44,2026-11-22,79.31,0,Champion
+CUST-1795,Paula Rodríguez,Valencia,BASICO,40,811,125940.62,155.29,2026-11-21,86.47,1,Champion
+CUST-0602,Beatriz Torres,Madrid,BASICO,42,6,636.36,106.06,2026-11-20,100.0,2,Regular
+CUST-0382,Sara Alonso,Madrid,SIN_SEGMENTO,51,5,166.1,33.22,2026-11-11,60.0,11,Regular
+CUST-0697,Cristina Ramos Ramírez,Valencia,BASICO,37,13,1577.92,121.38,2026-08-28,76.92,86,Regular
+CUST-1825,Ana Martín,Madrid,VIP,63,7,348.9,49.84,2026-10-31,85.71,22,Regular
+CUST-1679,David Romero,Desconocida,ESTANDAR,56,17,2341.96,137.76,2026-11-05,82.35,17,Champion
+CUST-0755,Mónica Vázquez Romero,Valencia,BASICO,77,8,581.06,72.63,2026-09-04,100.0,79,Regular
+CUST-1860,Inés Fernández Ramírez,Zaragoza,ESTANDAR,29,178,25587.49,143.75,2026-11-22,80.92,0,Champion
+CUST-0673,José Muñoz,Sevilla,BASICO,45,541,87690.2,162.09,2026-11-21,87.1,1,Champion
+CUST-1988,Rubén Lanco,Barcelona,ESTANDAR,46,7,923.47,131.92,2026-11-02,100.0,20,Regular
+CUST-0916,Alejandro Sánchez Alonso,Barcelona,ESTANDAR,28,159,56299.77,354.09,2026-11-21,89.81,1,Champion
+CUST-1938,Nuria Gutiérrez Ramos,Barcelona,ESTANDAR,46,6,878.36,146.39,2026-09-20,100.0,63,Regular
+CUST-0597,Paula Alonso,Valencia,SIN_SEGMENTO,18,468,73549.6,157.16,2026-11-22,85.0,0,Champion
+CUST-1629,Elena Domínguez Navarro,Barcelona,SIN_SEGMENTO,29,61,6887.36,112.91,2026-11-16,91.67,6,Champion
+CUST-1395,Nuria Álvarez Díaz,Valencia,ESTANDAR,54,39,4273.41,109.57,2026-11-14,89.74,8,Champion
+CUST-1221,José Martínez Pérez,Madrid,VIP,37,82,11458.95,139.74,2026-11-16,91.25,6,Champion
+CUST-1181,Sara Ramírez Fernández,Madrid,ESTANDAR,39,10,1409.26,140.93,2026-07-06,70.0,139,At Risk / Churn
+CUST-1168,Daniel Martín Gil,Barcelona,ESTANDAR,38,12,1147.67,95.64,2026-10-03,90.0,50,Regular
+CUST-1549,Sergio Rodríguez Torres,Valencia,ESTANDAR,43,5,1301.88,260.38,2026-10-22,100.0,31,Regular
+CUST-0518,Ana Gil Navarro,Desconocida,ESTANDAR,47,42,6240.02,148.57,2026-10-22,95.24,31,Champion
+CUST-1185,Laura Sánchez Ramírez,Málaga,ESTANDAR,62,26,4404.84,169.42,2026-10-03,92.0,50,Champion
+CUST-1485,Irene Alonso,Sevilla,BASICO,50,7,1048.57,149.8,2026-11-12,100.0,10,Regular
+CUST-1547,Manuel Ortega Martínez,Málaga,BASICO,24,13,968.68,74.51,2026-10-19,92.31,34,Regular
+CUST-1848,Javier Gil Pérez,Bilbao,BASICO,54,34,2731.04,80.32,2026-11-13,85.29,9,Champion
+CUST-0591,Joaquín Martín,Desconocida,ESTANDAR,26,44,4583.69,104.17,2026-11-21,93.02,1,Champion
+CUST-1650,José Fernández,Sevilla,BASICO,48,8,2545.19,318.15,2026-08-18,100.0,96,Loyal High-Value
+CUST-1859,Paula Alonso,Sevilla,ESTANDAR,45,4,682.03,170.51,2026-08-05,100.0,109,Regular
+CUST-1654,Sergio Alonso González,Barcelona,ESTANDAR,53,30,3440.36,114.68,2026-10-31,76.67,22,Champion
+CUST-0897,Adrián Pérez,Barcelona,ESTANDAR,38,25,5011.93,200.48,2026-11-14,80.0,8,Champion
+CUST-0046,Daniel Rodríguez,Barcelona,ESTANDAR,40,4,260.7,65.18,2026-10-22,100.0,31,Regular
+CUST-0655,Inés Díaz,Madrid,BASICO,59,23,3188.83,138.64,2026-10-23,77.27,30,Champion
+CUST-1259,Alejandro Álvarez,Valencia,BASICO,59,15,4280.96,285.4,2026-11-02,93.33,20,Champion
+CUST-0551,Sara López Castro,Zaragoza,ESTANDAR,35,411,58862.49,143.22,2026-11-21,88.06,1,Champion
+CUST-0401,Paula Ramos,Barcelona,ESTANDAR,36,10,830.77,83.08,2026-11-15,90.0,7,Regular
+CUST-0760,Javier Díaz García,Sevilla,ESTANDAR,48,10,1532.7,153.27,2026-09-30,90.0,53,Regular
+CUST-1637,Nuria Castro Romero,Barcelona,SIN_SEGMENTO,55,63,7654.0,121.49,2026-11-18,87.1,4,Champion
+CUST-0812,Sergio Rodríguez,Málaga,SIN_SEGMENTO,30,8,818.0,102.25,2026-10-20,87.5,33,Regular
+CUST-0155,José Alonso,Madrid,BASICO,39,20,4692.29,234.61,2026-11-08,80.0,14,Champion
+CUST-0349,Carlos Castro,Madrid,ESTANDAR,31,2,501.84,250.92,2026-08-24,100.0,90,Regular
+CUST-0042,Joaquín García,Barcelona,BASICO,18,19,2209.79,116.3,2026-11-20,100.0,2,Champion
+CUST-0282,Miguel Gutiérrez Muñoz,Barcelona,ESTANDAR,51,7,331.05,47.29,2026-10-16,100.0,37,Regular
+CUST-1339,Elena Gil Castro,Barcelona,SIN_SEGMENTO,59,5,304.53,60.91,2026-10-27,80.0,26,Regular
+CUST-1592,Raquel Sánchez Sánchez,Madrid,ESTANDAR,51,12,701.82,58.48,2026-11-13,66.67,9,Regular
+CUST-0295,Francisco Ortega Hernández,Barcelona,ESTANDAR,51,26,3127.02,120.27,2026-11-03,84.62,19,Champion
+CUST-0434,Adrián Ruiz Alonso,Valencia,ESTANDAR,72,8,729.41,91.18,2026-11-22,85.71,0,Regular
+CUST-0968,Sergio Martínez Torres,Barcelona,BASICO,40,44,5413.44,123.03,2026-11-14,79.55,8,Champion
+CUST-1836,Nuria Rodríguez Ramírez,Málaga,ESTANDAR,41,28,6280.14,224.29,2026-11-07,92.86,15,Champion
+CUST-0089,Paula Rodríguez Torres,Zaragoza,ESTANDAR,20,15,1095.09,73.01,2026-11-04,86.67,18,Regular
+CUST-0356,Mónica Alonso Moreno,Valencia,BASICO,56,80,12717.46,158.97,2026-11-19,88.46,3,Champion
+CUST-1333,Mónica Martín,Madrid,BASICO,50,10,3446.03,344.6,2026-10-11,90.0,42,Loyal High-Value
+CUST-1980,Rubén Vázquez Alonso,Valencia,SIN_SEGMENTO,37,27,2915.21,107.97,2026-08-19,92.59,95,Loyal High-Value
+CUST-1403,Nuria Gómez Molina,Madrid,ESTANDAR,53,4,1900.47,475.12,2026-07-26,75.0,119,Loyal High-Value
+CUST-0133,Miguel Blanco Alonso,Zaragoza,ESTANDAR,54,103,17150.32,166.51,2026-11-22,89.11,0,Champion
+CUST-1544,Sara Castro Navarro,Valencia,ESTANDAR,30,10,1342.94,134.29,2026-07-09,90.0,136,At Risk / Churn
+CUST-1912,Paula Álvarez Blanco,Palma,BASICO,22,26,2852.62,109.72,2026-11-17,92.31,5,Champion
+CUST-0284,Joaquín Domínguez Jiménez,Barcelona,BASICO,30,14,5731.08,409.36,2026-08-30,92.86,84,Champion
+CUST-1669,Cristina Martín García,Valencia,ESTANDAR,44,17,3761.44,221.26,2026-11-10,70.59,12,Champion
+CUST-1852,Manuel Gutiérrez Vázquez,Madrid,ESTANDAR,44,11,1406.72,127.88,2026-11-20,90.0,2,Regular
+CUST-0719,Alejandro Martín Hernández,Desconocida,SIN_SEGMENTO,50,18,1885.56,104.75,2026-10-29,88.89,24,Champion
+CUST-1540,Marta Ruiz Dominguez,Valladolid,ESTANDAR,41,17,3860.81,227.11,2026-10-11,88.24,42,Champion
+CUST-0075,Pablo Ortega,Valladolid,BASICO,36,23,2070.47,90.02,2026-10-11,72.73,42,Champion
+CUST-0162,Raquel Gutiérrez García,Madrid,ESTANDAR,42,17,3042.49,178.97,2026-11-15,94.12,7,Champion
+CUST-1014,Beatriz Blanco,Barcelona,SIN_SEGMENTO,26,10,1671.98,167.2,2026-09-24,80.0,59,Regular
+CUST-0391,Sergio Domínguez,Madrid,BASICO,45,11,940.91,85.54,2026-11-22,90.91,0,Regular
+CUST-1326,Pablo Gómez Domínguez,Valencia,SIN_SEGMENTO,57,26,3617.83,139.15,2026-09-28,80.0,55,Champion
+CUST-1909,Iván Fernández,Valencia,BASICO,64,13,878.3,67.56,2026-10-31,84.62,22,Regular
+CUST-1757,Marta Vázquez,Madrid,BASICO,43,22,2139.36,97.24,2026-11-03,72.73,19,Champion
+CUST-0197,Sergio Torres Serrano,Madrid,ESTANDAR,50,11,1459.62,132.69,2026-11-08,90.91,14,Regular
+CUST-0671,Inés Molina González,Barcelona,BASICO,45,43,3502.47,81.45,2026-11-15,90.24,7,Champion
+CUST-0272,Francisco Alonso,Barcelona,BASICO,29,28,2592.48,92.59,2026-10-20,92.86,33,Champion
+CUST-1972,Francisco Alonso Álvarez,Valencia,VIP,18,11,2068.56,188.05,2026-10-17,72.73,36,Champion
+CUST-1388,Antonio Moreno,Madrid,ESTANDAR,22,49,8645.57,176.44,2026-10-31,91.84,22,Champion
+CUST-0383,Iván Romero,Palma,VIP,53,96,14295.17,148.91,2026-11-17,83.16,5,Champion
+CUST-0056,David Romero Fernández,Málaga,ESTANDAR,54,25,3747.73,149.91,2026-11-21,90.91,1,Champion
+CUST-0878,Daniel Torres Fernandez,Valencia,BASICO,55,49,9699.16,197.94,2026-11-15,83.33,7,Champion
+CUST-0819,Alejandro Molina,Málaga,ESTANDAR,54,9,3802.77,422.53,2026-08-31,100.0,83,Loyal High-Value
+CUST-0365,Irene Moreno,Madrid,ESTANDAR,57,7,2218.64,316.95,2026-11-18,71.43,4,Loyal High-Value
+CUST-0830,Carmen Álvarez,Sevilla,BASICO,18,136,24797.67,182.34,2026-11-15,89.71,7,Champion
+CUST-0343,Laura Moreno Torres,Madrid,ESTANDAR,43,72,8937.83,124.14,2026-11-18,84.29,4,Champion
+CUST-1575,Miguel Ortega Rodríguez,Valencia,ESTANDAR,65,14,2062.12,147.29,2026-11-17,78.57,5,Champion
+CUST-1223,José Vázquez Hernández,Barcelona,BASICO,18,22,2176.8,98.95,2026-10-19,86.36,34,Champion
+CUST-1083,Irene González,Valencia,ESTANDAR,55,14,2134.5,152.46,2026-10-30,76.92,23,Champion
+CUST-1611,Paula Gutiérrez,Valencia,BASICO,40,12,2332.06,194.34,2026-11-15,91.67,7,Champion
+CUST-0949,Rocío Martínez Molina,Barcelona,BASICO,50,2,65.76,32.88,2026-07-04,100.0,141,At Risk / Churn
+CUST-0190,Sergio Gómez,Madrid,ESTANDAR,30,11,1038.44,94.4,2026-11-10,90.91,12,Regular
+CUST-1256,Álvaro Gutiérrez,Palma,ESTANDAR,25,13,1266.34,97.41,2026-11-12,84.62,10,Regular
+CUST-0430,José Jiménez,Málaga,ESTANDAR,36,8,1670.89,208.86,2026-11-18,75.0,4,Regular
+CUST-0720,Javier Fernández Castro,Barcelona,BASICO,31,8,3979.62,497.45,2026-10-25,75.0,28,Loyal High-Value
+CUST-0017,Carmne Sánchez Torres,Valencia,BASICO,48,5,823.6,164.72,2026-07-26,100.0,119,Regular
+CUST-0753,Adrián Muñoz Fernández,Madrid,ESTANDAR,47,3,492.26,164.09,2026-09-04,100.0,79,Regular
+CUST-0699,Javier Ruiz Gómez,Valencia,ESTANDAR,49,10,899.76,89.98,2026-11-08,90.0,14,Regular
+CUST-0621,Lucía Rodríguez Díaz,Madrid,SIN_SEGMENTO,34,13,2251.6,173.2,2026-09-29,69.23,54,Champion
+CUST-0101,Carmen Martínez Serrano,Desconocida,SIN_SEGMENTO,31,7,1327.5,189.64,2026-09-22,100.0,61,Regular
+CUST-0552,Adrián Gil Molina,Valencia,ESTANDAR,61,8,386.03,48.25,2026-11-02,87.5,20,Regular
+CUST-0305,Carlos Ramos Muñoz,Zaragoza,ESTANDAR,54,8,773.27,96.66,2026-10-17,100.0,36,Regular
+CUST-0274,Sara Ortega,Valladolid,ESTANDAR,45,3,119.19,39.73,2026-09-07,100.0,76,Regular
+CUST-0073,Sergio Martín González,Madrid,BASICO,49,8,886.15,110.77,2026-10-27,87.5,26,Regular
+CUST-0421,Sara Martín,Valencia,BASICO,27,14,1204.0,86.0,2026-11-17,78.57,5,Regular
+CUST-1900,Marta González,Valladolid,ESTANDAR,42,10,1652.11,165.21,2026-11-22,100.0,0,Regular
+CUST-1700,Beatriz García Serrano,Barcelona,BASICO,56,9,1248.85,138.76,2026-09-24,100.0,59,Regular
+CUST-0338,Rubén García,Bilbao,BASICO,45,17,2142.81,126.05,2026-11-11,82.35,11,Champion
+CUST-0529,Adrián Molina,Sevilla,ESTANDAR,18,20,1492.79,74.64,2026-11-14,90.0,8,Regular
+CUST-0240,Francisco Díaz Muñoz,Sevilla,VIP,19,8,1262.89,157.86,2026-11-15,87.5,7,Regular
+CUST-0646,Cristina Martín Gutiérrez,Barcelona,BASICO,55,8,1174.92,146.87,2026-11-02,85.71,20,Regular
+CUST-0607,Irene Blanco,Madrid,VIP,49,2,388.38,194.19,2026-05-17,100.0,189,At Risk / Churn
+CUST-0680,Daniel López Sánchez,Madrid,VIP,49,24,2363.09,98.46,2026-11-03,91.67,19,Champion
+CUST-1274,Mónica Ruiz Moreno,Zaragoza,ESTANDAR,24,18,1379.87,76.66,2026-11-11,94.44,11,Regular
+CUST-1235,Laura Blanco Molina,Bilbao,ESTANDAR,49,10,1923.63,192.36,2026-06-10,80.0,165,Loyal High-Value
+CUST-1321,Adrián Martín Vázquez,Barcelona,ESTANDAR,38,14,1812.81,129.49,2026-11-07,85.71,15,Champion
+CUST-0214,José Blanco Serrano,Barcelona,ESTANDAR,57,6,1090.0,181.67,2026-11-08,83.33,14,Regular
+CUST-0373,Raquel Ramírez,Madrid,ESTANDAR,37,8,949.88,118.74,2026-06-05,87.5,170,At Risk / Churn
+CUST-0069,Carlos Pérez Pérez,Madrid,SIN_SEGMENTO,61,20,3552.33,177.62,2026-11-05,90.0,17,Champion
+CUST-1076,Daniel Alonso,Madrid,ESTANDAR,33,11,759.24,69.02,2026-10-18,72.73,35,Regular
+CUST-1015,Miguel Rodríguez Ramírez,Zaragoza,VIP,55,5,513.65,102.73,2026-06-07,100.0,168,At Risk / Churn
+CUST-1096,Adrián Vázquez,Barcelona,SIN_SEGMENTO,18,6,605.62,100.94,2026-11-08,83.33,14,Regular
+CUST-1652,Álvaro Gil Díaz,Barcelona,ESTANDAR,59,18,2122.29,117.91,2026-11-21,100.0,1,Champion
+CUST-0980,Inés Muñoz Gómez,Valladolid,ESTANDAR,36,92,11929.39,129.67,2026-11-15,85.56,7,Champion
+CUST-0136,Ana López Castro,Madrid,BASICO,50,108,28961.61,268.16,2026-11-21,84.62,1,Champion
+CUST-1747,Maíra López Rodríguez,Málaga,ESTANDAR,47,12,4493.04,374.42,2026-11-06,91.67,16,Champion
+CUST-1347,Carlos Moreno Vázquez,Barcelona,VIP,31,7,1010.9,144.41,2026-08-30,57.14,84,Regular
+CUST-0180,Pablo Ramírez Moreno,Valencia,ESTANDAR,47,10,2238.78,223.88,2026-08-07,90.0,107,Loyal High-Value
+CUST-1105,Ana Domínguez,Barcelona,ESTANDAR,47,7,827.51,118.22,2026-09-23,100.0,60,Regular
+CUST-1379,Rocío Gómez Martínez,Madrid,VIP,49,4,647.43,161.86,2026-11-21,66.67,1,Regular
+CUST-1889,Marta Ramírez Gil,Sevilla,BASICO,32,9,1069.59,118.84,2026-07-17,77.78,128,At Risk / Churn
+CUST-0388,Laura Muñoz,Barcelona,ESTANDAR,45,113,14781.27,130.81,2026-11-04,86.49,18,Champion
+CUST-1585,Pablo Álvarez Ramos,Sevilla,BASICO,45,3,173.84,57.95,2026-07-26,100.0,119,Regular
+CUST-1753,Cristina Domínguez,Valencia,VIP,39,8,723.93,90.49,2026-11-11,75.0,11,Regular
+CUST-1878,José Muñoz,Zaragoza,BASICO,29,17,2081.35,122.43,2026-11-19,94.12,3,Champion
+CUST-1902,Laura Gutiérrez Serrano,Madrid,ESTANDAR,38,7,937.77,133.97,2026-10-12,85.71,41,Regular
+CUST-1758,José Moreno,Madrid,BASICO,54,6,1227.39,204.56,2026-08-09,83.33,105,Regular
+CUST-0726,Javier Martínez González,Madrid,BASICO,45,5,877.84,175.57,2026-10-14,80.0,39,Regular
+CUST-1049,Inés Moreno Romero,Barcelona,ESTANDAR,54,7,562.23,80.32,2026-10-11,71.43,42,Regular
+CUST-0550,Alejandro Ilvarez Gil,Sevilla,ESTANDAR,18,6,1802.61,300.44,2026-11-10,100.0,12,Loyal High-Value
+CUST-1285,Antonio Álvarez,Barcelona,BASICO,28,5,348.41,69.68,2026-09-26,100.0,57,Regular
+CUST-0427,Mónica Martín Blanco,Málaga,BASICO,51,4,222.32,55.58,2026-08-13,100.0,101,Regular
+CUST-1356,Lucía Gómez Pérez,Madrid,BASICO,62,9,2744.19,304.91,2026-09-30,77.78,53,Loyal High-Value
+CUST-1657,Adrián Álvarez Vázquez,Valencia,ESTANDAR,43,60,9060.91,151.02,2026-11-19,84.75,3,Champion
+CUST-0222,Beatriz Álvarez Jiménez,Barcelona,VIP,21,7,1102.84,157.55,2026-09-05,85.71,78,Regular
+CUST-1012,Manuel Navarro,Valencia,VIP,46,3,950.99,317.0,2026-08-29,100.0,85,Regular
+CUST-0348,David García,Barcelona,VIP,37,2,105.89,52.95,2026-10-15,100.0,38,Regular
+CUST-0917,Laura Domínguez,Valencia,SIN_SEGMENTO,52,5,1698.26,339.65,2026-10-22,100.0,31,Regular
+CUST-1291,Rubén Ruiz,Sevilla,ESTANDAR,37,8,740.19,92.52,2026-11-14,75.0,8,Regular
+CUST-1102,Elena Pérez,Málaga,ESTANDAR,26,6,1168.0,194.67,2026-06-09,100.0,166,At Risk / Churn
+CUST-0067,Rubén García,Barcelona,BASICO,25,6,592.03,98.67,2026-11-05,100.0,17,Regular
+CUST-1787,José Romero,Zaragoza,VIP,60,4,1036.67,259.17,2026-11-22,75.0,0,Regular
+CUST-0843,Ines Munoz Gonzalez,Zaragoza,ESTANDAR,45,2,333.71,166.86,2026-09-22,50.0,61,Regular
+CUST-0846,Paula Martínez Ramos,Málaga,VIP,31,15,1332.01,88.8,2026-11-10,93.33,12,Regular
+CUST-1019,Sergio Rodríguez Navarro,Sevilla,ESTANDAR,22,15,3659.32,243.95,2026-08-27,73.33,87,Champion
+CUST-0138,Javier Jiménez Moreno,Madrid,BASICO,44,5,302.99,60.6,2026-09-09,100.0,74,Regular
+CUST-1449,Paula Jiménez González,Málaga,VIP,37,11,1391.9,126.54,2026-11-05,80.0,17,Regular
+CUST-1789,Carlos Castro Álvarez,Valencia,BASICO,37,4,200.25,50.06,2026-08-01,50.0,113,Regular
+CUST-0729,Álvaro Romero Serrano,Sevilla,ESTANDAR,41,16,2509.58,156.85,2026-11-19,86.67,3,Champion
+CUST-0001,Laura Rodríguez,Madrid,VIP,51,10,774.52,77.45,2026-11-21,88.89,1,Regular
+CUST-0344,Javier Gómez,Málaga,ESTANDAR,39,10,1104.91,110.49,2026-09-19,70.0,64,Regular
+CUST-1689,Rocío González Torres,Barcelona,BASICO,38,4,441.12,110.28,2026-10-17,100.0,36,Regular
+CUST-1833,Irene Sánchez Ortega,Barcelona,BASICO,55,13,897.44,69.03,2026-11-02,69.23,20,Regular
+CUST-1675,Javier López García,Málaga,SIN_SEGMENTO,43,8,611.92,76.49,2026-11-17,75.0,5,Regular
+CUST-0554,Carmen Hernández Martín,Barcelona,VIP,27,10,1212.04,121.2,2026-11-05,100.0,17,Regular
+CUST-1305,Marta Díaz,Madrid,ESTANDAR,18,13,1584.83,121.91,2026-11-06,100.0,16,Regular
+CUST-0055,Lucía Hernández Castro,Valladolid,VIP,38,16,3705.34,231.58,2026-10-27,100.0,26,Champion
+CUST-0862,María Alonso Ramos,Valencia,VIP,27,16,3422.57,213.91,2026-11-17,81.25,5,Champion
+CUST-1298,Paula Gil Domínguez,Desconocida,BASICO,34,17,1579.79,92.93,2026-11-05,94.12,17,Regular
+CUST-1762,Lucía Romero,Valencia,ESTANDAR,47,14,1077.34,76.95,2026-09-25,85.71,58,Regular
+CUST-0270,Miguel Navarro,Barcelona,BASICO,60,13,1147.77,88.29,2026-08-14,100.0,100,Regular
+CUST-1481,Ana Ruiz,Madrid,BASICO,52,4,466.04,116.51,2026-07-30,100.0,115,Regular
+CUST-0357,Irene Domínguez,Valencia,VIP,39,12,1302.12,108.51,2026-10-30,91.67,23,Regular
+CUST-0535,Joaquín Vázquez,Valladolid,ESTANDAR,27,11,1143.88,103.99,2026-10-31,72.73,22,Regular
+CUST-0255,Raquel Ruiz,Valencia,BASICO,46,7,871.66,124.52,2026-09-05,100.0,78,Regular
+CUST-1237,Daniel Castro,Desconocida,VIP,50,8,750.47,93.81,2026-11-08,87.5,14,Regular
+CUST-0123,María Muñoz,Barcelona,BASICO,74,8,944.51,118.06,2026-11-11,100.0,11,Regular
+CUST-1644,Francisco Romero,Valladolid,BASICO,36,6,455.17,75.86,2026-11-01,100.0,21,Regular
+CUST-1034,Nuria Vázquez,Valencia,BASICO,28,18,4498.29,249.9,2026-09-26,94.44,57,Champion
+CUST-0527,Sara Vázquez Domínguez,Barcelona,ESTANDAR,25,27,3352.72,124.17,2026-11-14,81.48,8,Champion
+CUST-1872,Antonio Castro Navarro,Madrid,ESTANDAR,25,12,1664.21,138.68,2026-10-26,100.0,27,Regular
+CUST-0307,Rocío Torres Fernández,Bilbao,ESTANDAR,39,14,2418.66,172.76,2026-11-13,57.14,9,Champion
+CUST-1755,Francisco Jiménez Jiménez,Málaga,ESTANDAR,52,16,2854.62,178.41,2026-10-24,66.67,29,Champion
+CUST-1899,Miguel Rodríguez,Madrid,BASICO,64,8,694.69,86.84,2026-10-14,75.0,39,Regular
+CUST-1956,Beatriz Ruiz,Barcelona,SIN_SEGMENTO,29,25,2051.89,82.08,2026-11-03,91.67,19,Champion
+CUST-0370,Javier Fernández Álvarez,Madrid,ESTANDAR,35,20,5494.72,274.74,2026-11-11,70.0,11,Champion
+CUST-1559,Elena Muñoz,Madrid,ESTANDAR,40,37,5620.34,151.9,2026-11-19,91.67,3,Champion
+CUST-0939,Manuel Fernández Blanco,Bilbao,ESTANDAR,23,15,1858.98,123.93,2026-10-30,93.33,23,Champion
+CUST-0074,Manuel Castro,Zaragoza,BASICO,42,7,1729.46,247.07,2026-08-31,85.71,83,Loyal High-Value
+CUST-1311,Daniel Sánchez Moreno,Valencia,BASICO,60,8,689.3,86.16,2026-09-18,100.0,65,Regular
+CUST-0581,Pablo Fernández,Madrid,ESTANDAR,43,3,167.26,55.75,2026-06-01,66.67,174,At Risk / Churn
+CUST-1869,Alejandro Álvarez Gómez,Barcelona,BASICO,35,4,257.11,64.28,2026-02-04,100.0,291,At Risk / Churn
+CUST-1421,Carlos Navarro,Valencia,BASICO,18,9,609.15,67.68,2026-10-03,88.89,50,Regular
+CUST-1533,Álvaro Gómez,Sevilla,BASICO,46,13,1190.62,91.59,2026-11-08,92.31,14,Regular
+CUST-0793,Iván Vázquez Navarro,Málaga,BASICO,79,16,2505.89,156.62,2026-11-13,87.5,9,Champion
+CUST-0350,Adrián Álvarez García,Valencia,BASICO,43,5,660.02,132.0,2026-10-08,100.0,45,Regular
+CUST-0130,Carmen López,Palma,ESTANDAR,32,7,672.63,96.09,2026-10-23,100.0,30,Regular
+CUST-0077,Mónica Ramírez Ruiz,Desconocida,ESTANDAR,33,8,1574.3,196.79,2026-11-06,100.0,16,Regular
+CUST-0795,Álvaro Molina Molina,Bilbao,ESTANDAR,36,8,2146.88,268.36,2026-10-21,100.0,32,Loyal High-Value
+CUST-0264,Miguel Alonso Sánchez,Madrid,SIN_SEGMENTO,20,6,604.71,100.79,2026-11-04,100.0,18,Regular
+CUST-1554,María Ramírez Navarro,Sevilla,BASICO,38,5,823.3,164.66,2026-05-24,100.0,182,At Risk / Churn
+CUST-0855,Ana Gómez,Valencia,BASICO,45,7,501.25,71.61,2026-11-01,85.71,21,Regular
+CUST-1153,Rubén González García,Sevilla,BASICO,29,5,594.93,118.99,2026-10-14,80.0,39,Regular
+CUST-1148,Alejandro Castro Romero,Zaragoza,BASICO,29,3,1913.14,637.71,2026-03-02,100.0,265,Loyal High-Value
+CUST-1192,Ana Álvarez Alonso,Madrid,ESTANDAR,53,22,4359.2,198.15,2026-11-14,90.91,8,Champion
+CUST-1904,Beatriz Ramos,Madrid,ESTANDAR,78,6,229.12,38.19,2026-11-03,83.33,19,Regular
+CUST-1438,Inés Martínez Gil,Valencia,BASICO,60,3,673.91,224.64,2026-05-03,100.0,203,At Risk / Churn
+CUST-1239,Rocío Ramos Vázquez,Valencia,VIP,35,10,1129.12,112.91,2026-08-07,80.0,107,Regular
+CUST-1453,Pablo Sánchez Hernández,Málaga,VIP,46,19,3150.74,165.83,2026-11-14,68.42,8,Champion
+CUST-1384,Inés Rodríguez,Barcelona,ESTANDAR,24,7,1236.63,176.66,2026-10-29,100.0,24,Regular
+CUST-0315,Alejandro Serrano,Sevilla,BASICO,42,14,1561.77,111.55,2026-08-25,85.71,89,Regular
+CUST-0290,Cristina Gómez Gutiérrez,Sevilla,ESTANDAR,34,8,762.03,95.25,2026-10-09,87.5,44,Regular
+CUST-0960,Cristina Martínez Díaz,Zaragoza,SIN_SEGMENTO,34,5,676.8,135.36,2026-10-23,100.0,30,Regular
+CUST-0269,Laura Blanco Jiménez,Barcelona,BASICO,18,1,60.93,60.93,2026-11-07,100.0,15,Regular
+CUST-1696,Javier Moreno Molina,Valladolid,ESTANDAR,70,12,650.06,54.17,2026-10-07,100.0,46,Regular
+CUST-0335,Iván Domínguez,Madrid,ESTANDAR,55,4,380.75,95.19,2026-10-11,100.0,42,Regular
+CUST-1995,Elena Gutiérrez Torres,Bilbao,ESTANDAR,35,5,818.25,163.65,2026-05-08,100.0,198,At Risk / Churn
+CUST-1482,Javier Ramírez,Barcelona,BASICO,34,13,1801.9,138.61,2026-10-28,92.31,25,Champion
+CUST-1617,Irene Gil Fernández,Barcelona,ESTANDAR,45,27,2746.38,101.72,2026-11-03,73.08,19,Champion
+CUST-0010,Antonio Pérez,Madrid,ESTANDAR,33,24,2429.94,101.25,2026-11-18,82.61,4,Champion
+CUST-0059,Carlos Ramos Blanco,Madrid,BASICO,61,27,2176.72,80.62,2026-11-03,81.48,19,Champion
+CUST-0918,Carmen Navarro Navarro,Madrid,VIP,44,19,4977.16,261.96,2026-08-18,73.68,96,Loyal High-Value
+CUST-0012,Pablo Ortega Vázquez,Madrid,BASICO,24,7,638.06,91.15,2026-11-13,100.0,9,Regular
+CUST-0419,Daniel Gómez Gómez,Málaga,BASICO,18,16,966.23,60.39,2026-11-01,73.33,21,Regular
+CUST-0596,Raquel Molina Alonso,Madrid,BASICO,44,6,4665.61,777.6,2026-11-08,66.67,14,Loyal High-Value
+CUST-0045,Sara Ramírez Martínez,Madrid,VIP,45,3,229.49,76.5,2026-06-24,100.0,151,At Risk / Churn
+CUST-0174,Nuria Ortega Domínguez,Barcelona,ESTANDAR,29,10,1274.19,127.42,2026-10-07,80.0,46,Regular
+CUST-0754,Inés Vázquez Pérez,Barcelona,BASICO,38,13,1597.92,122.92,2026-11-19,92.31,3,Regular
+CUST-0555,Paula Ramírez Alonso,Barcelona,ESTANDAR,45,11,997.49,90.68,2026-11-05,90.0,17,Regular
+CUST-0675,María López,Zaragoza,ESTANDAR,48,6,1476.07,246.01,2026-09-10,100.0,73,Regular
+CUST-0475,Alejandro Álvarez Rodríguez,Málaga,ESTANDAR,36,7,680.88,97.27,2026-11-20,100.0,2,Regular
+CUST-1418,María Jiménez Romero,Valencia,ESTANDAR,39,20,3330.0,166.5,2026-10-18,90.0,35,Champion
+CUST-1643,Mónica Hernández,Madrid,ESTANDAR,31,12,840.46,70.04,2026-11-22,100.0,0,Regular
+CUST-0184,Inés Rodríguez Ramírez,Madrid,BASICO,25,16,4014.99,250.94,2026-10-11,56.25,42,Champion
+CUST-1516,Lucía Vázquez,Palma,BASICO,27,6,731.19,121.87,2026-09-16,83.33,67,Regular
+CUST-1630,Irene Pérez,Madrid,BASICO,60,7,2150.36,307.19,2026-11-05,85.71,17,Loyal High-Value
+CUST-0114,Mónica Martínez,Madrid,ESTANDAR,54,7,798.53,114.08,2026-10-01,57.14,52,Regular
+CUST-0766,Alejandro Rodríguez Ruiz,Madrid,ESTANDAR,57,24,3715.54,154.81,2026-10-20,91.3,33,Champion
+CUST-1469,Lucía Molina,Madrid,BASICO,41,15,3980.36,265.36,2026-10-21,78.57,32,Champion
+CUST-0540,Sara Gil Gil,Madrid,SIN_SEGMENTO,42,8,2324.01,290.5,2026-08-14,100.0,100,Loyal High-Value
+CUST-0276,Rubén Gil Rodríguez,Barcelona,BASICO,41,8,758.01,94.75,2026-07-31,87.5,114,Regular
+CUST-0635,Laura Romero Ortega,Valencia,VIP,45,8,795.19,99.4,2026-10-13,75.0,40,Regular
+CUST-0208,Laura Álvarez,Valencia,ESTANDAR,38,25,2491.89,99.68,2026-10-20,96.0,33,Champion
+CUST-1227,Daniel Díaz Romero,Málaga,ESTANDAR,44,3,1512.71,504.24,2026-10-22,100.0,31,Regular
+CUST-1193,Carlos Martínez,Madrid,ESTANDAR,34,8,2369.55,296.19,2026-10-29,100.0,24,Loyal High-Value
+CUST-0297,Francisco Álvarez,Madrid,ESTANDAR,53,12,3586.26,298.85,2026-10-16,70.0,37,Champion
+CUST-1673,Rocío Martínez González,Madrid,BASICO,20,5,269.43,53.89,2026-08-03,60.0,111,Regular
+CUST-1149,Nuria Ortega,Madrid,ESTANDAR,49,12,1400.02,116.67,2026-11-15,83.33,7,Regular
+CUST-1349,Laura López,Madrid,BASICO,36,8,1473.91,184.24,2026-11-19,100.0,3,Regular
+CUST-1777,Carlos Muñoz Hernández,Desconocida,VIP,51,12,2975.51,247.96,2026-10-13,83.33,40,Champion
+CUST-1952,José López Díaz,Madrid,BASICO,36,9,789.01,87.67,2026-09-21,88.89,62,Regular
+CUST-1209,Inés Pérez Molina,Zaragoza,BASICO,41,20,2413.45,120.67,2026-10-16,85.0,37,Champion
+CUST-1918,Iván García,Zaragoza,BASICO,41,23,2394.79,104.12,2026-11-22,86.36,0,Champion
+CUST-0476,David Ramos,Valencia,SIN_SEGMENTO,37,2,364.77,182.39,2026-08-13,100.0,101,Regular
+CUST-0517,Iván Domínguez Fernández,Bilbao,VIP,43,9,1721.66,191.3,2026-11-08,88.89,14,Regular
+CUST-1399,Sara García López,Barcelona,BASICO,34,6,644.38,107.4,2026-04-19,83.33,217,At Risk / Churn
+CUST-0097,Nuria Fernández,Valencia,BASICO,43,4,270.31,67.58,2026-11-20,100.0,2,Regular
+CUST-1053,Iván Fernández Álvarez,Desconocida,BASICO,42,5,2718.92,543.78,2026-10-15,80.0,38,Loyal High-Value
+CUST-0496,Pablo Moreno,Barcelona,ESTANDAR,35,6,636.92,106.15,2026-11-01,83.33,21,Regular
+CUST-1240,Antonio Navarro,Valencia,ESTANDAR,30,20,2855.65,142.78,2026-10-31,80.0,22,Champion
+CUST-0471,Javier Molina Gutiérrez,Barcelona,BASICO,34,4,390.58,97.65,2026-11-11,100.0,11,Regular
+CUST-0640,Miguel Muñoz Muñoz,Barcelona,ESTANDAR,24,14,2755.27,196.8,2026-11-19,100.0,3,Champion
+CUST-0053,Inés Muñoz,Madrid,ESTANDAR,37,9,1001.61,111.29,2026-11-20,88.89,2,Regular
+CUST-1975,José Muñoz Pérez,Málaga,BASICO,38,7,534.99,76.43,2026-06-15,85.71,160,At Risk / Churn
+CUST-0113,Ana Martín,Valencia,BASICO,37,11,692.9,62.99,2026-10-23,90.0,30,Regular
+CUST-0367,Miguel Muñoz Torres,Barcelona,ESTANDAR,24,7,2519.2,359.89,2026-10-01,100.0,52,Loyal High-Value
+CUST-0447,Laura García González,Barcelona,VIP,21,6,269.39,44.9,2026-05-26,100.0,180,At Risk / Churn
+CUST-1616,Rubén Gil,Madrid,ESTANDAR,43,6,1569.95,261.66,2026-10-09,83.33,44,Regular
+CUST-1404,Miguel Sánchez,Madrid,BASICO,24,3,166.96,55.65,2026-07-20,100.0,125,At Risk / Churn
+CUST-0502,Paula Gómez Muñoz,Barcelona,BASICO,41,14,1245.39,88.96,2026-11-05,92.31,17,Regular
+CUST-0371,Álvaro Rodríguez Domínguez,Valencia,ESTANDAR,53,9,714.24,79.36,2026-10-31,88.89,22,Regular
+CUST-0848,Álvaro Alonso García,Barcelona,ESTANDAR,35,2,106.74,53.37,2026-05-10,100.0,196,At Risk / Churn
+CUST-1953,Mónica Ramos,Madrid,SIN_SEGMENTO,32,14,2629.54,187.82,2026-11-01,84.62,21,Champion
+CUST-0852,Francisco Álvarez,Zaragoza,ESTANDAR,23,14,2108.09,150.58,2026-11-01,92.86,21,Champion
+CUST-1891,Carmen Ramos Torres,Zaragoza,ESTANDAR,47,4,539.75,134.94,2026-09-29,75.0,54,Regular
+CUST-0777,Maria Vazquez Gomez,Zaragoza,BASICO,46,4,851.14,212.79,2026-07-03,100.0,142,At Risk / Churn
+CUST-0833,Paula López Ortega,Madrid,SIN_SEGMENTO,46,7,1040.01,148.57,2026-10-07,85.71,46,Regular
+CUST-1345,Sara Gil,Málaga,ESTANDAR,44,18,3222.12,179.01,2026-11-15,88.89,7,Champion
+CUST-1699,Rocío Martínez Ruiz,Barcelona,BASICO,56,8,1711.95,213.99,2026-09-30,87.5,53,Regular
+CUST-0912,Pablo Hernández,Valencia,ESTANDAR,35,4,417.94,104.49,2026-04-27,50.0,209,At Risk / Churn
+CUST-0786,José Castro Navarro,Palma,ESTANDAR,37,5,1278.3,255.66,2026-10-07,100.0,46,Regular
+CUST-0218,Adrián Ramos Martínez,Barcelona,ESTANDAR,43,22,3413.13,155.14,2026-11-17,90.91,5,Champion
+CUST-0658,Ana Gómez,Barcelona,BASICO,64,6,396.64,66.11,2026-06-27,83.33,148,At Risk / Churn
+CUST-0733,Francisco Pérez Gutiérrez,Barcelona,ESTANDAR,39,9,1026.41,114.05,2026-07-11,88.89,134,At Risk / Churn
+CUST-0385,Ana Martín Gil,Zaragoza,BASICO,59,4,522.59,130.65,2026-10-23,75.0,30,Regular
+CUST-0384,Iván García Martín,Valladolid,ESTANDAR,40,5,164.23,32.85,2026-11-15,100.0,7,Regular
+CUST-0751,Carlos Pérez González,Madrid,BASICO,29,5,476.8,95.36,2026-08-19,100.0,95,Regular
+CUST-0002,María Hernández,Madrid,BASICO,43,9,1836.5,204.06,2026-10-28,100.0,25,Loyal High-Value
+CUST-1797,José Ramos Díaz,Sevilla,SIN_SEGMENTO,53,5,300.06,60.01,2026-11-07,80.0,15,Regular
+CUST-0424,Inés Savarro,Valencia,BASICO,51,4,797.43,199.36,2026-10-27,75.0,26,Regular
+CUST-0558,Elena Pérez Pérez,Madrid,BASICO,32,11,1272.59,115.69,2026-11-17,81.82,5,Regular
+CUST-0610,Carmen Vázquez Domínguez,Bilbao,BASICO,18,5,490.38,98.08,2026-10-16,100.0,37,Regular
+CUST-1033,Francisco Muñoz Ruiz,Sevilla,SIN_SEGMENTO,18,3,141.3,47.1,2026-08-19,66.67,95,Regular
+CUST-1518,Sara Ortega Molina,Sevilla,BASICO,53,15,2792.1,186.14,2026-11-19,92.31,3,Champion
+CUST-1802,Nuria Gutiérrez,Sevilla,ESTANDAR,54,4,613.57,153.39,2026-05-21,100.0,185,At Risk / Churn
+CUST-1391,Carlos Sánchez Romero,Barcelona,ESTANDAR,18,6,562.27,93.71,2026-06-24,100.0,151,At Risk / Churn
+CUST-0178,Daniel Pérez,Barcelona,ESTANDAR,35,7,1876.21,268.03,2026-10-07,100.0,46,Loyal High-Value
+CUST-0153,Álvaro Álvarez,Palma,BASICO,44,10,1842.33,184.23,2026-10-25,80.0,28,Loyal High-Value
+CUST-1639,María González Torres,Madrid,BASICO,38,29,4477.68,154.4,2026-10-16,89.29,37,Champion
+CUST-1530,Manuel Gutiérrez Molina,Valencia,ESTANDAR,44,19,2707.32,142.49,2026-11-01,88.89,21,Champion
+CUST-1495,Javier Gil Muñoz,Málaga,ESTANDAR,30,7,1242.88,177.55,2026-11-22,100.0,0,Regular
+CUST-0724,Lucía Gil,Barcelona,ESTANDAR,50,2,258.81,129.41,2026-07-06,100.0,139,At Risk / Churn
+CUST-0450,Carmen Gómez Fernández,Sevilla,BASICO,69,4,193.07,48.27,2026-07-31,100.0,114,Regular
+CUST-0480,Inés Martín,Valladolid,BASICO,37,7,752.78,107.54,2026-11-08,85.71,14,Regular
+CUST-1180,Miguel Lopez Ramos,Zaragoza,ESTANDAR,35,7,495.74,70.82,2026-10-11,100.0,42,Regular
+CUST-0731,Javier Ramírez,Madrid,ESTANDAR,21,7,3973.76,567.68,2026-07-17,85.71,128,Loyal High-Value
+CUST-1390,David Álvarez García,Madrid,ESTANDAR,51,12,1616.58,134.72,2026-10-23,100.0,30,Regular
+CUST-0787,Álvaro Gómez,Zaragoza,ESTANDAR,30,12,1731.42,144.29,2026-10-06,75.0,47,Champion
+CUST-1210,Pablo Martín,Zaragoza,BASICO,59,4,280.03,70.01,2026-08-18,100.0,96,Regular
+CUST-0150,María Castro Moreno,Valencia,BASICO,20,8,8989.17,1123.65,2026-11-02,100.0,20,Loyal High-Value
+CUST-1048,Sara Álvarez,Madrid,ESTANDAR,33,4,708.87,177.22,2026-10-26,100.0,27,Regular
+CUST-1046,Sergio Álvarez Molina,Bilbao,ESTANDAR,19,10,683.28,68.33,2026-11-21,100.0,1,Regular
+CUST-0386,Iván Muñoz,Sevilla,ESTANDAR,58,6,677.96,112.99,2026-08-14,100.0,100,Regular
+CUST-1095,Beatriz Torres Gil,Valencia,BASICO,38,3,501.54,167.18,2026-05-04,100.0,202,At Risk / Churn
+CUST-1658,Adrián Díaz Sánchez,Valladolid,ESTANDAR,41,6,1411.48,235.25,2026-07-28,100.0,117,Regular
+CUST-0423,Javier Hernández Ramírez,Valencia,BASICO,44,5,478.93,95.79,2026-11-15,100.0,7,Regular
+CUST-1070,Beatriz Sánchez García,Barcelona,BASICO,44,7,723.15,103.31,2026-09-16,71.43,67,Regular
+CUST-0525,Javier Fernández Molina,Madrid,ESTANDAR,53,6,3395.64,565.94,2026-11-19,100.0,3,Loyal High-Value
+CUST-0864,Raquel Molina,Barcelona,ESTANDAR,31,10,1065.51,106.55,2026-09-15,100.0,68,Regular
+CUST-1277,José García,Madrid,ESTANDAR,41,3,289.55,96.52,2026-10-29,100.0,24,Regular
+CUST-1949,Pablo Gómez Sánchez,Madrid,SIN_SEGMENTO,41,7,328.96,46.99,2026-10-24,100.0,29,Regular
+CUST-0508,Beatriz López Molina,Madrid,ESTANDAR,18,11,1879.96,170.91,2026-11-06,90.91,16,Champion
+CUST-1744,Laura Ortega Jiménez,Barcelona,ESTANDAR,24,6,568.06,94.68,2026-08-16,83.33,98,Regular
+CUST-0778,Adrián Muñoz Moreno,Barcelona,VIP,31,5,820.24,164.05,2026-10-26,100.0,27,Regular
+CUST-0964,David Ortega Díaz,Barcelona,ESTANDAR,18,16,3772.47,235.78,2026-11-17,87.5,5,Champion
+CUST-1051,Iván Molina González,Madrid,VIP,39,4,366.28,91.57,2026-03-29,75.0,238,At Risk / Churn
+CUST-1426,Cristina Gómez Álvarez,Bilbao,BASICO,47,8,695.74,86.97,2026-11-22,100.0,0,Regular
+CUST-0034,Lucía Gutiérrez García,Valencia,ESTANDAR,61,2,137.4,68.7,2026-09-08,100.0,75,Regular
+CUST-1573,Rocío Blanco Pérez,Málaga,VIP,46,6,503.44,83.91,2026-11-20,100.0,2,Regular
+CUST-0650,Antonio López Pérez,Madrid,VIP,57,5,1454.62,290.92,2026-10-12,100.0,41,Regular
+CUST-0923,María Moreno,Zaragoza,ESTANDAR,21,6,444.43,74.07,2026-09-25,100.0,58,Regular
+CUST-1966,Irene Hernández Gutiérrez,Valencia,BASICO,49,3,545.22,181.74,2026-05-16,66.67,190,At Risk / Churn
+CUST-1121,Carlos Hernández Ortega,Madrid,SIN_SEGMENTO,53,8,1825.82,228.23,2026-09-02,87.5,81,Loyal High-Value
+CUST-0953,Marta Díaz,Madrid,SIN_SEGMENTO,18,3,252.65,84.22,2026-11-06,66.67,16,Regular
+CUST-1158,Inés Navarro Álvarez,Bilbao,ESTANDAR,39,8,1719.71,214.96,2026-10-26,87.5,27,Regular
+CUST-1628,Joaquín Muñoz,Madrid,BASICO,54,5,895.13,179.03,2026-06-15,80.0,160,At Risk / Churn
+CUST-0628,Javier García Castro,Palma,ESTANDAR,47,7,315.76,45.11,2026-09-13,71.43,70,Regular
+CUST-1465,Irene Moreno,Barcelona,ESTANDAR,59,2,154.32,77.16,2026-05-12,100.0,194,At Risk / Churn
+CUST-0306,Francisco Gil García,Valencia,BASICO,53,4,1497.89,374.47,2026-10-08,75.0,45,Regular
+CUST-0203,Carlos Blanco Molina,Barcelona,VIP,53,5,484.93,96.99,2026-10-12,100.0,41,Regular
+CUST-0304,Javier Castro,Madrid,BASICO,29,6,726.3,121.05,2026-11-02,80.0,20,Regular
+CUST-0564,Adrián Torres,Sevilla,ESTANDAR,22,6,955.81,159.3,2026-05-26,83.33,180,At Risk / Churn
+CUST-1655,Adrián Ramos Torres,Barcelona,ESTANDAR,61,4,415.56,103.89,2026-08-13,100.0,101,Regular
+CUST-1876,Rubén Gutiérrez Alonso,Sevilla,ESTANDAR,46,3,565.97,188.66,2026-09-19,100.0,64,Regular
+CUST-0288,Paula Jiménez Jiménez,Valencia,BASICO,46,10,838.05,83.81,2026-10-19,90.0,34,Regular
+CUST-0200,Inés Gómez,Madrid,BASICO,18,13,1851.02,142.39,2026-11-15,92.31,7,Champion
+CUST-1670,Sergio Serrano Ramos,Barcelona,BASICO,37,4,4095.18,1023.8,2026-08-18,75.0,96,Loyal High-Value
+CUST-1550,Cristina Hernández Martínez,Madrid,ESTANDAR,61,11,4376.39,397.85,2026-11-06,90.91,16,Champion
+CUST-1799,Rocío Fernández Serrano,Desconocida,ESTANDAR,34,12,2439.41,203.28,2026-08-10,100.0,104,Loyal High-Value
+CUST-0054,Joaquín Domínguez Torres,Madrid,ESTANDAR,30,9,769.21,85.47,2026-11-15,88.89,7,Regular
+CUST-1002,Iván Hernández Molina,Madrid,BASICO,42,9,1558.07,173.12,2026-10-11,88.89,42,Regular
+CUST-1189,Joaquín Rodríguez,Sevilla,VIP,30,1,403.14,403.14,2026-03-18,100.0,249,At Risk / Churn
+CUST-1194,Manuel López,Valencia,ESTANDAR,45,3,785.21,261.74,2026-09-23,66.67,60,Regular
+CUST-0839,Laura Fernández,Valencia,BASICO,37,4,164.04,41.01,2026-08-31,75.0,83,Regular
+CUST-1526,Rocío Álvarez Ortega,Desconocida,BASICO,71,5,891.92,178.38,2026-09-25,100.0,58,Regular
+CUST-1001,Manuel Hernández Blanco,Valencia,ESTANDAR,56,5,455.94,91.19,2026-09-05,100.0,78,Regular
+CUST-0519,Sergio Vázquez Domínguez,Bilbao,SIN_SEGMENTO,34,2,633.48,316.74,2026-09-01,100.0,82,Regular
+CUST-0906,Carmen Serrano Ramos,Barcelona,ESTANDAR,31,8,358.27,44.78,2026-10-11,87.5,42,Regular
+CUST-0488,Carlos López,Barcelona,BASICO,35,17,2785.45,163.85,2026-11-10,82.35,12,Champion
+CUST-1385,Beatriz Ramos Gómez,Valencia,VIP,55,5,361.54,72.31,2026-08-28,100.0,86,Regular
+CUST-0594,Inés Moreno,Madrid,BASICO,57,8,548.35,68.54,2026-09-26,62.5,57,Regular
+CUST-0629,José Jiménez,Zaragoza,BASICO,70,7,932.95,133.28,2026-10-01,71.43,52,Regular
+CUST-0249,Iván Martín Muñoz,Barcelona,BASICO,31,9,2241.33,249.04,2026-09-02,77.78,81,Loyal High-Value
+CUST-0994,Marta Alonso,Barcelona,ESTANDAR,64,4,378.36,94.59,2026-11-18,100.0,4,Regular
+CUST-0210,Marta Ramos Gómez,Barcelona,BASICO,50,7,2257.39,322.48,2026-07-19,85.71,126,Loyal High-Value
+CUST-1826,Manuel Gutiérrez,Sevilla,ESTANDAR,39,4,667.05,166.76,2026-04-09,100.0,227,At Risk / Churn
+CUST-0944,Miguel Romero,Valladolid,BASICO,57,6,1555.05,259.18,2026-09-02,83.33,81,Regular
+CUST-1424,Laura López Serrano,Barcelona,BASICO,29,10,1216.47,121.65,2026-10-03,80.0,50,Regular
+CUST-0836,Laura Muñoz Molina,Barcelona,ESTANDAR,51,5,896.26,179.25,2026-10-08,100.0,45,Regular
+CUST-1451,Laura García Alonso,Málaga,SIN_SEGMENTO,18,6,442.22,73.7,2026-09-26,100.0,57,Regular
+CUST-0038,Elena Pérez Molina,Valencia,BASICO,21,13,2099.43,161.49,2026-08-23,69.23,91,Loyal High-Value
+CUST-0683,Javier Álvarez,Barcelona,ESTANDAR,51,6,245.28,40.88,2026-05-05,66.67,201,At Risk / Churn
+CUST-0165,Iván Vázquez Pérez,Madrid,BASICO,35,13,1039.62,79.97,2026-11-05,92.31,17,Regular
+CUST-0578,Rubén Romero Díaz,Madrid,BASICO,35,5,497.89,99.58,2026-11-16,80.0,6,Regular
+CUST-1260,Marta Rodríguez Ramírez,Madrid,ESTANDAR,32,4,308.0,77.0,2026-05-17,50.0,189,At Risk / Churn
+CUST-1093,Alejandro Ruiz,Barcelona,ESTANDAR,55,9,718.53,79.84,2026-08-03,77.78,111,Regular
+CUST-1160,Rocío Ramos,Bilbao,BASICO,68,5,167.27,33.45,2026-09-18,80.0,65,Regular
+CUST-0481,Rubén Ortega Gil,Valencia,VIP,66,11,893.89,81.26,2026-10-18,81.82,35,Regular
+CUST-0023,Manuel Díaz Gómez,Madrid,ESTANDAR,30,4,633.03,158.26,2026-07-27,100.0,118,Regular
+CUST-1344,Irene Molina Hernández,Valencia,ESTANDAR,33,6,321.56,53.59,2026-10-29,83.33,24,Regular
+CUST-1932,María Gómez Gómez,Valladolid,BASICO,33,12,1385.11,115.43,2026-11-15,91.67,7,Regular
+CUST-0340,Joaquín Molina,Valencia,SIN_SEGMENTO,71,10,785.52,78.55,2026-11-14,100.0,8,Regular
+CUST-1599,Laura Martínez Blanco,Valladolid,ESTANDAR,39,8,713.87,89.23,2026-09-03,87.5,80,Regular
+CUST-0103,Pablo Pérez Serrano,Barcelona,BASICO,33,3,141.39,47.13,2026-07-20,100.0,125,At Risk / Churn
+CUST-1218,Francisco Romero López,Valencia,ESTANDAR,49,4,1201.93,300.48,2026-10-02,100.0,51,Regular
+CUST-0363,Miguel Díaz Muñoz,Madrid,VIP,57,9,2130.51,236.72,2026-10-30,88.89,23,Loyal High-Value
+CUST-1807,Carlos Pérez Fernández,Málaga,ESTANDAR,58,2,212.18,106.09,2026-10-06,100.0,47,Regular
+CUST-1690,Rubén Romero,Palma,VIP,44,4,402.98,100.75,2026-08-20,100.0,94,Regular
+CUST-0428,Lucía Molina Hernández,Málaga,BASICO,52,5,2264.11,452.82,2026-11-20,50.0,2,Loyal High-Value
+CUST-1520,Paula Romero Ruiz,Valencia,BASICO,32,4,1505.4,376.35,2026-09-02,100.0,81,Regular
+CUST-0044,Irene Rodríguez Serrano,Barcelona,BASICO,22,28,4734.2,169.08,2026-10-25,82.14,28,Champion
+CUST-1752,Cristina Serrano Serrano,Zaragoza,ESTANDAR,33,11,879.78,79.98,2026-10-09,81.82,44,Regular
+CUST-1686,Marta García Torres,Madrid,ESTANDAR,63,5,355.78,71.16,2026-09-21,100.0,62,Regular
+CUST-1816,Iván Gil,Valencia,ESTANDAR,50,4,289.34,72.34,2026-09-16,25.0,67,Regular
+CUST-1668,Joaquín Martín,Madrid,BASICO,76,2,96.8,48.4,2025-12-19,50.0,338,At Risk / Churn
+CUST-0299,Ana Vázquez,Zaragoza,BASICO,27,11,1196.8,108.8,2026-11-10,100.0,12,Regular
+CUST-1875,Irene Gutiérrez,Madrid,SIN_SEGMENTO,60,5,787.22,157.44,2026-06-29,80.0,146,At Risk / Churn
+CUST-0125,Francisco Torres Domínguez,Valladolid,ESTANDAR,45,5,584.51,116.9,2026-10-21,80.0,32,Regular
+CUST-1786,Sergio Álvarez García,Barcelona,BASICO,47,2,107.14,53.57,2026-06-21,50.0,154,At Risk / Churn
+CUST-1645,Lucía Díaz,Madrid,SIN_SEGMENTO,43,15,1828.05,121.87,2026-10-25,93.33,28,Champion
+CUST-0879,José García,Madrid,VIP,30,3,553.03,184.34,2026-06-11,100.0,164,At Risk / Churn
+CUST-0716,Carmen Ruiz,Málaga,ESTANDAR,33,9,1322.01,146.89,2026-11-11,88.89,11,Regular
+CUST-0851,Sara Martín,Barcelona,ESTANDAR,49,3,151.73,50.58,2026-07-03,66.67,142,At Risk / Churn
+CUST-1134,Elena Martínez,Bilbao,ESTANDAR,47,6,198.3,33.05,2026-05-31,83.33,175,At Risk / Churn
+CUST-1666,Carmen Ortega,Madrid,ESTANDAR,43,3,574.06,191.35,2026-09-17,100.0,66,Regular
+CUST-0458,Iván Hernández Navarro,Sevilla,BASICO,28,4,220.25,55.06,2026-07-08,75.0,137,At Risk / Churn
+CUST-0691,María Ramos Martínez,Desconocida,ESTANDAR,33,3,167.29,55.76,2026-07-20,100.0,125,At Risk / Churn
+CUST-1174,Beatriz Romero Molina,Valencia,BASICO,18,3,1017.26,339.09,2026-02-09,66.67,286,At Risk / Churn
+CUST-0468,Sara Álvarez Romero,Madrid,BASICO,47,4,652.91,163.23,2026-07-05,25.0,140,At Risk / Churn
+CUST-1422,Irene Blanco Ramos,Barcelona,ESTANDAR,35,3,277.27,92.42,2026-07-30,100.0,115,Regular
+CUST-1597,Cristina Pérez Gómez,Sevilla,ESTANDAR,45,3,172.92,57.64,2026-08-11,66.67,103,Regular
+CUST-1501,Raquel Gutiérrez,Madrid,VIP,23,3,720.27,240.09,2026-09-04,100.0,79,Regular
+CUST-0487,Lucía Fernández,Zaragoza,BASICO,44,6,970.71,161.79,2026-09-10,66.67,73,Regular
+CUST-0362,Lucía Castro Díaz,Barcelona,ESTANDAR,18,6,1155.02,192.5,2026-10-31,83.33,22,Regular
+CUST-1104,Manuel Ruiz Gutiérrez,Madrid,BASICO,30,3,236.33,78.78,2026-10-18,33.33,35,Regular
+CUST-0128,Inés Ortega Romero,Valencia,BASICO,54,4,643.6,160.9,2026-08-16,100.0,98,Regular
+CUST-1389,Iván Vázquez Gutiérrez,Barcelona,ESTANDAR,46,4,335.29,83.82,2026-11-12,100.0,10,Regular
+CUST-0898,Raquel Muñoz,Sevilla,ESTANDAR,68,6,719.06,119.84,2026-11-05,83.33,17,Regular
+CUST-1276,Ana Martín,Barcelona,BASICO,35,4,369.74,92.44,2026-03-14,75.0,253,At Risk / Churn
+CUST-1414,Elena Ramírez Gómez,Barcelona,ESTANDAR,47,3,242.7,80.9,2026-03-25,100.0,242,At Risk / Churn
+CUST-1475,Marta Ramírez Gil,Barcelona,SIN_SEGMENTO,46,1,252.44,252.44,2025-12-06,100.0,351,At Risk / Churn
+CUST-0080,Alejandro Rodríguez,Barcelona,BASICO,50,3,479.58,159.86,2026-09-13,100.0,70,Regular
+CUST-1161,Adrián Sánchez Gómez,Barcelona,ESTANDAR,20,2,69.07,34.54,2026-05-12,100.0,194,At Risk / Churn
+CUST-1080,Antonio González,Málaga,SIN_SEGMENTO,46,5,310.33,62.07,2026-07-20,100.0,125,At Risk / Churn
+CUST-0176,David Ramos Díaz,Barcelona,VIP,27,5,222.36,44.47,2026-10-19,100.0,34,Regular
+CUST-1220,Alejandro Gil Muñoz,Madrid,ESTANDAR,29,2,898.93,449.47,2026-11-19,100.0,3,Regular
+CUST-0329,Irene Rodríguez Moreno,Madrid,VIP,33,3,1058.23,352.74,2026-07-01,100.0,144,At Risk / Churn
+CUST-1477,Carmen Torres Blanco,Madrid,BASICO,34,7,960.1,137.16,2026-09-28,85.71,55,Regular
+CUST-0711,Sergio Serrano,Barcelona,VIP,54,2,558.85,279.43,2026-06-28,100.0,147,At Risk / Churn
+CUST-0645,Rubén Álvarez Castro,Bilbao,VIP,36,3,251.66,83.89,2026-05-21,66.67,185,At Risk / Churn
+CUST-1557,Alejandro Torres,Madrid,ESTANDAR,39,4,362.38,90.6,2026-05-30,50.0,176,At Risk / Churn
+CUST-0096,Ana Martínez Vázquez,Valencia,BASICO,67,6,510.98,85.16,2026-08-26,83.33,88,Regular
+CUST-0790,Manuel Martín Ortega,Valencia,BASICO,32,1,40.45,40.45,2026-01-16,100.0,310,At Risk / Churn
+CUST-1588,Nuria Díaz Navarro,Barcelona,BASICO,42,5,595.1,119.02,2026-07-09,80.0,136,At Risk / Churn
+CUST-0959,Raquel Fernández,Barcelona,ESTANDAR,36,2,154.41,77.21,2026-04-12,100.0,224,At Risk / Churn
+CUST-1906,Rubén Martín Martín,Valencia,ESTANDAR,56,3,255.36,85.12,2026-08-09,100.0,105,Regular
+CUST-1479,María Sánchez,Palma,VIP,44,4,215.05,53.76,2026-11-20,50.0,2,Regular
+CUST-0910,Nuria Orteg Gómez,Zaragoza,BASICO,55,3,367.17,122.39,2026-09-04,100.0,79,Regular
+CUST-1143,Elena López,Zaragoza,VIP,52,9,590.81,65.65,2026-10-10,88.89,43,Regular
+CUST-0967,Miguel Pérez,Sevilla,BASICO,48,7,1145.78,163.68,2026-11-08,85.71,14,Regular
+CUST-0196,Miguel Muñoz,Madrid,VIP,49,1,64.35,64.35,2026-05-30,100.0,176,At Risk / Churn
+CUST-1432,Miguel Ramos,Barcelona,ESTANDAR,35,2,359.64,179.82,2026-08-14,100.0,100,Regular
+CUST-1061,Alvaro Lopez,Madrid,BASICO,45,2,60.25,30.13,2026-09-01,0.0,82,Regular
+CUST-1959,Nuria Navarro,Madrid,BASICO,43,5,583.3,116.66,2026-04-18,100.0,218,At Risk / Churn
+CUST-1709,Sara Alonso,Barcelona,ESTANDAR,25,1,21.43,21.43,2026-04-13,100.0,223,At Risk / Churn
+CUST-0580,Antonio Torres,Madrid,BASICO,26,2,38.26,19.13,2026-10-31,100.0,22,Regular
+CUST-1671,José González Muñoz,Barcelona,ESTANDAR,38,2,765.1,382.55,2026-08-23,100.0,91,Regular
+CUST-1601,Carmen García Hernández,Barcelona,BASICO,61,3,243.14,81.05,2026-07-20,100.0,125,At Risk / Churn
+CUST-1198,Irene Molina,Sevilla,BASICO,21,5,950.88,190.18,2026-08-28,80.0,86,Regular
+CUST-1059,Alejandro Muñoz,Valencia,BASICO,45,2,64.65,32.33,2026-01-20,100.0,306,At Risk / Churn
+CUST-0563,Elena Gutierrez Jimenez,Desconocida,VIP,59,3,1047.27,349.09,2026-10-15,66.67,38,Regular
+CUST-1622,Laura Díaz Pérez,Madrid,BASICO,66,3,151.66,50.55,2026-10-13,66.67,40,Regular
+CUST-1961,Adrián Hernández,Palma,ESTANDAR,26,1,52.45,52.45,2026-08-15,100.0,99,Regular
+CUST-0779,Carmen Sánchez,Madrid,ESTANDAR,68,5,325.8,65.16,2026-11-16,80.0,6,Regular
+CUST-0872,Carlos Alonso,Palma,VIP,60,6,2864.44,477.41,2026-09-02,100.0,81,Loyal High-Value
+CUST-1908,Carlos Castro,Barcelona,ESTANDAR,41,3,427.27,142.42,2026-07-19,66.67,126,At Risk / Churn
+CUST-0509,Iné Martín,Palma,SIN_SEGMENTO,50,4,406.21,101.55,2026-10-20,75.0,33,Regular
+CUST-1113,Inés Ruiz Fernández,Madrid,ESTANDAR,55,2,115.75,57.88,2026-09-12,100.0,71,Regular
+CUST-1828,Cristina Jiménez,Barcelona,BASICO,46,3,138.28,46.09,2026-04-26,100.0,210,At Risk / Churn
+CUST-0932,Inés Gómez,Barcelona,ESTANDAR,31,2,199.95,99.98,2026-09-01,100.0,82,Regular
+CUST-1041,Nuria Hernández Gil,Valladolid,BASICO,40,3,285.98,95.33,2026-05-06,100.0,200,At Risk / Churn
+CUST-1674,Sergio Ortega Pérez,Bilbao,BASICO,32,6,603.51,100.59,2026-11-19,100.0,3,Regular
+CUST-0742,Miguel Díaz Gil,Málaga,BASICO,32,1,40.65,40.65,2026-04-21,100.0,215,At Risk / Churn
+CUST-1024,Pablo Ramírez Martínez,Bilbao,ESTANDAR,33,3,188.66,62.89,2026-09-19,50.0,64,Regular
+CUST-1401,Alejandro Sánchez Ramos,Palma,ESTANDAR,32,3,373.78,124.59,2026-09-26,33.33,57,Regular
+CUST-0493,Laura Sánchez,Bilbao,BASICO,40,2,814.06,407.03,2026-05-23,100.0,183,At Risk / Churn
+CUST-0982,Rubén Gil Gil,Madrid,BASICO,23,3,268.21,89.4,2026-09-14,66.67,69,Regular
+CUST-0226,Francisco Gómez,Barcelona,ESTANDAR,53,2,74.42,37.21,2026-11-19,100.0,3,Regular
+CUST-0871,Manuel Blanco Ramos,Madrid,ESTANDAR,44,3,216.6,72.2,2026-10-15,100.0,38,Regular
+CUST-1310,Elena Martín Sánchez,Valencia,BASICO,61,3,138.65,46.22,2026-10-03,100.0,50,Regular
+CUST-0965,Joaquín González Ramírez,Barcelona,VIP,39,1,74.14,74.14,2025-11-29,0.0,358,At Risk / Churn
+CUST-0501,Joaquín González Gil,Barcelona,ESTANDAR,39,1,49.46,49.46,2026-09-05,0.0,78,Regular
+CUST-1677,María Romero Blanco,Valencia,ESTANDAR,50,2,83.12,41.56,2026-06-09,100.0,166,At Risk / Churn
+CUST-1140,Iván Gil Pérez,Madrid,ESTANDAR,54,7,603.3,86.19,2026-11-04,83.33,18,Regular
+CUST-1792,Ana Vázquez,Madrid,ESTANDAR,28,1,508.25,508.25,2025-12-18,100.0,339,At Risk / Churn
+CUST-1360,Alejandro Ramírez García,Madrid,BASICO,36,1,104.49,104.49,2026-11-07,100.0,15,Regular
+CUST-0455,Joaquín Ramos Díaz,Valencia,ESTANDAR,,102,16103.62,157.88,2026-11-13,91.18,9,Champion
+CUST-1714,Daniel Sánchez Fernández,Madrid,BASICO,,52,6313.37,121.41,2026-11-17,76.92,5,Champion
+CUST-0682,Rocío Moreno Romero,Barcelona,BASICO,,6,394.36,65.73,2026-11-21,100.0,1,Regular
+CUST-0661,Sara Hernández,Málaga,VIP,,53,5049.79,95.28,2026-11-21,86.27,1,Champion
+CUST-0412,Laura Gutiérrez Rodríguez,Barcelona,ESTANDAR,,7,434.99,62.14,2026-10-09,100.0,44,Regular
+CUST-0831,Javier Gómez Pérez,Valencia,BASICO,,7,894.27,127.75,2026-09-20,100.0,63,Regular
+CUST-1167,Daniel Blanco,Valladolid,BASICO,,8,431.72,53.96,2026-10-24,100.0,29,Regular
+CUST-0761,Alejandro Romero Jiménez,Madrid,BASICO,,9,772.47,85.83,2026-11-13,88.89,9,Regular
+CUST-0593,Carmen Torres Serrano,Valencia,VIP,,7,1451.71,207.39,2026-09-18,100.0,65,Regular
+CUST-0339,Marta Castro,Barcelona,VIP,,4,764.03,191.01,2026-10-23,75.0,30,Regular
+CUST-0571,Alejandro Álvarez Blanco,Barcelona,BASICO,,5,548.86,109.77,2026-11-06,100.0,16,Regular
+CUST-1710,Antonio Serrano Moreno,Zaragoza,BASICO,,7,3383.94,483.42,2026-09-23,100.0,60,Loyal High-Value
+CUST-1236,Miguel Rodríguez,Madrid,ESTANDAR,,13,1847.63,142.13,2026-10-30,84.62,23,Champion
+CUST-1488,Antonio Rodríguez Serrano,Sevilla,ESTANDAR,,24,4608.78,192.03,2026-11-19,95.65,3,Champion
+CUST-1567,David González,Madrid,ESTANDAR,,7,903.19,129.03,2026-10-31,85.71,22,Regular
+CUST-1170,Manuel Martín,Barcelona,BASICO,,7,1470.91,210.13,2026-09-27,85.71,56,Regular
+CUST-0738,Antonio Serrano,Sevilla,BASICO,,7,461.9,65.99,2026-11-19,42.86,3,Regular
+CUST-1366,Manuel Molina,Valencia,BASICO,,14,1133.74,80.98,2026-11-19,84.62,3,Regular
+CUST-1605,Laura Gil Molina,Madrid,VIP,,8,876.27,109.53,2026-08-20,100.0,94,Regular
+CUST-0963,María Moreno,Zaragoza,BASICO,,25,5478.09,219.12,2026-10-20,91.3,33,Champion
+CUST-1817,Elena Ramos Gutiérrez,Madrid,ESTANDAR,,3,970.27,323.42,2026-09-19,100.0,64,Regular
+CUST-1203,Joaquín Gonzálz,Madrid,BASICO,,7,462.71,66.1,2026-06-12,85.71,163,At Risk / Churn
+CUST-1346,Lucía Torres,Barcelona,BASICO,,7,1242.55,177.51,2026-11-16,42.86,6,Regular
+CUST-0983,Antonio Torres,Valencia,ESTANDAR,,8,1143.2,142.9,2026-10-29,75.0,24,Regular
+CUST-0022,Pablo Muñoz Gómez,Madrid,BASICO,,5,1110.37,222.07,2026-06-14,60.0,161,At Risk / Churn
+CUST-1850,David Hernández López,Barcelona,ESTANDAR,,5,762.7,152.54,2026-10-31,100.0,22,Regular
+CUST-1144,Javier Sánchez Díaz,Málaga,BASICO,,5,1028.06,205.61,2026-06-30,100.0,145,At Risk / Churn
+CUST-1571,Javier Romero Torres,Madrid,BASICO,,8,1481.09,185.14,2026-08-14,75.0,100,Regular
+CUST-0971,Irene Muñoz Sánchez,Barcelona,ESTANDAR,,4,124.09,31.02,2026-06-06,66.67,169,At Risk / Churn
+CUST-0293,María Fernández,Barcelona,ESTANDAR,,4,599.67,149.92,2026-08-06,100.0,108,Regular
+CUST-0131,Iván González Muñoz,Madrid,ESTANDAR,,3,137.95,45.98,2026-02-23,100.0,272,At Risk / Churn
+CUST-1552,Rocío Alonso Fernández,Barcelona,BASICO,,8,1207.59,150.95,2026-11-13,87.5,9,Regular
+CUST-1884,,Barcelona,BASICO,,14,3346.59,239.04,2026-09-28,78.57,55,Champion
+CUST-0801,Pablo García Molina,Bilbao,BASICO,,4,460.05,115.01,2026-10-16,100.0,37,Regular
+CUST-0654,,Bilbao,ESTANDAR,55,8,1365.45,170.68,2026-10-08,87.5,45,Regular
+CUST-1604,Rubén Ramos,Barcelona,BASICO,,7,574.44,82.06,2026-11-07,57.14,15,Regular
+CUST-1810,,Valladolid,VIP,38,3,165.81,55.27,2026-11-15,100.0,7,Regular
+CUST-0070,Marta Ramos Gómez,Barcelona,BASICO,,4,1105.09,276.27,2026-11-02,100.0,20,Regular
+CUST-0885,Nuria Fernández,Bilbao,ESTANDAR,,5,615.59,123.12,2026-07-31,80.0,114,Regular
+CUST-0452,Francisco Molina Molina,Madrid,SIN_SEGMENTO,,2,47.91,23.96,2026-09-30,100.0,53,Regular
+CUST-1861,Iván García Martín,Barcelona,SIN_SEGMENTO,,2,57.62,28.81,2026-11-05,100.0,17,Regular
+CUST-1946,Rocío Sánchez Gil,Barcelona,VIP,,1,156.32,156.32,2026-11-08,100.0,14,Regular
+CUST-1480,Iván Ramos Ruiz,Málaga,ESTANDAR,41,10,1215.39,121.54,2026-08-13,70.0,101,Regular
+CUST-0084,Irene Vazquez Gil,Desconocida,BASICO,52,7,549.46,78.49,2026-09-21,85.71,62,Regular
+CUST-1428,Iván Gutiérrez,Madrid,ESTANDAR,42,32,4713.94,147.31,2026-09-29,87.5,54,Champion
+CUST-1772,Cristina Díaz,Bilbao,ESTANDAR,44,14,1888.08,134.86,2026-11-22,76.92,0,Champion
+CUST-1444,Pablo Muñoz,Sevilla,BASICO,18,100,15998.89,159.99,2026-11-22,85.57,0,Champion
+CUST-1091,Carlos González López,Sevilla,ESTANDAR,50,145,18648.1,128.61,2026-11-21,86.11,1,Champion
+CUST-0015,Carlos Moreno Fernández,Madrid,BASICO,43,70,8486.73,121.24,2026-11-07,88.06,15,Champion
+CUST-1750,Carmen Jiménez,Barcelona,BASICO,44,1,170.59,170.59,2026-10-01,100.0,52,Regular
+CUST-0404,Manuel Navarro,Valencia,ESTANDAR,59,39,7660.52,196.42,2026-11-21,86.84,1,Champion
+CUST-1719,Rubén Pérez,Sevilla,BASICO,18,10,1294.88,129.49,2026-10-11,90.0,42,Regular
+CUST-0058,Marta Martín,Valencia,ESTANDAR,42,4,1511.63,377.91,2026-09-27,100.0,56,Regular
+CUST-1525,Laura Martínez Blanco,Barcelona,BASICO,36,14,1962.27,140.16,2026-10-19,78.57,34,Champion
+CUST-1352,Alejandro Martínez Domínguez,Sevilla,ESTANDAR,39,50,5018.47,100.37,2026-11-18,86.0,4,Champion
+CUST-1818,Maria Munoz,Valencia,ESTANDAR,18,6,640.42,106.74,2026-10-22,100.0,31,Regular
+CUST-0717,Irene Torres Castro,Barcelona,ESTANDAR,38,5,265.52,53.1,2026-09-24,100.0,59,Regular
+CUST-0313,Cristina Navarro,Valencia,SIN_SEGMENTO,30,21,5658.07,269.43,2026-11-21,100.0,1,Champion
+CUST-0630,Rubén Navarro,Madrid,BASICO,41,141,26073.45,184.92,2026-11-20,86.96,2,Champion
+CUST-0268,Joaquín Muñoz Martínez,Zaragoza,BASICO,53,14,1542.62,110.19,2026-09-01,92.86,82,Regular
+CUST-1843,Irene Romero,Valencia,BASICO,33,22,2038.16,92.64,2026-10-23,85.71,30,Champion
+CUST-0188,Joaquín Romero López,Valencia,VIP,22,7,584.62,83.52,2026-11-16,85.71,6,Regular
+CUST-1383,Daniel Vázquez,Sevilla,BASICO,38,21,1953.63,93.03,2026-11-18,95.24,4,Champion
+CUST-0595,Laura Ortega,Madrid,BASICO,27,146,19189.72,131.44,2026-11-18,84.72,4,Champion
+CUST-0638,Sara Ramírez Navarro,Zaragoza,BASICO,18,17,1670.49,98.26,2026-10-19,88.24,34,Regular
+CUST-1123,Nuria Pérez Alonso,Barcelona,BASICO,56,3,140.66,46.89,2026-09-25,100.0,58,Regular
+CUST-1094,Irene Gómez,Sevilla,ESTANDAR,45,91,15555.97,170.94,2026-11-20,84.27,2,Champion
+CUST-0545,Joaquín Castro Jiménez,Valladolid,BASICO,18,39,4304.99,110.38,2026-11-04,86.84,18,Champion
+CUST-1578,Francisco Ruiz,Málaga,ESTANDAR,29,9,2409.2,267.69,2026-10-27,88.89,26,Loyal High-Value
+CUST-1804,Iván Rodríguez,Barcelona,VIP,65,6,1339.05,223.17,2026-07-29,83.33,116,Regular
+CUST-1376,Ana Rodríguez,Bilbao,BASICO,50,10,1212.98,121.3,2026-07-15,100.0,130,At Risk / Churn
+CUST-0990,Francisco Martín,Sevilla,ESTANDAR,40,35,5719.48,163.41,2026-11-22,87.88,0,Champion
+CUST-1394,Daniel Gil Hernández,Zaragoza,BASICO,35,15,4224.0,281.6,2026-10-18,100.0,35,Champion
+CUST-0887,Alejandro Molina Álvarez,Madrid,VIP,52,22,4561.31,207.33,2026-10-08,90.48,45,Champion
+CUST-1941,Alejandro Álvarez,Madrid,VIP,31,8,704.01,88.0,2026-09-08,87.5,75,Regular
+CUST-1466,Rubén Jiménez,Madrid,VIP,62,19,2191.06,115.32,2026-11-05,78.95,17,Champion
+CUST-0314,Lucía Navarro,Palma,BASICO,59,169,29424.59,174.11,2026-11-20,90.96,2,Champion
+CUST-1661,Raquel Molina Ortega,Zaragoza,BASICO,66,9,753.77,83.75,2026-10-24,66.67,29,Regular
+CUST-1603,Javier Fernández Gil,Bilbao,BASICO,47,1,561.3,561.3,2026-01-21,100.0,305,At Risk / Churn
+CUST-1128,Joaquín Martín,Málaga,VIP,61,32,3086.16,96.44,2026-11-07,84.38,15,Champion
+CUST-0775,Pablo Ortega Ramírez,Málaga,ESTANDAR,25,176,19463.22,110.59,2026-11-22,86.05,0,Champion
+CUST-1819,Iván Ortega Vázquez,Palma,ESTANDAR,55,13,2750.73,211.59,2026-11-20,84.62,2,Champion
+CUST-0414,Beatriz Sánchez Ramos,Palma,SIN_SEGMENTO,40,3,786.37,262.12,2026-08-27,100.0,87,Regular
+CUST-0890,Paula Ramírez Martínez,Barcelona,ESTANDAR,45,25,3172.62,126.9,2026-10-26,96.0,27,Champion
+CUST-1716,Álvaro Fernández,Barcelona,SIN_SEGMENTO,54,154,29617.11,192.32,2026-11-11,87.42,11,Champion
+CUST-0618,David Gómez Molina,Madrid,VIP,26,10,722.49,72.25,2026-10-24,100.0,29,Regular
+CUST-0612,Beatriz Molina Serrano,Málaga,ESTANDAR,54,32,4566.27,142.7,2026-11-18,83.87,4,Champion
+CUST-1542,Elena García Navarro,Valencia,ESTANDAR,57,6,2337.42,389.57,2026-11-20,60.0,2,Loyal High-Value
+CUST-0915,Elena Domínguez Ruiz,Sevilla,ESTANDAR,29,4,863.27,215.82,2026-11-07,100.0,15,Regular
+CUST-0904,Iván Serrano Castro,Málaga,ESTANDAR,28,12,2381.2,198.43,2026-10-10,91.67,43,Champion
+CUST-1106,María Ortega Jiménez,Valladolid,ESTANDAR,34,41,10083.24,245.93,2026-11-14,80.49,8,Champion
+CUST-0256,Beatriz Gil Torres,Bilbao,SIN_SEGMENTO,18,91,11264.66,123.79,2026-11-12,89.01,10,Champion
+CUST-1510,José Ramos Gil,Barcelona,VIP,39,3,241.44,80.48,2026-07-21,100.0,124,At Risk / Churn
+CUST-0317,Carlos Ramos Alonso,Barcelona,BASICO,27,7,986.71,140.96,2026-10-16,100.0,37,Regular
+CUST-0216,Sara Jiménez Alonso,Valladolid,BASICO,18,30,4722.63,157.42,2026-11-17,76.67,5,Champion
+CUST-1264,Paula Díaz González,Valencia,BASICO,35,9,835.17,92.8,2026-09-25,88.89,58,Regular
+CUST-1610,Marta Gil Gil,Valencia,VIP,42,6,732.35,122.06,2026-11-19,100.0,3,Regular
+CUST-1410,Joaquín Fernández Domínguez,Bilbao,ESTANDAR,37,3,172.83,57.61,2026-11-11,100.0,11,Regular
+CUST-0118,Javier Hernández,Valencia,ESTANDAR,55,8,1227.46,153.43,2026-10-10,100.0,43,Regular
+CUST-0422,María Domínguez Castro,Madrid,ESTANDAR,29,6,957.82,159.64,2026-11-22,60.0,0,Regular
+CUST-1820,Mónica Ramírez López,Palma,BASICO,45,25,3304.37,132.17,2026-11-18,76.0,4,Champion
+CUST-0144,Rubén Molina Gutiérrez,Sevilla,ESTANDAR,33,4,265.89,66.47,2026-05-19,100.0,187,At Risk / Churn
+CUST-0805,Nuria Alonso,Zaragoza,ESTANDAR,30,7,871.64,124.52,2026-09-28,85.71,55,Regular
+CUST-0271,Rocío García,Barcelona,ESTANDAR,21,5,441.04,88.21,2026-07-18,100.0,127,At Risk / Churn
+CUST-1698,José Fernández Ruiz,Madrid,ESTANDAR,44,22,5049.01,229.5,2026-11-16,90.91,6,Champion
+CUST-0710,Inés Martínez,Madrid,ESTANDAR,35,4,433.73,108.43,2026-10-24,50.0,29,Regular
+CUST-1327,Javier Navarro Gil,Madrid,BASICO,21,15,1611.62,107.44,2026-10-27,100.0,26,Regular
+CUST-0522,José Gutiérrez,Bilbao,BASICO,54,7,1147.28,163.9,2026-11-12,85.71,10,Regular
+CUST-0311,Rubén Ruiz,Valencia,VIP,52,16,3080.92,192.56,2026-11-15,81.25,7,Champion
+CUST-1712,Cristina Hernández,Madrid,ESTANDAR,41,3,181.26,60.42,2026-07-30,100.0,115,Regular
+CUST-0814,Laura Molina,Madrid,ESTANDAR,44,10,1126.62,112.66,2026-11-09,90.0,13,Regular
+CUST-0415,Ana Ruiz Molina,Barcelona,ESTANDAR,18,10,3296.14,329.61,2026-10-27,70.0,26,Loyal High-Value
+CUST-1890,Mónica Gil Domínguez,Madrid,ESTANDAR,48,7,1914.33,273.48,2026-10-05,71.43,48,Loyal High-Value
+CUST-0016,Joaquín Muñoz,Barcelona,ESTANDAR,49,41,7822.23,190.79,2026-11-22,94.87,0,Champion
+CUST-0321,Cristina Ortega,Barcelona,BASICO,18,10,1648.99,164.9,2026-09-28,80.0,55,Regular
+CUST-1132,Pablo Castro Navarro,Barcelona,ESTANDAR,67,7,1589.61,227.09,2026-11-08,85.71,14,Regular
+CUST-1882,Carlos Álvarez,Sevilla,BASICO,45,15,2101.35,140.09,2026-11-22,85.71,0,Champion
+CUST-0884,Carmen Romero,Madrid,ESTANDAR,60,6,1265.3,210.88,2026-10-13,100.0,40,Regular
+CUST-0957,Miguel Vázquez,Bilbao,BASICO,27,5,242.74,48.55,2026-10-21,100.0,32,Regular
+CUST-1119,Marta Ramos Rodríguez,Madrid,SIN_SEGMENTO,18,9,1839.73,204.41,2026-10-01,100.0,52,Loyal High-Value
+CUST-1092,Miguel Domínguez,Málaga,BASICO,36,57,6528.12,114.53,2026-10-28,78.18,25,Champion
+CUST-1838,Álvaro Martínez Ramos,Valencia,ESTANDAR,53,6,500.15,83.36,2026-10-24,66.67,29,Regular
+CUST-1532,Alvaro Martin Gil,Valencia,BASICO,50,29,4468.93,154.1,2026-10-30,85.71,23,Champion
+CUST-1078,Lucía Navarro,Madrid,BASICO,27,3,120.43,40.14,2026-09-26,100.0,57,Regular
+CUST-0576,Iván Fernández Fernández,Madrid,SIN_SEGMENTO,83,8,1081.23,135.15,2026-08-09,75.0,105,Regular
+CUST-0712,David Navarro,Barcelona,BASICO,72,12,1537.3,128.11,2026-08-16,91.67,98,Regular
+CUST-0995,Rubén Gil Jiménez,Barcelona,ESTANDAR,52,9,999.33,111.04,2026-09-29,88.89,54,Regular
+CUST-0636,Carlos Romero Rodríguez,Madrid,VIP,45,5,452.19,90.44,2026-08-13,80.0,101,Regular
+CUST-1566,Pablo Gil Martínez,Madrid,ESTANDAR,24,3,267.41,89.14,2026-06-05,100.0,170,At Risk / Churn
+CUST-1191,Carlos Hernández,Madrid,BASICO,60,2,117.84,58.92,2026-06-02,100.0,173,At Risk / Churn
+CUST-1436,Cristina Gómez Moreno,Madrid,BASICO,76,10,1070.75,107.08,2026-11-21,88.89,1,Regular
+CUST-1968,Cristina García Álvarez,Madrid,BASICO,23,11,1376.02,125.09,2026-11-07,81.82,15,Regular
+CUST-0031,María Pérez,Barcelona,BASICO,34,20,2476.16,123.81,2026-11-03,90.0,19,Champion
+CUST-0626,Francisco Muñoz,Barcelona,BASICO,44,22,3568.62,162.21,2026-10-30,71.43,23,Champion
+CUST-0850,Antonio Fernández Domínguez,Palma,ESTANDAR,45,8,522.37,65.3,2026-09-18,87.5,65,Regular
+CUST-0989,Laura Rodríguez Fernández,Barcelona,BASICO,21,6,1524.95,254.16,2026-05-28,83.33,178,At Risk / Churn
+CUST-0620,Laura Martínez Fernández,Barcelona,VIP,24,7,398.74,56.96,2026-11-04,71.43,18,Regular
+CUST-1990,Marta Ruiz Martín,Barcelona,ESTANDAR,35,40,4440.59,111.01,2026-11-21,89.74,1,Champion
+CUST-0231,Pablo Gil López,Madrid,VIP,27,4,419.82,104.96,2026-07-08,50.0,137,At Risk / Churn
+CUST-1646,Ana Romero,Valencia,BASICO,82,3,305.45,101.82,2026-11-05,100.0,17,Regular
+CUST-1397,Sara Gil Sánchez,Bilbao,VIP,24,8,2385.93,298.24,2026-08-14,100.0,100,Loyal High-Value
+CUST-1255,Rocío Alonso Pérez,Barcelona,VIP,45,37,3932.71,106.29,2026-11-19,97.3,3,Champion
+CUST-1463,Manuel Blanco Álvarez,Madrid,ESTANDAR,36,7,839.6,119.94,2026-06-30,85.71,145,At Risk / Churn
+CUST-0998,Raquel López Martínez,Madrid,ESTANDAR,44,10,934.13,93.41,2026-09-02,80.0,81,Regular
+CUST-1364,Beatriz Romero Ramos,Madrid,BASICO,54,2,250.65,125.33,2026-04-26,100.0,210,At Risk / Churn
+CUST-0570,Inés Ramos Díaz,Barcelona,ESTANDAR,51,6,1288.8,214.8,2026-10-18,83.33,35,Regular
+CUST-0257,Lucía Domínguez Ruiz,Sevilla,BASICO,55,12,4995.23,416.27,2026-11-21,90.91,1,Champion
+CUST-1278,Daniel Castro,Málaga,BASICO,22,11,3352.23,304.75,2026-11-02,100.0,20,Champion
+CUST-0217,Sara Gómez,Bilbao,BASICO,23,13,2432.44,187.11,2026-11-16,83.33,6,Champion
+CUST-0192,Alejandro Muñoz,Madrid,ESTANDAR,59,6,420.91,70.15,2026-08-15,100.0,99,Regular
+CUST-1987,José Martínez Romero,Barcelona,ESTANDAR,34,2,90.32,45.16,2026-08-18,100.0,96,Regular
+CUST-1056,Alejandro Ruiz López,Barcelona,ESTANDAR,26,26,5964.05,229.39,2026-11-21,88.0,1,Champion
+CUST-1069,Ana Ruiz Hernández,Bilbao,ESTANDAR,60,10,1661.28,166.13,2026-11-19,90.0,3,Regular
+CUST-1312,Joaquin Martin Perez,Valencia,ESTANDAR,48,7,735.61,105.09,2026-09-06,100.0,77,Regular
+CUST-0931,Nuria López García,Málaga,ESTANDAR,54,7,1073.71,153.39,2026-10-17,85.71,36,Regular
+CUST-0213,José Romero Alonso,Málaga,ESTANDAR,60,7,1277.25,182.46,2026-07-20,100.0,125,At Risk / Churn
+CUST-1375,Sergio Martínez,Madrid,BASICO,46,4,410.09,102.52,2026-09-07,75.0,76,Regular
+CUST-1089,Mónica Alonso Martín,Barcelona,ESTANDAR,35,12,2428.31,202.36,2026-11-05,91.67,17,Champion
+CUST-0239,Elena Martín Ramírez,Palma,VIP,27,5,426.91,85.38,2026-06-25,80.0,150,At Risk / Churn
+CUST-1937,Marta Gutiérrez Gil,Madrid,BASICO,53,13,750.71,57.75,2026-09-16,84.62,67,Regular
+CUST-0506,Raquel Muñoz Castro,Bilbao,BASICO,24,10,1393.61,139.36,2026-11-15,100.0,7,Regular
+CUST-1841,Cristina Navarro,Valencia,BASICO,33,51,8854.65,173.62,2026-11-20,88.0,2,Champion
+CUST-1122,Alejandro Martín Ortega,Valencia,ESTANDAR,47,16,1568.2,98.01,2026-11-05,93.75,17,Regular
+CUST-0866,Irene López Jiménez,Barcelona,ESTANDAR,32,6,798.15,133.03,2026-09-24,100.0,59,Regular
+CUST-0870,Manuel Torres Ortega,Barcelona,BASICO,33,8,1409.22,176.15,2026-07-13,100.0,132,At Risk / Churn
+CUST-0457,Sergio Navarro Fernández,Zaragoza,SIN_SEGMENTO,33,7,1466.46,209.49,2026-07-22,100.0,123,At Risk / Churn
+CUST-0474,Pablo García,Madrid,ESTANDAR,53,15,1691.02,112.73,2026-10-25,80.0,28,Regular
+CUST-1262,Álvaro Castro,Madrid,VIP,51,9,1020.35,113.37,2026-10-18,77.78,35,Regular
+CUST-0462,Nuria Gómez Ramírez,Valencia,SIN_SEGMENTO,35,9,807.66,89.74,2026-10-15,77.78,38,Regular
+CUST-0559,Laura Navarro Ramos,Madrid,SIN_SEGMENTO,44,13,4064.01,312.62,2026-10-30,69.23,23,Champion
+CUST-1898,Álvaro Ramos,Valencia,SIN_SEGMENTO,71,9,805.12,89.46,2026-10-21,100.0,32,Regular
+CUST-0251,Sara Ruiz Moreno,Bilbao,SIN_SEGMENTO,79,20,2260.07,113.0,2026-11-17,72.22,5,Champion
+CUST-0829,Carlos Fernández,Madrid,ESTANDAR,37,6,1280.0,213.33,2026-04-26,66.67,210,At Risk / Churn
+CUST-1369,Cristina Romero Ortega,Madrid,BASICO,33,13,1400.61,107.74,2026-09-16,76.92,67,Regular
+CUST-0810,Lucía Gil,Barcelona,BASICO,38,36,4922.61,136.74,2026-11-21,91.18,1,Champion
+CUST-0713,Beatriz Gómez Moreno,Madrid,BASICO,50,6,453.29,75.55,2026-11-09,66.67,13,Regular
+CUST-1470,David Hernández Molina,Madrid,SIN_SEGMENTO,31,6,505.62,84.27,2026-09-06,100.0,77,Regular
+CUST-1708,Raquel Serrano,Madrid,BASICO,31,17,4652.68,273.69,2026-11-01,64.71,21,Champion
+CUST-0572,Paula Ramos,Barcelona,ESTANDAR,51,10,1261.02,126.1,2026-11-09,88.89,13,Regular
+CUST-1214,María Torres,Málaga,ESTANDAR,50,13,1688.85,129.91,2026-11-16,75.0,6,Regular
+CUST-0478,Sergio Torres,Valladolid,ESTANDAR,46,5,346.95,69.39,2026-08-06,80.0,108,Regular
+CUST-0744,Marta Ramírez Ortega,Barcelona,ESTANDAR,45,10,705.45,70.55,2026-11-01,100.0,21,Regular
+CUST-1464,Nuriagómez Martín,Madrid,SIN_SEGMENTO,29,18,2266.14,125.9,2026-09-19,88.89,64,Champion
+CUST-0781,Antonio Alonso Fernández,Barcelona,VIP,52,10,1306.71,130.67,2026-09-26,88.89,57,Regular
+CUST-0260,Álvaro Álvarez,Palma,BASICO,42,6,601.1,100.18,2026-10-12,100.0,41,Regular
+CUST-0727,Elena Gutiérrez Alonso,Zaragoza,ESTANDAR,54,16,1503.72,93.98,2026-11-10,93.75,12,Regular
+CUST-1684,David Hernández,Bilbao,ESTANDAR,38,4,211.01,52.75,2026-10-19,75.0,34,Regular
+CUST-0802,Iván Sánchez Hernández,Barcelona,ESTANDAR,64,4,543.87,135.97,2026-11-15,100.0,7,Regular
+CUST-1568,Adrián Gil,Barcelona,BASICO,61,12,1096.76,91.4,2026-11-21,81.82,1,Regular
+CUST-0252,Elena Romero Fernández,Barcelona,BASICO,41,15,4700.93,313.4,2026-11-11,73.33,11,Champion
+CUST-0004,Laura Ramos Alonso,Valencia,BASICO,26,8,2549.1,318.64,2026-11-05,75.0,17,Loyal High-Value
+CUST-0979,Mónica Vázquez Navarro,Valencia,BASICO,28,10,913.01,91.3,2026-10-22,100.0,31,Regular
+CUST-1435,Carlos Serrano Ramos,Madrid,BASICO,61,10,2852.95,285.29,2026-10-08,80.0,45,Loyal High-Value
+CUST-0647,Elena Fernández Hernández,Barcelona,BASICO,28,11,1970.95,179.18,2026-10-12,100.0,41,Champion
+CUST-0969,Carmen Molina Pérez,Sevilla,ESTANDAR,35,9,2348.66,260.96,2026-11-19,87.5,3,Loyal High-Value
+CUST-1647,Javier Sánchez Fernández,Málaga,ESTANDAR,43,35,4494.83,128.42,2026-11-03,97.14,19,Champion
+CUST-1130,Miguel Díaz Rodríguez,Barcelona,BASICO,54,7,720.3,102.9,2026-07-13,100.0,132,At Risk / Churn
+CUST-0159,José García Sánchez,Valencia,VIP,67,6,969.82,161.64,2026-09-05,83.33,78,Regular
+CUST-1459,Elena Gómez Martínez,Zaragoza,VIP,18,7,731.85,104.55,2026-09-25,100.0,58,Regular
+CUST-0302,Pablo García,Madrid,BASICO,32,8,592.59,74.07,2026-11-07,87.5,15,Regular
+CUST-1832,Elena Gutiérrez Pérez,Valencia,ESTANDAR,18,12,853.52,71.13,2026-11-20,90.91,2,Regular
+CUST-0463,Iván Ramos Ruiz,Sevilla,ESTANDAR,58,4,390.08,97.52,2026-07-24,75.0,121,At Risk / Churn
+CUST-1233,Miguel Jiménez,Madrid,ESTANDAR,68,4,2066.44,516.61,2026-10-17,100.0,36,Loyal High-Value
+CUST-1343,Raquel Molina Rodríguez,Madrid,BASICO,48,10,868.44,86.84,2026-10-21,66.67,32,Regular
+CUST-0672,Elena Ruiz,Madrid,VIP,28,34,3667.38,107.86,2026-11-12,88.24,10,Champion
+CUST-0809,Pablo Torres Serrano,Zaragoza,BASICO,35,8,717.27,89.66,2026-09-21,75.0,62,Regular
+CUST-1007,Adrián Romero Álvarez,Madrid,ESTANDAR,27,3,112.0,37.33,2026-10-18,100.0,35,Regular
+CUST-1969,Alejandro Molina Ramírez,Bilbao,ESTANDAR,39,4,1602.39,400.6,2026-10-03,75.0,50,Regular
+CUST-1110,Manuel Ruiz Martín,Madrid,VIP,43,10,1463.53,146.35,2026-11-18,100.0,4,Regular
+CUST-0541,David Rodríguez Fernández,Barcelona,BASICO,53,4,1175.9,293.98,2026-10-06,75.0,47,Regular
+CUST-1702,Beatriz Ortega,Barcelona,ESTANDAR,45,3,176.21,58.74,2026-07-13,100.0,132,At Risk / Churn
+CUST-0376,María Gil Martínez,Barcelona,ESTANDAR,53,4,342.07,85.52,2026-11-17,75.0,5,Regular
+CUST-0987,Elena Blanco,Zaragoza,BASICO,63,4,139.43,34.86,2026-10-26,75.0,27,Regular
+CUST-1721,Alejandro García,Málaga,ESTANDAR,62,8,886.71,110.84,2026-11-03,100.0,19,Regular
+CUST-0146,Daniel Vázquez López,Sevilla,SIN_SEGMENTO,28,11,1025.55,93.23,2026-10-10,90.0,43,Regular
+CUST-1417,Francisco Moreno Ramírez,Madrid,ESTANDAR,36,8,645.35,80.67,2026-11-11,87.5,11,Regular
+CUST-1704,Antonio Gil,Palma,SIN_SEGMENTO,50,6,691.44,115.24,2026-09-08,100.0,75,Regular
+CUST-1555,Lucía Molina Pérez,Valencia,ESTANDAR,40,7,1288.02,184.0,2026-11-12,71.43,10,Regular
+CUST-0728,Paula Sánchez,Palma,ESTANDAR,40,19,2742.91,144.36,2026-10-18,84.21,35,Champion
+CUST-1583,Álvaro Sánchez Álvarez,Barcelona,ESTANDAR,52,3,254.26,84.75,2026-02-04,100.0,291,At Risk / Churn
+CUST-0817,Antonio Jiménez Álvarez,Madrid,ESTANDAR,58,14,2227.7,159.12,2026-10-17,71.43,36,Champion
+CUST-0484,Iván Hernández Hernández,Bilbao,BASICO,32,28,5722.12,204.36,2026-11-13,82.14,9,Champion
+CUST-1355,Inés Torres Romero,Palma,BASICO,32,39,7982.36,204.68,2026-11-22,63.16,0,Champion
+CUST-0928,Paula Ortega Martínez,Bilbao,VIP,37,39,5255.25,134.75,2026-11-22,81.58,0,Champion
+CUST-1541,Carmen Ramos Castro,Madrid,VIP,22,5,839.14,167.83,2026-10-27,100.0,26,Regular
+CUST-1877,María Serrano Vázquez,Barcelona,BASICO,50,10,1706.82,170.68,2026-11-13,88.89,9,Regular
+CUST-1363,Álvaro Rodríguez Castro,Madrid,ESTANDAR,32,11,991.61,90.15,2026-08-24,81.82,90,Regular
+CUST-0603,Rubén Jiménez Vázquez,Madrid,BASICO,18,7,960.3,137.19,2026-10-29,83.33,24,Regular
+CUST-1962,María Ramírez,Valencia,ESTANDAR,37,19,1333.98,70.21,2026-11-13,78.95,9,Regular
+CUST-0908,Sara Martín Jiménez,Madrid,BASICO,40,6,457.02,76.17,2026-06-06,83.33,169,At Risk / Churn
+CUST-1982,Elena Martínez,Palma,ESTANDAR,49,9,1288.78,143.2,2026-08-21,88.89,93,Regular
+CUST-1473,Joaquín Hernández,Valencia,ESTANDAR,55,12,1839.19,153.27,2026-11-16,63.64,6,Champion
+CUST-0263,María Serrano,Barcelona,VIP,34,9,643.36,71.48,2026-11-18,88.89,4,Regular
+CUST-1560,Javier Martín Torres,Sevilla,ESTANDAR,56,7,804.64,114.95,2026-07-30,85.71,115,Regular
+CUST-0764,Francisco Ramos,Zaragoza,ESTANDAR,75,9,1036.72,115.19,2026-10-24,100.0,29,Regular
+CUST-0714,Alejandro Martín,Palma,SIN_SEGMENTO,27,9,725.13,80.57,2026-11-16,88.89,6,Regular
+CUST-1590,Laura López Ramírez,Sevilla,ESTANDAR,33,3,911.03,303.68,2026-07-01,100.0,144,At Risk / Churn
+CUST-0483,Rocío Alonso,Sevilla,BASICO,32,25,6131.68,245.27,2026-11-11,92.0,11,Champion
+CUST-1539,Marta Martín,Bilbao,ESTANDAR,54,7,366.67,52.38,2026-02-27,42.86,268,At Risk / Churn
+CUST-1263,Carlos Ramírez,Madrid,ESTANDAR,20,14,1382.4,98.74,2026-10-24,78.57,29,Regular
+CUST-1332,Nuria Gil,Barcelona,BASICO,23,26,7082.79,272.42,2026-10-11,73.08,42,Champion
+CUST-1483,Miguel Blanco,Palma,ESTANDAR,44,3,476.95,158.98,2026-11-18,100.0,4,Regular
+CUST-1508,Mónica Díaz Rodríguez,Valencia,ESTANDAR,24,4,751.03,187.76,2026-02-10,100.0,285,At Risk / Churn
+CUST-1901,María Molina Gutiérrez,Sevilla,SIN_SEGMENTO,26,3,85.47,28.49,2026-09-06,100.0,77,Regular
+CUST-0242,Miguel Navarro,Madrid,BASICO,56,6,367.03,61.17,2026-08-02,100.0,112,Regular
+CUST-0818,María Navarro Martínez,Madrid,VIP,64,5,610.1,122.02,2026-04-28,80.0,208,At Risk / Churn
+CUST-1883,Francisco Torres,Málaga,BASICO,36,15,2078.92,138.59,2026-11-16,86.67,6,Champion
+CUST-1971,Ana Hernández Romero,Valencia,ESTANDAR,52,2,118.33,59.17,2026-10-23,50.0,30,Regular
+CUST-1124,Paula Navarro,Bilbao,ESTANDAR,47,9,924.87,102.76,2026-11-06,100.0,16,Regular
+CUST-1290,Adrián Romero,Bilbao,BASICO,42,19,1929.72,101.56,2026-10-17,89.47,36,Champion
+CUST-1169,Cristina Gómez Muñoz,Barcelona,ESTANDAR,53,5,694.44,138.89,2026-06-28,80.0,147,At Risk / Churn
+CUST-1927,Beatriz Gutiérrez,Madrid,BASICO,41,9,1036.58,115.18,2026-08-21,77.78,93,Regular
+CUST-1027,David Castro,Barcelona,ESTANDAR,46,6,321.01,53.5,2026-11-16,100.0,6,Regular
+CUST-0232,Cristina Ruiz Gómez,Madrid,ESTANDAR,48,48,6246.09,130.13,2026-11-11,89.36,11,Champion
+CUST-0345,María Alonso,Madrid,ESTANDAR,53,14,1093.03,78.07,2026-11-20,100.0,2,Regular
+CUST-1867,Joaquín Castro,Madrid,ESTANDAR,55,10,2353.16,235.32,2026-11-22,100.0,0,Loyal High-Value
+CUST-0193,Ana García,Madrid,ESTANDAR,26,7,546.92,78.13,2026-08-05,71.43,109,Regular
+CUST-0465,Mónica Martínez Martínez,Madrid,BASICO,45,2,120.36,60.18,2026-07-30,100.0,115,Regular
+CUST-0461,David Hernández Vázquez,Madrid,BASICO,37,7,5055.31,722.19,2026-05-25,100.0,181,Loyal High-Value
+CUST-0800,Sergio García Hernández,Bilbao,BASICO,29,3,114.53,38.18,2026-06-27,100.0,148,At Risk / Churn
+CUST-0934,Joaquín Molina Torres,Madrid,SIN_SEGMENTO,37,17,1971.34,115.96,2026-10-04,100.0,49,Champion
+CUST-0326,Nuria López,Madrid,ESTANDAR,52,9,648.25,72.03,2026-11-02,87.5,20,Regular
+CUST-0298,Nuria Pérez González,Madrid,ESTANDAR,44,11,1648.67,149.88,2026-10-29,90.91,24,Regular
+CUST-0633,Álvaro Ramos García,Bilbao,BASICO,32,6,1112.19,185.37,2026-09-09,66.67,74,Regular
+CUST-0706,Inés Gil,Valladolid,BASICO,30,8,341.82,42.73,2026-08-17,87.5,97,Regular
+CUST-1930,Nuria López Torres,Palma,ESTANDAR,18,16,5100.81,318.8,2026-11-12,100.0,10,Champion
+CUST-0940,Álvaro Gutiérrez,Palma,BASICO,57,4,313.65,78.41,2026-03-28,100.0,239,At Risk / Churn
+CUST-0834,Pablo Gutiérrez,Madrid,ESTANDAR,60,12,1677.89,139.82,2026-10-25,100.0,28,Regular
+CUST-1507,María Jiménez,Barcelona,ESTANDAR,20,3,153.36,51.12,2026-07-24,100.0,121,At Risk / Churn
+CUST-0758,Joaquín Ramírez Rodríguez,Madrid,ESTANDAR,49,7,1034.35,147.76,2026-09-08,85.71,75,Regular
+CUST-0060,Miguel Martinez Ruiz,Sevilla,BASICO,55,5,2008.12,401.62,2026-11-14,80.0,8,Loyal High-Value
+CUST-0366,Mónica Molina García,Barcelona,BASICO,23,12,1480.32,123.36,2026-11-22,90.91,0,Regular
+CUST-0132,David Vázquez Romero,Barcelona,BASICO,46,11,903.77,82.16,2026-08-01,90.91,113,Regular
+CUST-0352,Lucía Vázquez Castro,Sevilla,BASICO,27,1,12.84,12.84,2026-01-19,100.0,307,At Risk / Churn
+CUST-0266,Sergio Ruiz Ramos,Madrid,BASICO,43,3,228.15,76.05,2026-10-09,50.0,44,Regular
+CUST-1454,Sergio Blanco,Barcelona,ESTANDAR,31,5,406.79,81.36,2026-11-11,60.0,11,Regular
+CUST-1413,Miguel Serrano Blanco,Madrid,ESTANDAR,35,6,481.12,80.19,2026-07-30,83.33,115,Regular
+CUST-0651,Lucía Moreno,Madrid,SIN_SEGMENTO,58,13,964.47,74.19,2026-08-15,76.92,99,Regular
+CUST-0013,Inés López,Palma,ESTANDAR,23,8,1708.66,213.58,2026-10-21,87.5,32,Regular
+CUST-0984,Carlos Gómez,Palma,ESTANDAR,46,6,538.07,89.68,2026-11-08,66.67,14,Regular
+CUST-0961,Álvaro Sánchez Gil,Sevilla,BASICO,48,3,495.4,165.13,2026-09-29,100.0,54,Regular
+CUST-0189,Paula Martín,Madrid,ESTANDAR,49,7,876.77,125.25,2026-10-25,71.43,28,Regular
+CUST-1910,Pablo Navarro López,Sevilla,BASICO,52,11,1152.34,104.76,2026-08-16,81.82,98,Regular
+CUST-0598,Paula Fernández,Barcelona,VIP,64,5,658.23,131.65,2026-09-23,100.0,60,Regular
+CUST-1103,María Vázquez,Valladolid,BASICO,18,6,478.51,79.75,2026-10-30,100.0,23,Regular
+CUST-1335,Miguel Gil López,Valladolid,ESTANDAR,18,5,958.65,191.73,2026-07-05,100.0,140,At Risk / Churn
+CUST-1018,Raquel López Torres,Bilbao,ESTANDAR,18,15,1420.21,94.68,2026-09-30,78.57,53,Regular
+CUST-1009,María Hernández Álvarez,Barcelona,ESTANDAR,45,6,634.29,105.71,2026-10-10,83.33,43,Regular
+CUST-1928,Miguel Muñoz Ramos,Zaragoza,ESTANDAR,36,2,65.16,32.58,2026-01-10,100.0,316,At Risk / Churn
+CUST-0177,Sergio González,Madrid,ESTANDAR,51,6,1263.04,210.51,2026-06-26,83.33,149,At Risk / Churn
+CUST-1182,Carmen González,Málaga,BASICO,49,6,456.62,76.1,2026-11-21,60.0,1,Regular
+CUST-0823,Marta Navarro Navarro,Valencia,ESTANDAR,42,7,804.65,114.95,2026-11-02,100.0,20,Regular
+CUST-0048,Francisco Gutiérrez,Bilbao,BASICO,51,6,285.79,47.63,2026-08-18,100.0,96,Regular
+CUST-0615,Javier Vázquez,Madrid,VIP,50,4,861.03,215.26,2026-08-02,100.0,112,Regular
+CUST-1324,Daniel Molina Gómez,Madrid,BASICO,32,9,1523.44,169.27,2026-11-17,77.78,5,Regular
+CUST-0225,Marta López García,Valencia,ESTANDAR,23,10,1226.68,122.67,2026-11-09,100.0,13,Regular
+CUST-0623,Marta Ruiz Martínez,Palma,ESTANDAR,39,5,291.5,58.3,2026-11-14,100.0,8,Regular
+CUST-0794,Elena García Sánchez,Madrid,SIN_SEGMENTO,52,3,97.63,32.54,2026-01-21,66.67,305,At Risk / Churn
+CUST-0543,María González,Zaragoza,ESTANDAR,50,5,1208.15,241.63,2026-07-19,80.0,126,At Risk / Churn
+CUST-1781,Laura García,Palma,SIN_SEGMENTO,62,13,3638.66,279.9,2026-10-07,84.62,46,Champion
+CUST-0439,Adrián Ramírez Domínguez,Madrid,VIP,45,7,2777.04,396.72,2026-11-02,71.43,20,Loyal High-Value
+CUST-1756,Carlos Ruiz,Palma,ESTANDAR,44,7,1745.85,249.41,2026-11-06,100.0,16,Loyal High-Value
+CUST-1834,Lucía González Torres,Sevilla,ESTANDAR,47,14,1415.64,101.12,2026-10-10,71.43,43,Regular
+CUST-1207,Sergio Romero Gonzalez,Madrid,BASICO,52,3,341.39,113.8,2026-10-06,66.67,47,Regular
+CUST-1230,Carlos González Blanco,Desconocida,ESTANDAR,35,5,424.77,84.95,2026-11-01,100.0,21,Regular
+CUST-0888,Alejandro Torres González,Bilbao,BASICO,18,4,501.77,125.44,2026-06-24,100.0,151,At Risk / Churn
+CUST-0981,Irene Ramírez Díaz,Valencia,BASICO,34,3,130.17,43.39,2026-11-08,100.0,14,Regular
+CUST-0613,Beatriz Gil Gil,Valladolid,ESTANDAR,63,7,748.0,106.86,2026-09-14,57.14,69,Regular
+CUST-0425,Irene González Blanco,Barcelona,ESTANDAR,40,5,561.08,112.22,2026-11-20,80.0,2,Regular
+CUST-0863,Rocío Molina Jiménez,Barcelona,VIP,34,8,529.96,66.25,2026-11-07,100.0,15,Regular
+CUST-1073,Mónica Jiménez,Málaga,BASICO,57,9,1395.99,155.11,2026-09-19,77.78,64,Regular
+CUST-1011,Elena Romero,Barcelona,VIP,31,6,1640.23,273.37,2026-10-17,50.0,36,Regular
+CUST-0426,Carmen Hernández Gil,Madrid,ESTANDAR,24,7,1928.96,275.57,2026-11-13,85.71,9,Loyal High-Value
+CUST-1887,Beatriz Gil Romero,Sevilla,BASICO,19,9,1016.19,112.91,2026-11-01,55.56,21,Regular
+CUST-1257,Iván Gómez Muñoz,Barcelona,BASICO,59,3,452.08,150.69,2026-06-15,66.67,160,At Risk / Churn
+CUST-1222,Adrián Pérez,Barcelona,BASICO,51,4,189.41,47.35,2026-11-08,100.0,14,Regular
+CUST-0988,Manuel García,Málaga,VIP,19,7,880.33,125.76,2026-09-28,100.0,55,Regular
+CUST-0057,Alejandro Castro Torres,Madrid,VIP,23,6,1716.01,286.0,2026-11-05,83.33,17,Regular
+CUST-1387,María Ramírez Gómez,Barcelona,ESTANDAR,59,4,444.42,111.11,2026-11-06,75.0,16,Regular
+CUST-0743,Álvaro García,Barcelona,ESTANDAR,33,8,1309.2,163.65,2026-10-11,85.71,42,Regular
+CUST-0394,Daniel Ortega,Madrid,ESTANDAR,21,5,1622.02,324.4,2026-11-03,80.0,19,Regular
+CUST-0431,Adrián Gutiérrez Blanco,Madrid,BASICO,58,10,2378.29,237.83,2026-10-03,90.0,50,Loyal High-Value
+CUST-0583,David Dominguez,Málaga,ESTANDAR,28,5,217.62,43.52,2026-07-18,100.0,127,At Risk / Churn
+CUST-0869,Daniel Jiménez Hernández,Madrid,BASICO,52,11,953.55,86.69,2026-09-29,72.73,54,Regular
+CUST-0577,Iván Domínguez,Madrid,VIP,47,4,1865.65,466.41,2026-07-28,100.0,117,Loyal High-Value
+CUST-1359,Alejandro Gutiérrez Ramos,Palma,SIN_SEGMENTO,55,8,2264.35,283.04,2026-11-02,100.0,20,Loyal High-Value
+CUST-0267,Marta Sánchez Domínguez,Madrid,SIN_SEGMENTO,29,18,3849.29,213.85,2026-11-04,100.0,18,Champion
+CUST-0324,Miguel Alonso Vázquez,Barcelona,BASICO,32,8,358.62,44.83,2026-10-16,75.0,37,Regular
+CUST-1373,Carmen Hernández González,Barcelona,ESTANDAR,30,20,4948.37,247.42,2026-11-04,88.89,18,Champion
+CUST-1133,Jose Alonso Gonzalez,Barcelona,BASICO,46,10,1427.98,142.8,2026-10-26,100.0,27,Regular
+CUST-1577,Adrián Álvarez,Zaragoza,ESTANDAR,31,7,293.74,41.96,2026-11-22,83.33,0,Regular
+CUST-1318,Rubén Serrano,Madrid,ESTANDAR,62,3,76.78,25.59,2026-11-15,100.0,7,Regular
+CUST-0568,Carlos Martínez,Valencia,BASICO,75,43,7040.14,163.72,2026-11-13,90.7,9,Champion
+CUST-0319,Daniel Hernández Ruiz,Sevilla,ESTANDAR,52,3,134.64,44.88,2026-11-12,100.0,10,Regular
+CUST-0950,Beatriz Molina Muñoz,Bilbao,BASICO,43,12,1124.68,93.72,2026-10-06,91.67,47,Regular
+CUST-0173,Pablo Navarro Martín,Madrid,ESTANDAR,22,14,2204.77,157.48,2026-10-25,92.86,28,Champion
+CUST-0737,Ana Gutiérrez Navarro,Palma,VIP,63,8,979.76,122.47,2026-08-29,87.5,85,Regular
+CUST-1087,Daniel Díaz,Málaga,SIN_SEGMENTO,48,1,99.5,99.5,2025-12-20,100.0,337,At Risk / Churn
+CUST-1416,Paula Pérez Muñoz,Valladolid,BASICO,38,6,982.2,163.7,2026-11-10,66.67,12,Regular
+CUST-0972,Rocío González Vázquez,Barcelona,BASICO,20,4,1373.68,343.42,2026-11-17,100.0,5,Regular
+CUST-1580,Rubén Martín,Valencia,VIP,52,3,929.33,309.78,2026-08-26,100.0,88,Regular
+CUST-1523,Migeul Hernández Jiménez,Málaga,ESTANDAR,47,3,159.48,53.16,2026-07-29,66.67,116,Regular
+CUST-0510,María Alonso Rodríguez,Valencia,ESTANDAR,51,11,1221.04,111.0,2026-10-15,90.91,38,Regular
+CUST-0900,Elena Ramírez,Barcelona,ESTANDAR,30,3,925.04,308.35,2026-06-21,100.0,154,At Risk / Churn
+CUST-0360,Rocío Molina,Barcelona,BASICO,53,5,1261.27,252.25,2026-06-16,100.0,159,At Risk / Churn
+CUST-1693,Mgiuel Alonso Romero,Madrid,SIN_SEGMENTO,39,7,1175.23,167.89,2026-10-08,85.71,45,Regular
+CUST-0244,Javier Gutiérrez,Madrid,BASICO,52,6,710.89,118.48,2026-11-14,100.0,8,Regular
+CUST-0459,Antonio Gil,Palma,VIP,18,7,649.94,92.85,2026-07-31,85.71,114,Regular
+CUST-0876,Inés Moreno,Madrid,BASICO,58,3,913.01,304.34,2026-11-22,100.0,0,Regular
+CUST-0702,Paula García Romero,Barcelona,ESTANDAR,20,3,161.88,53.96,2026-10-29,66.67,24,Regular
+CUST-0116,Sergio Martín Jiménez,Palma,BASICO,44,3,1064.43,354.81,2026-06-22,100.0,153,At Risk / Churn
+CUST-0243,Francisco Martín Blanco,Palma,ESTANDAR,38,9,1284.07,142.67,2026-09-05,77.78,78,Regular
+CUST-0387,Cristina Navarro González,Barcelona,ESTANDAR,39,4,1120.05,280.01,2026-09-09,75.0,74,Regular
+CUST-1381,Paula García,Madrid,ESTANDAR,40,4,458.71,114.68,2026-11-11,75.0,11,Regular
+CUST-1447,Lucía Romero Díaz,Madrid,ESTANDAR,36,6,1463.23,243.87,2026-07-22,33.33,123,At Risk / Churn
+CUST-1879,Adrián López Blanco,Madrid,BASICO,63,4,187.38,46.85,2026-10-26,100.0,27,Regular
+CUST-0441,Joaquín Castro,Málaga,ESTANDAR,29,12,1190.44,99.2,2026-11-02,91.67,20,Regular
+CUST-0437,Alejandro Serrano,Málaga,BASICO,19,7,211.9,30.27,2026-06-30,100.0,145,At Risk / Churn
+CUST-1162,Carmen Álvarez Ortega,Desconocida,ESTANDAR,46,8,1038.69,129.84,2026-10-13,87.5,40,Regular
+CUST-1933,Nuria Domínguez,Barcelona,BASICO,63,3,639.14,213.05,2026-07-05,100.0,140,At Risk / Churn
+CUST-1131,Sergio Jimenez Navarro,Barcelona,ESTANDAR,66,8,794.14,99.27,2026-11-17,75.0,5,Regular
+CUST-0605,Mónica López Navarro,Barcelona,VIP,49,3,260.0,86.67,2026-08-02,100.0,112,Regular
+CUST-1609,Rocío Pérez Ramírez,Sevilla,VIP,19,4,309.36,77.34,2026-10-28,75.0,25,Regular
+CUST-1886,Joaquín Fernández Alonso,Valladolid,ESTANDAR,38,3,341.0,113.67,2026-11-22,100.0,0,Regular
+CUST-0958,Irene Rodríguez Jiménez,Madrid,BASICO,41,3,388.11,129.37,2026-09-04,100.0,79,Regular
+CUST-0066,Inés Alonso,Madrid,ESTANDAR,18,6,789.07,131.51,2026-11-21,100.0,1,Regular
+CUST-1000,Mónica Gutiérrez Moreno,Barcelona,BASICO,66,5,443.17,88.63,2026-11-04,100.0,18,Regular
+CUST-0609,Cristina Torres,Madrid,BASICO,35,2,160.45,80.23,2026-10-05,100.0,48,Regular
+CUST-0849,Javier Gutiérrez López,Madrid,VIP,53,7,479.19,68.46,2026-11-21,83.33,1,Regular
+CUST-0283,María Ortega,Valencia,BASICO,47,11,1526.53,138.78,2026-11-01,81.82,21,Regular
+CUST-0513,Marta Jiménez González,Barcelona,ESTANDAR,36,1,626.34,626.34,2026-11-06,100.0,16,Regular
+CUST-0856,Irene García Molina,Madrid,ESTANDAR,38,4,319.07,79.77,2026-09-01,100.0,82,Regular
+CUST-0893,Francisco López Pérez,Barcelona,BASICO,24,4,503.61,125.9,2026-05-26,100.0,180,At Risk / Churn
+CUST-0723,Joaquín Romero,Sevilla,ESTANDAR,50,9,1214.1,134.9,2026-11-14,100.0,8,Regular
+CUST-1341,Marta Gómez Hernández,Madrid,BASICO,62,3,497.26,165.75,2026-07-05,100.0,140,At Risk / Churn
+CUST-1728,Alejandro Gil,Madrid,ESTANDAR,25,5,477.92,95.58,2026-11-10,80.0,12,Regular
+CUST-0278,Álvaro Domínguez Álvarez,Barcelona,ESTANDAR,53,7,1284.47,183.5,2026-10-21,85.71,32,Regular
+CUST-1729,Pablo Rodríguez,Madrid,BASICO,18,2,923.78,461.89,2026-05-23,50.0,183,At Risk / Churn
+CUST-1064,Marta López,Zaragoza,SIN_SEGMENTO,18,12,1469.52,122.46,2026-08-17,91.67,97,Regular
+CUST-0798,Manuel Romero Gutiérrez,Madrid,BASICO,61,8,1724.14,215.52,2026-08-30,75.0,84,Regular
+CUST-0495,Francisco Fernández,Málaga,BASICO,31,9,897.82,99.76,2026-11-09,77.78,13,Regular
+CUST-1660,Rubén Romero,Bilbao,ESTANDAR,40,9,734.53,81.61,2026-11-18,100.0,4,Regular
+CUST-1685,Javier Pérez Ramírez,Madrid,BASICO,49,5,862.66,172.53,2026-10-15,100.0,38,Regular
+CUST-1989,Francisco Ortega Martín,Madrid,BASICO,37,4,263.77,65.94,2026-01-16,75.0,310,At Risk / Churn
+CUST-0756,Daniel Blanco,Valladolid,VIP,51,10,786.93,78.69,2026-11-15,100.0,7,Regular
+CUST-0921,Carmen Díaz Hernández,Madrid,ESTANDAR,31,7,658.2,94.03,2026-10-31,85.71,22,Regular
+CUST-1888,Elena García,Zaragoza,VIP,31,9,1552.25,172.47,2026-11-04,77.78,18,Regular
+CUST-0018,Francisco Fernández,Madrid,ESTANDAR,56,7,443.7,63.39,2026-10-06,100.0,47,Regular
+CUST-1393,Iván Sánchez Molina,Zaragoza,ESTANDAR,76,3,855.33,285.11,2026-10-22,66.67,31,Regular
+CUST-0234,Manuel Ortega Vázquez,Bilbao,BASICO,40,8,1327.93,165.99,2026-08-11,87.5,103,Regular
+CUST-1176,Raquel López Romero,Barcelona,BASICO,51,5,814.46,162.89,2026-09-26,100.0,57,Regular
+CUST-0749,Joaquín Alonso Martínez,Desconocida,ESTANDAR,50,4,660.12,165.03,2026-03-09,100.0,258,At Risk / Churn
+CUST-1217,Ana González Gutiérrez,Valencia,BASICO,45,5,601.27,120.25,2026-11-03,60.0,19,Regular
+CUST-1040,Carmen Vázquez Jiménez,Zaragoza,ESTANDAR,37,4,1729.48,432.37,2026-10-19,75.0,34,Loyal High-Value
+CUST-1400,Mónica Ortega,Sevilla,BASICO,67,5,368.89,73.78,2026-10-25,80.0,28,Regular
+CUST-1316,Francisco Martín,Madrid,BASICO,39,3,300.6,100.2,2026-08-31,66.67,83,Regular
+CUST-1663,Álvaro Moreno,Zaragoza,VIP,38,12,1313.84,109.49,2026-11-22,90.91,0,Regular
+CUST-1441,Rubén Martín Moreno,Bilbao,ESTANDAR,38,7,1916.85,273.84,2026-10-03,85.71,50,Loyal High-Value
+CUST-1768,Pablo Pérez García,Barcelona,BASICO,35,5,311.17,62.23,2026-11-19,100.0,3,Regular
+CUST-0835,Rubén Hernández,Palma,ESTANDAR,54,8,876.56,109.57,2026-07-20,87.5,125,At Risk / Churn
+CUST-1945,Ana Navarro López,Madrid,VIP,66,3,195.37,65.12,2026-11-11,100.0,11,Regular
+CUST-0398,Carlos Ramos Muñoz,Barcelona,ESTANDAR,58,4,1445.43,361.36,2026-10-20,100.0,33,Regular
+CUST-0533,Álvaro Rodríguez Romero,Bilbao,BASICO,36,2,282.3,141.15,2026-07-03,100.0,142,At Risk / Churn
+CUST-1351,Paula Ramírez Sánchez,Madrid,BASICO,49,7,345.5,49.36,2026-09-13,50.0,70,Regular
+CUST-1979,Alejandro Martínez Molina,Málaga,VIP,50,5,1666.29,333.26,2026-08-25,80.0,89,Regular
+CUST-0927,María Gil,Barcelona,ESTANDAR,37,9,1084.37,120.49,2026-11-08,88.89,14,Regular
+CUST-0976,Pablo Sinchez Rodríguez,Sevilla,BASICO,45,6,924.41,154.07,2026-05-02,100.0,204,At Risk / Churn
+CUST-1342,Elena Vázquez Romero,Bilbao,ESTANDAR,42,3,429.35,143.12,2026-09-26,100.0,57,Regular
+CUST-1940,Cristina González Navarro,Valencia,BASICO,52,5,860.28,172.06,2026-02-14,80.0,281,At Risk / Churn
+CUST-1350,Beatriz Díaz Martínez,Madrid,ESTANDAR,50,5,299.3,59.86,2026-10-17,60.0,36,Regular
+CUST-1589,Marta Rodríguez Gil,Madrid,SIN_SEGMENTO,40,5,1592.69,318.54,2026-11-16,75.0,6,Regular
+CUST-1154,Irene Gil Domínguez,Madrid,BASICO,42,10,2075.76,207.58,2026-11-01,80.0,21,Loyal High-Value
+CUST-0406,Antonio Ramos González,Madrid,BASICO,34,11,2867.62,260.69,2026-11-20,90.91,2,Champion
+CUST-1145,José Pérez Álvarez,Málaga,BASICO,40,4,292.09,73.02,2026-07-16,75.0,129,At Risk / Churn
+CUST-0632,Inés Gil López,Sevilla,ESTANDAR,42,13,3256.56,250.5,2026-08-11,84.62,103,Loyal High-Value
+CUST-0732,Raquel Martínez Torres,Madrid,VIP,37,8,667.01,83.38,2026-10-27,100.0,26,Regular
+CUST-0498,David González,Barcelona,BASICO,18,4,89.71,22.43,2026-06-08,100.0,167,At Risk / Churn
+CUST-0736,Adrián Molina Domínguez,Barcelona,BASICO,38,6,564.47,94.08,2026-10-21,83.33,32,Regular
+CUST-0740,José Blanco,Madrid,ESTANDAR,64,2,73.09,36.55,2026-11-10,100.0,12,Regular
+CUST-0327,Manuel Moreno,Barcelona,ESTANDAR,43,3,256.6,85.53,2026-08-13,100.0,101,Regular
+CUST-0020,Carmen Navarro Castro,Desconocida,VIP,51,6,204.16,34.03,2026-09-12,83.33,71,Regular
+CUST-1572,David Rodríguez Gil,Madrid,ESTANDAR,41,2,91.93,45.97,2026-09-25,50.0,58,Regular
+CUST-1377,Daniel Castro Hernández,Madrid,BASICO,22,4,792.89,198.22,2026-11-21,100.0,1,Regular
+CUST-0199,Daniel Ruiz,Barcelona,ESTANDAR,32,5,4946.38,989.28,2026-11-10,100.0,12,Loyal High-Value
+CUST-1600,Daniel Pérez,Sevilla,BASICO,36,4,1058.99,264.75,2026-10-31,100.0,22,Regular
+CUST-1354,Carmen Navarro,Barcelona,ESTANDAR,34,6,848.77,141.46,2026-06-29,66.67,146,At Risk / Churn
+CUST-1461,Beatriz Torres Pérez,Sevilla,BASICO,36,3,384.11,128.04,2026-05-30,100.0,176,At Risk / Churn
+CUST-0523,Joaquín Pérez,Madrid,ESTANDAR,34,5,599.09,119.82,2026-08-14,100.0,100,Regular
+CUST-1715,Francisco Ortega,Barcelona,SIN_SEGMENTO,57,3,317.81,105.94,2026-08-11,100.0,103,Regular
+CUST-1584,Miguel Muñoz Molina,Madrid,ESTANDAR,54,5,733.92,146.78,2026-08-28,100.0,86,Regular
+CUST-0160,Daniel Pérez Molina,Bilbao,SIN_SEGMENTO,31,11,1265.31,115.03,2026-10-23,100.0,30,Regular
+CUST-0411,Beatriz Martín,Palma,BASICO,59,5,501.38,100.28,2026-11-03,100.0,19,Regular
+CUST-1253,Paula Blanco Pérez,Valencia,BASICO,33,1,50.71,50.71,2026-11-07,100.0,15,Regular
+CUST-1050,Francisco Sánchez Muñoz,Zaragoza,BASICO,35,10,1037.15,103.72,2026-11-14,80.0,8,Regular
+CUST-1822,Adrián Ruiz Domínguez,Valencia,BASICO,51,4,647.84,161.96,2026-08-16,75.0,98,Regular
+CUST-0813,Daniel Muñoz,Madrid,BASICO,43,8,1223.32,152.92,2026-10-16,87.5,37,Regular
+CUST-0772,Lucía Serrano Ruiz,Valencia,ESTANDAR,27,6,573.08,95.51,2026-10-17,100.0,36,Regular
+CUST-0657,José Díaz Hernández,Madrid,ESTANDAR,56,5,448.51,89.7,2026-10-31,60.0,22,Regular
+CUST-1371,Antonio Ruiz Blanco,Barcelona,ESTANDAR,35,4,1224.56,306.14,2026-07-05,75.0,140,At Risk / Churn
+CUST-0152,Carmen Gómez Navarro,Desconocida,ESTANDAR,18,1,32.02,32.02,2026-02-09,100.0,286,At Risk / Churn
+CUST-1811,Rubén Torres,Madrid,ESTANDAR,25,4,391.69,97.92,2026-08-22,100.0,92,Regular
+CUST-0937,Miguel Hernández Martín,Madrid,BASICO,21,2,60.71,30.36,2026-05-25,50.0,181,At Risk / Churn
+CUST-2000,Antonio Ramírez,Barcelona,ESTANDAR,38,4,200.14,50.04,2026-09-02,75.0,81,Regular
+CUST-1060,Irene Ramos,Barcelona,ESTANDAR,50,4,505.63,126.41,2026-05-10,100.0,196,At Risk / Churn
+CUST-1074,Laura López Vázquez,Barcelona,BASICO,34,5,407.92,81.58,2026-09-09,100.0,74,Regular
+CUST-0098,Laura Romero Serrano,Sevilla,ESTANDAR,48,4,504.24,126.06,2026-10-28,75.0,25,Regular
+CUST-1330,Raquel Ortega,Málaga,SIN_SEGMENTO,37,8,1898.13,237.27,2026-11-12,71.43,10,Loyal High-Value
+CUST-1127,Manuel Blanco Hernández,Zaragoza,VIP,42,9,771.46,85.72,2026-11-21,87.5,1,Regular
+CUST-0482,Álvaro Torres,Madrid,ESTANDAR,34,5,786.92,157.38,2026-11-14,100.0,8,Regular
+CUST-0954,Rubén Díaz Molina,Sevilla,ESTANDAR,41,3,450.25,150.08,2026-09-29,100.0,54,Regular
+CUST-0207,Nuria Ramos Díaz,Valencia,SIN_SEGMENTO,28,4,311.96,77.99,2026-11-21,100.0,1,Regular
+CUST-0600,Rubén Sánchez,Valladolid,BASICO,24,2,79.03,39.52,2026-10-30,100.0,23,Regular
+CUST-1196,David Muñoz,Madrid,SIN_SEGMENTO,47,8,1525.91,190.74,2026-07-01,87.5,144,At Risk / Churn
+CUST-0472,Alejandro Blanco Navarro,Málaga,BASICO,43,6,938.68,156.45,2026-08-24,100.0,90,Regular
+CUST-1138,Carlos Ortega Martínez,Barcelona,ESTANDAR,45,4,291.15,72.79,2026-08-11,100.0,103,Regular
+CUST-0275,Adrián Martínez Díaz,Málaga,BASICO,33,1,36.36,36.36,2025-11-28,100.0,359,At Risk / Churn
+CUST-0549,Paula Torres Torres,Barcelona,VIP,48,6,893.46,148.91,2026-10-29,83.33,24,Regular
+CUST-1996,Rocío Alonso,Valencia,SIN_SEGMENTO,32,4,215.17,53.79,2026-04-24,75.0,212,At Risk / Churn
+CUST-1514,José Ortega,Málaga,ESTANDAR,36,2,930.99,465.5,2025-12-23,50.0,334,At Risk / Churn
+CUST-1141,Paula Gutiérrez Fernández,Madrid,VIP,68,3,1098.08,366.03,2026-10-14,100.0,39,Regular
+CUST-0191,Irene Navarro Romero,Valencia,ESTANDAR,49,2,981.49,490.75,2026-04-23,100.0,213,At Risk / Churn
+CUST-0865,Sergio Castro,Madrid,BASICO,26,1,18.89,18.89,2026-06-15,100.0,160,At Risk / Churn
+CUST-1232,Raquel Ruiz Hernández,Palma,VIP,18,1,250.29,250.29,2026-09-11,0.0,72,Regular
+CUST-1619,Álvaro Ramírez,Madrid,ESTANDAR,32,4,405.69,101.42,2026-11-16,100.0,6,Regular
+CUST-1197,Elena Jiménez,Madrid,ESTANDAR,48,2,738.02,369.01,2026-06-26,50.0,149,At Risk / Churn
+CUST-1186,Sergio Blanco Sánchez,Madrid,BASICO,42,5,206.94,41.39,2026-11-05,100.0,17,Regular
+CUST-0566,Ana Pérez Gómez,Barcelona,BASICO,42,2,1198.0,599.0,2026-03-01,100.0,266,At Risk / Churn
+CUST-0692,Joaquín López Castro,Valencia,ESTANDAR,50,3,101.99,34.0,2026-10-07,100.0,46,Regular
+CUST-1086,Sergio Ruiz López,Barcelona,BASICO,43,1,36.34,36.34,2026-08-11,100.0,103,Regular
+CUST-1433,David Hernández,Málaga,SIN_SEGMENTO,56,2,99.32,49.66,2026-09-05,100.0,78,Regular
+CUST-1044,Marta Díaz Romero,Barcelona,ESTANDAR,52,5,668.47,133.69,2026-06-10,100.0,165,At Risk / Churn
+CUST-1513,Alejandro Martín Ramírez,Valencia,BASICO,39,3,135.6,45.2,2026-04-04,33.33,232,At Risk / Churn
+CUST-1837,Adrián Navarro López,Zaragoza,BASICO,60,3,695.31,231.77,2026-01-19,100.0,307,At Risk / Churn
+CUST-1736,Irene Martín,Barcelona,ESTANDAR,65,2,584.84,292.42,2026-11-11,100.0,11,Regular
+CUST-1683,Alejandro Gómez Gutiérrez,Málaga,BASICO,50,1,56.5,56.5,2025-12-07,100.0,350,At Risk / Churn
+CUST-0106,Raquel Moreno Jiménez,Málaga,SIN_SEGMENTO,39,2,107.76,53.88,2026-04-17,100.0,219,At Risk / Churn
+CUST-1664,Álvaro Hernández Ramírez,Madrid,ESTANDAR,23,4,1216.56,304.14,2026-09-30,100.0,53,Regular
+CUST-0504,Raquel González Romero,Bilbao,BASICO,42,4,447.81,111.95,2026-10-21,75.0,32,Regular
+CUST-1695,José Domínguez López,Barcelona,BASICO,18,1,588.18,588.18,2026-11-09,100.0,13,Regular
+CUST-0752,Carlos Moreno Castro,Madrid,SIN_SEGMENTO,53,2,501.28,250.64,2026-09-21,50.0,62,Regular
+CUST-1152,Rubén Martín Jiménez,Zaragoza,ESTANDAR,36,2,135.33,67.67,2026-11-17,50.0,5,Regular
+CUST-0353,Carlos Blanco,Palma,SIN_SEGMENTO,25,2,76.91,38.46,2026-11-08,50.0,14,Regular
+CUST-0601,José Sánchez Pérez,Sevilla,VIP,18,2,167.26,83.63,2026-08-02,100.0,112,Regular
+CUST-0748,David Martín García,Barcelona,ESTANDAR,35,2,433.59,216.8,2026-04-02,100.0,234,At Risk / Churn
+CUST-0247,Miguel López López,Madrid,BASICO,39,5,323.31,64.66,2026-09-22,100.0,61,Regular
+CUST-1724,Beatriz Martín Fernández,Zaragoza,ESTANDAR,50,2,246.26,123.13,2026-08-13,100.0,101,Regular
+CUST-1625,Lucía Pérez,Barcelona,VIP,25,3,696.44,232.15,2026-02-20,100.0,275,At Risk / Churn
+CUST-0662,Antonio Castro,Madrid,SIN_SEGMENTO,66,4,432.85,108.21,2026-10-18,100.0,35,Regular
+CUST-0435,Beatriz González Gutiérrez,Zaragoza,VIP,34,5,413.75,82.75,2026-10-24,80.0,29,Regular
+CUST-0094,Mónica Alonso Serrano,Málaga,ESTANDAR,30,2,378.53,189.27,2026-01-01,0.0,325,At Risk / Churn
+CUST-0158,Carlos González,Bilbao,ESTANDAR,46,3,212.06,70.69,2026-11-02,66.67,20,Regular
+CUST-1126,María Navarro Sánchez,Barcelona,BASICO,32,1,64.99,64.99,2026-04-17,0.0,219,At Risk / Churn
+CUST-1457,Irene Jiménez Molina,Valencia,ESTANDAR,37,1,62.23,62.23,2026-02-11,100.0,284,At Risk / Churn
+CUST-1656,José Sánchez,Barcelona,BASICO,51,1,21.63,21.63,2025-11-28,100.0,359,At Risk / Churn
+CUST-0665,Irene Gutiérrez Rodríguez,Valladolid,BASICO,19,1,61.63,61.63,2026-04-03,100.0,233,At Risk / Churn
+CUST-1157,Álvaro Gil Gutiérrez,Barcelona,ESTANDAR,38,1,61.07,61.07,2026-08-11,100.0,103,Regular
+CUST-0938,,Madrid,ESTANDAR,29,14,1524.9,108.92,2026-08-09,91.67,105,Regular
+CUST-1370,Miguel Álvarez Ortega,Valencia,BASICO,,43,8926.8,207.6,2026-11-21,88.37,1,Champion
+CUST-0408,Nuria Gómez,Valencia,ESTANDAR,,4,159.24,39.81,2026-02-24,100.0,271,At Risk / Churn
+CUST-0648,Raquel Torres,Barcelona,BASICO,,27,3071.9,113.77,2026-11-19,76.92,3,Champion
+CUST-0708,Rocío Jiménez,Madrid,ESTANDAR,,21,1875.92,89.33,2026-11-15,95.24,7,Champion
+CUST-1281,Rocío Rodríguez Fernández,Barcelona,ESTANDAR,,3,486.78,162.26,2026-06-21,100.0,154,At Risk / Churn
+CUST-1596,Mónica Castro Navarro,Valencia,ESTANDAR,,12,929.59,77.47,2026-11-16,75.0,6,Regular
+CUST-1620,Francisco Domínguez,Madrid,VIP,,4,326.53,81.63,2026-11-17,100.0,5,Regular
+CUST-0911,Manuel Navarro Torres,Sevilla,ESTANDAR,,13,1328.64,102.2,2026-10-26,84.62,27,Regular
+CUST-1135,Mónica Ramírez,Barcelona,ESTANDAR,,4,841.82,210.46,2026-11-01,75.0,21,Regular
+CUST-0011,,Valencia,ESTANDAR,43,11,1070.42,97.31,2026-11-12,90.91,10,Regular
+CUST-0780,Lucía Castro,Barcelona,ESTANDAR,,4,201.97,50.49,2026-03-16,100.0,251,At Risk / Churn
+CUST-1553,Irene Gutiérrez Blanco,Barcelona,ESTANDAR,,3,233.59,77.86,2026-11-06,66.67,16,Regular
+CUST-1565,Joaquín García Serrano,Madrid,VIP,,44,5117.58,116.31,2026-10-27,79.07,26,Champion
+CUST-0832,,Valencia,BASICO,40,8,486.94,60.87,2026-10-26,100.0,27,Regular
+CUST-1251,Miguel Gómez Pérez,Madrid,ESTANDAR,,9,2262.39,251.38,2026-10-16,88.89,37,Loyal High-Value
+CUST-0561,Beatriz Gutiérrez González,Sevilla,BASICO,,14,1512.98,108.07,2026-11-13,71.43,9,Regular
+CUST-1117,Manuel Álvarez,Barcelona,BASICO,,15,1350.24,90.02,2026-11-20,86.67,2,Regular
+CUST-1896,Sara García Serrano,Barcelona,BASICO,,4,470.58,117.65,2026-10-17,75.0,36,Regular
+CUST-1733,Marta González Blanco,Barcelona,ESTANDAR,,6,1801.86,300.31,2026-10-29,83.33,24,Loyal High-Value
+CUST-1213,Raquel Gutiérrez Jiménez,Málaga,VIP,,9,947.24,105.25,2026-11-03,77.78,19,Regular
+CUST-0622,,Madrid,VIP,58,4,803.04,200.76,2026-09-24,100.0,59,Regular
+CUST-1751,,Barcelona,ESTANDAR,46,6,9646.6,1607.77,2026-10-18,100.0,35,Loyal High-Value
+CUST-1711,Sara Ramírez Gil,Zaragoza,BASICO,,10,761.55,76.16,2026-11-04,88.89,18,Regular
+CUST-1725,,Málaga,ESTANDAR,54,7,1777.91,253.99,2026-08-25,71.43,89,Loyal High-Value
+CUST-1407,Rubén Moreno Blanco,Barcelona,SIN_SEGMENTO,,9,1610.61,178.96,2026-09-29,88.89,54,Regular
+CUST-0030,María Hernández Romero,Barcelona,BASICO,,4,167.9,41.97,2026-10-06,100.0,47,Regular
+CUST-1957,Beatriz Torres López,Bilbao,BASICO,,6,411.87,68.65,2026-11-07,100.0,15,Regular
+CUST-0544,Javier Ortega Gutiérrez,Sevilla,VIP,,5,839.68,167.94,2026-10-19,100.0,34,Regular
+CUST-1072,Iván Rodríguez,Málaga,ESTANDAR,,5,456.72,91.34,2026-11-17,100.0,5,Regular
+CUST-0215,Laura Muñoz Domínguez,Málaga,BASICO,,11,1798.6,163.51,2026-10-01,81.82,52,Champion
+CUST-0028,Marta Muñoz,Madrid,BASICO,,10,3099.82,309.98,2026-11-15,80.0,7,Loyal High-Value
+CUST-0027,José Vázquez Martín,Málaga,ESTANDAR,,17,2621.23,154.19,2026-11-05,94.12,17,Champion
+CUST-1452,Ana Fernández,Madrid,ESTANDAR,,5,609.35,121.87,2026-07-13,80.0,132,At Risk / Churn
+CUST-0524,Beatriz Castro Álvarez,Barcelona,BASICO,,2,118.8,59.4,2026-08-26,100.0,88,Regular
+CUST-0377,David Gómez Jiménez,Málaga,ESTANDAR,,3,286.22,95.41,2026-02-04,100.0,291,At Risk / Churn
+CUST-0151,Elena González Pérez,Sevilla,ESTANDAR,,3,408.31,136.1,2026-08-30,100.0,84,Regular
+CUST-1231,,Barcelona,SIN_SEGMENTO,47,4,162.23,40.56,2026-11-12,50.0,10,Regular
+CUST-0548,Nuria Ramírez Castro,Barcelona,VIP,,2,418.06,209.03,2026-04-22,100.0,214,At Risk / Churn
+CUST-1490,María García Molina,Madrid,ESTANDAR,,4,395.42,98.85,2026-09-18,75.0,65,Regular
+CUST-1445,Nuria Martín,Barcelona,SIN_SEGMENTO,,1,342.1,342.1,2026-06-30,100.0,145,At Risk / Churn
+CUST-0666,Irene Ramos Gil,Valencia,ESTANDAR,31,7,475.74,67.96,2026-10-04,85.71,49,Regular
+CUST-1701,Lucía Martín,Barcelona,BASICO,46,4,390.66,97.67,2026-10-16,75.0,37,Regular
+CUST-1300,Paula Martín Blanco,Málaga,BASICO,46,8,1139.51,142.44,2026-11-21,85.71,1,Regular
+CUST-1770,Alejandro Serrano Torres,Barcelona,ESTANDAR,46,8,998.08,124.76,2026-05-29,87.5,177,At Risk / Churn
+CUST-0494,Joaquín Ortega González,Barcelona,SIN_SEGMENTO,51,33,4422.22,134.01,2026-11-22,90.63,0,Champion
+CUST-1576,Ana Molina,Madrid,ESTANDAR,33,8,650.22,81.28,2026-10-31,62.5,22,Regular
+CUST-0105,María Navarro Molina,Madrid,ESTANDAR,28,4,399.13,99.78,2026-08-23,75.0,91,Regular
+CUST-1017,Javier Martínez Molina,Zaragoza,ESTANDAR,76,86,10284.55,119.59,2026-11-18,89.29,4,Champion
+CUST-1894,Manuel Blanco Muñoz,Zaragoza,ESTANDAR,18,15,1605.21,107.01,2026-11-16,93.33,6,Regular
+CUST-1225,Antonio Jiménez,Madrid,BASICO,43,297,46396.58,156.22,2026-11-22,90.38,0,Champion
+CUST-1408,Pablo Castro,Valencia,ESTANDAR,44,6,275.96,45.99,2026-11-15,83.33,7,Regular
+CUST-0405,Sergio Martínez,Barcelona,SIN_SEGMENTO,48,12,952.27,79.36,2026-11-15,75.0,7,Regular
+CUST-0233,Javier Vázquez Romero,Barcelona,ESTANDAR,31,5,511.07,102.21,2026-10-25,100.0,28,Regular
+CUST-1846,Javier González,Valencia,BASICO,38,198,25102.69,126.78,2026-11-22,85.05,0,Champion
+CUST-1983,Miguel Domínguez Navarro,Madrid,BASICO,37,18,1609.59,89.42,2026-11-16,77.78,6,Regular
+CUST-0228,Carmen Muñoz Pérez,Valladolid,BASICO,36,36,11061.07,307.25,2026-10-27,81.82,26,Champion
+CUST-1624,Laura Navarro,Barcelona,ESTANDAR,45,104,14973.78,143.98,2026-11-19,87.88,3,Champion
+CUST-0456,Inés Pérez Molina,Desconocida,VIP,33,12,4923.23,410.27,2026-11-13,91.67,9,Champion
+CUST-1546,Inés Domínguez,Madrid,BASICO,36,28,12631.23,451.12,2026-11-18,85.71,4,Champion
+CUST-1742,María Muñoz,Madrid,ESTANDAR,56,17,1424.15,83.77,2026-09-16,88.24,67,Regular
+CUST-1082,Paula Romero García,Zaragoza,SIN_SEGMENTO,22,6,769.52,128.25,2026-09-20,100.0,63,Regular
+CUST-0170,María Gutiérrez Serrano,Barcelona,BASICO,46,33,6478.51,196.32,2026-11-15,87.88,7,Champion
+CUST-1640,Adrián Alonso,Madrid,ESTANDAR,47,5,413.82,82.76,2026-10-08,80.0,45,Regular
+CUST-0124,Rubén Rodríguez Castro,Barcelona,VIP,61,10,1989.55,198.96,2026-07-31,100.0,114,Loyal High-Value
+CUST-0273,Sara Gil Gil,Desconocida,BASICO,67,36,6578.49,182.74,2026-11-19,88.57,3,Champion
+CUST-0316,Miguel Martín,Madrid,BASICO,33,7,2008.82,286.97,2026-08-13,85.71,101,Loyal High-Value
+CUST-1165,María Blanco Serrano,Madrid,ESTANDAR,38,141,18386.24,130.4,2026-11-11,85.29,11,Champion
+CUST-0608,Ana González Ramos,Valladolid,ESTANDAR,23,4,505.31,126.33,2026-11-07,75.0,15,Regular
+CUST-1991,Cristina González Martínez,Zaragoza,BASICO,46,20,1693.81,84.69,2026-10-31,90.0,22,Regular
+CUST-0617,Antonio Pérez López,Valencia,VIP,45,20,1888.04,94.4,2026-11-22,78.95,0,Champion
+CUST-1425,Adrián Navarro Gómez,Málaga,BASICO,59,11,1220.59,110.96,2026-11-22,80.0,0,Regular
+CUST-0389,Joaquín Martín Martínez,Málaga,BASICO,38,58,7216.92,124.43,2026-11-20,90.91,2,Champion
+CUST-0514,Beatriz Blanco Jiménez,Málaga,BASICO,22,40,6869.03,171.73,2026-11-19,92.31,3,Champion
+CUST-0294,Francisco Romero,Barcelona,BASICO,23,162,21250.13,131.17,2026-11-17,85.8,5,Champion
+CUST-1911,Rocío López López,Barcelona,BASICO,43,18,4028.36,223.8,2026-10-16,83.33,37,Champion
+CUST-1913,Marta Muñoz Sánchez,Sevilla,ESTANDAR,66,6,272.89,45.48,2026-06-27,100.0,148,At Risk / Churn
+CUST-1574,Álvaro Navarro Fernández,Palma,ESTANDAR,35,6,767.24,127.87,2026-09-22,100.0,61,Regular
+CUST-1282,Laura Muñoz Romero,Barcelona,BASICO,40,9,872.35,96.93,2026-09-20,88.89,63,Regular
+CUST-1374,Beatriz Domínguez Gil,Desconocida,ESTANDAR,36,7,584.47,83.5,2026-11-22,100.0,0,Regular
+CUST-1423,Carmen Pérez Gómez,Valladolid,ESTANDAR,68,46,4745.69,103.17,2026-11-08,82.61,14,Champion
+CUST-1506,Álvaro Moreno,Madrid,ESTANDAR,51,17,2277.06,133.94,2026-08-11,88.24,103,Loyal High-Value
+CUST-1336,Sara Muñoz Alonso,Madrid,BASICO,26,78,7840.48,100.52,2026-11-19,92.11,3,Champion
+CUST-1334,Javier Martinez,Barcelona,VIP,59,88,13806.23,156.89,2026-11-18,87.5,4,Champion
+CUST-1430,Carlos Fernández Serrano,Madrid,ESTANDAR,49,70,8505.89,121.51,2026-11-12,91.43,10,Champion
+CUST-0562,Beatriz Pérez Muñoz,Málaga,BASICO,59,18,1904.65,105.81,2026-11-09,94.44,13,Champion
+CUST-0126,José Alonso Hernández,Barcelona,BASICO,48,13,2216.43,170.49,2026-10-01,100.0,52,Champion
+CUST-1280,Joaquín Alonso López,Barcelona,ESTANDAR,24,10,2004.62,200.46,2026-11-16,70.0,6,Loyal High-Value
+CUST-0730,Paula Lopez,Valencia,BASICO,56,26,3666.76,141.03,2026-11-01,83.33,21,Champion
+CUST-1097,Carmen Hernández Jiménez,Madrid,ESTANDAR,34,24,4687.37,195.31,2026-11-21,91.3,1,Champion
+CUST-1199,Adrián Jiménez Ortega,Zaragoza,ESTANDAR,53,7,936.02,133.72,2026-10-26,100.0,27,Regular
+CUST-1309,Sergio Alonso,Barcelona,ESTANDAR,56,6,1059.06,176.51,2026-07-26,100.0,119,Regular
+CUST-1252,Paula Romero,Valladolid,SIN_SEGMENTO,43,38,7110.29,187.11,2026-11-18,84.21,4,Champion
+CUST-1773,Lucía Ruiz,Málaga,ESTANDAR,43,56,6838.36,122.11,2026-11-17,83.93,5,Champion
+CUST-0820,Cristina Jiménez,Barcelona,ESTANDAR,23,6,528.72,88.12,2026-11-13,66.67,9,Regular
+CUST-1788,Raquel Navarro Romero,Bilbao,BASICO,37,10,1381.82,138.18,2026-10-10,60.0,43,Regular
+CUST-0847,Miguel Domínguez,Valencia,BASICO,45,27,3551.21,131.53,2026-11-13,88.46,9,Champion
+CUST-1780,Daniel Romero Blanco,Madrid,ESTANDAR,43,8,2138.75,267.34,2026-07-13,75.0,132,Loyal High-Value
+CUST-0520,Adrián Gómez,Sevilla,ESTANDAR,44,7,400.24,57.18,2026-07-25,71.43,120,Regular
+CUST-0245,Rubén Fernández,Sevilla,ESTANDAR,47,6,909.34,151.56,2026-10-07,100.0,46,Regular
+CUST-0530,Lucía Gutiérrez Pérez,Madrid,ESTANDAR,56,8,662.08,82.76,2026-06-11,85.71,164,At Risk / Churn
+CUST-1632,Alejandro Pérez,Sevilla,BASICO,48,9,735.66,81.74,2026-11-15,77.78,7,Regular
+CUST-1907,María Ramírez,Barcelona,ESTANDAR,23,7,565.59,80.8,2026-10-10,100.0,43,Regular
+CUST-1672,Joaquin Navarro Sanchez,Palma,VIP,41,6,431.74,71.96,2026-10-13,66.67,40,Regular
+CUST-1865,Mónica Gil Gutiérrez,Barcelona,BASICO,33,14,2342.91,167.35,2026-10-23,85.71,30,Champion
+CUST-0873,Mónica Gutiérrez Fernández,Valencia,VIP,33,10,884.7,88.47,2026-09-28,70.0,55,Regular
+CUST-1254,Paula Ramos Muñoz,Madrid,ESTANDAR,45,24,3508.61,146.19,2026-11-18,95.83,4,Champion
+CUST-0567,Lucía Navarro,Palma,BASICO,47,9,615.81,68.42,2026-10-16,100.0,37,Regular
+CUST-0043,Inés Moreno Ortega,Sevilla,BASICO,76,46,4075.97,88.61,2026-11-12,89.13,10,Champion
+CUST-1992,Álvaro Rodríguez,Málaga,ESTANDAR,37,16,2963.0,185.19,2026-09-26,87.5,57,Champion
+CUST-1771,Pablo Serrano,Sevilla,ESTANDAR,21,18,3436.83,190.94,2026-09-26,66.67,57,Champion
+CUST-0473,Sara Torres Sánchez,Sevilla,BASICO,46,8,430.08,53.76,2026-11-12,87.5,10,Regular
+CUST-1314,Laura Martín,Zaragoza,BASICO,38,8,703.88,87.99,2026-11-20,85.71,2,Regular
+CUST-0511,Pablo Ortega Blanco,Madrid,ESTANDAR,18,70,7735.1,110.5,2026-11-19,88.24,3,Champion
+CUST-0575,Beatriz Serrano Álvarez,Barcelona,BASICO,23,18,3103.49,172.42,2026-11-07,82.35,15,Champion
+CUST-0019,Carmen Jiménez Ramos,Madrid,ESTANDAR,45,5,701.44,140.29,2026-10-08,80.0,45,Regular
+CUST-1266,Antonio Ortega,Valencia,BASICO,43,28,4814.66,171.95,2026-11-19,77.78,3,Champion
+CUST-1924,Alejandro Rodríguez,Palma,BASICO,55,15,1826.85,121.79,2026-11-06,86.67,16,Champion
+CUST-1101,Francisco Jiménez,Barcelona,ESTANDAR,27,24,3701.14,154.21,2026-10-19,75.0,34,Champion
+CUST-1551,Raquel Ruiz Martín,Bilbao,ESTANDAR,18,18,2870.68,159.48,2026-11-10,94.44,12,Champion
+CUST-1190,Nuria Blanco,Bilbao,ESTANDAR,36,8,2269.83,283.73,2026-09-01,87.5,82,Loyal High-Value
+CUST-1527,Mónica Ramírez,Barcelona,ESTANDAR,22,22,3093.2,140.6,2026-10-30,90.91,23,Champion
+CUST-1805,Mónica Jiménez,Valencia,SIN_SEGMENTO,49,6,536.2,89.37,2026-09-21,66.67,62,Regular
+CUST-1108,Sara Ramos Serrano,Sevilla,ESTANDAR,44,25,4536.01,181.44,2026-11-08,84.0,14,Champion
+CUST-1564,Rocío Torres,Valencia,ESTANDAR,47,9,2182.86,242.54,2026-10-10,66.67,43,Loyal High-Value
+CUST-0261,Álvaro Ramos Castro,Madrid,VIP,48,14,1505.26,107.52,2026-11-14,84.62,8,Regular
+CUST-1245,Carmen Romero Martínez,Málaga,BASICO,33,26,3859.44,148.44,2026-10-29,76.92,24,Champion
+CUST-0637,Nuria Fernández,Desconocida,ESTANDAR,43,11,2414.82,219.53,2026-09-29,100.0,54,Champion
+CUST-0198,Irene Navurro Ortega,Madrid,BASICO,38,5,227.49,45.5,2026-08-09,80.0,105,Regular
+CUST-1396,Irene Serrano,Sevilla,ESTANDAR,18,6,881.07,146.85,2026-11-08,100.0,14,Regular
+CUST-0490,Javier Blanco González,Madrid,ESTANDAR,53,45,7155.6,159.01,2026-11-09,86.67,13,Champion
+CUST-0346,Rubén Álvarez Torres,Barcelona,ESTANDAR,56,14,1680.18,120.01,2026-11-22,100.0,0,Regular
+CUST-0874,Paula Torres,Zaragoza,ESTANDAR,46,86,11782.91,137.01,2026-11-16,83.53,6,Champion
+CUST-1179,Alejandro Muñoz Torres,Barcelona,BASICO,56,16,2232.66,139.54,2026-09-16,75.0,67,Champion
+CUST-0745,Sara Sánchez,Bilbao,VIP,58,14,2349.84,167.85,2026-09-06,78.57,77,Champion
+CUST-0187,Carmen Garcia,Valladolid,SIN_SEGMENTO,66,18,2638.17,146.57,2026-11-02,100.0,20,Champion
+CUST-0322,Irene Martínez Díaz,Palma,BASICO,38,13,3392.29,260.95,2026-08-22,84.62,92,Loyal High-Value
+CUST-1497,Antonio Ruiz Jiménez,Barcelona,SIN_SEGMENTO,45,15,4083.82,272.25,2026-11-05,85.71,17,Champion
+CUST-0585,Mónica Martínez Serrano,Sevilla,ESTANDAR,42,9,1777.27,197.47,2026-10-19,55.56,34,Loyal High-Value
+CUST-0941,Nuria Blanco Álvarez,Barcelona,VIP,31,9,1569.66,174.41,2026-09-22,88.89,61,Regular
+CUST-1947,Antonio Martín,Barcelona,VIP,39,21,2856.22,136.01,2026-11-13,95.24,9,Champion
+CUST-0841,Joaquín Gutiérrez,Madrid,ESTANDAR,18,9,1336.49,148.5,2026-10-11,88.89,42,Regular
+CUST-0718,Francisco Gómez Fernández,Madrid,ESTANDAR,33,7,549.52,78.5,2026-11-04,71.43,18,Regular
+CUST-0308,Francisco Moreno Domínguez,Barcelona,ESTANDAR,28,5,221.55,44.31,2026-06-16,100.0,159,At Risk / Churn
+CUST-0175,Sergio Ruiz,Zaragoza,BASICO,18,7,747.5,106.79,2026-09-26,85.71,57,Regular
+CUST-1247,Beatriz Gil Álvarez,Madrid,BASICO,18,7,380.43,54.35,2026-09-24,85.71,59,Regular
+CUST-1486,Paula Serrano Alonso,Madrid,BASICO,49,4,271.85,67.96,2026-10-16,75.0,37,Regular
+CUST-1633,Miguel Alonso,Barcelona,VIP,47,23,3723.79,161.9,2026-11-21,86.36,1,Champion
+CUST-0759,Irene Ortega,Barcelona,BASICO,32,6,470.6,78.43,2026-09-26,83.33,57,Regular
+CUST-0507,Sara Serrano López,Barcelona,ESTANDAR,55,7,1655.64,236.52,2026-10-29,100.0,24,Regular
+CUST-1188,Manuel Ramos Gil,Barcelona,BASICO,25,43,7750.52,180.24,2026-11-02,79.07,20,Champion
+CUST-0663,Mónica Molina,Barcelona,BASICO,28,8,1264.83,158.1,2026-10-27,75.0,26,Regular
+CUST-0085,Carlos Castro Navarro,Zaragoza,BASICO,37,6,667.04,111.17,2026-10-21,83.33,32,Regular
+CUST-0892,Carlos Fernández,Valencia,VIP,41,18,1839.97,102.22,2026-10-12,83.33,41,Champion
+CUST-1740,Mónica Martín Ramírez,Barcelona,ESTANDAR,54,13,1226.02,94.31,2026-09-23,100.0,60,Regular
+CUST-0919,Carlos Torres,Barcelona,BASICO,70,16,1868.84,116.8,2026-10-27,93.75,26,Champion
+CUST-1548,José Castro Jiménez,Valladolid,ESTANDAR,46,8,1219.76,152.47,2026-10-16,75.0,37,Regular
+CUST-1939,Álvaro Ramos,Valencia,ESTANDAR,18,3,822.07,274.02,2026-02-09,100.0,286,At Risk / Churn
+CUST-1489,José Muñoz,Zaragoza,VIP,37,80,11910.76,148.88,2026-11-09,81.25,13,Champion
+CUST-1830,José Vázquez Gómez,Barcelona,VIP,34,11,2604.02,236.73,2026-08-30,81.82,84,Champion
+CUST-1411,José Ortega,Valencia,ESTANDAR,37,6,549.91,91.65,2026-07-19,100.0,126,At Risk / Churn
+CUST-1784,Rubén Blanco Martínez,Madrid,ESTANDAR,27,24,3368.62,140.36,2026-11-08,91.67,14,Champion
+CUST-0604,Adrián Ramírez,Palma,ESTANDAR,37,18,2270.95,126.16,2026-10-13,88.89,40,Champion
+CUST-1159,Álvaro Ortega,Madrid,BASICO,42,3,97.78,32.59,2026-10-29,100.0,24,Regular
+CUST-0156,Francisco Muñoz Moreno,Sevilla,ESTANDAR,59,3,188.91,62.97,2026-05-14,100.0,192,At Risk / Churn
+CUST-0659,Rocío Serrano Ortega,Madrid,VIP,51,6,1159.05,193.17,2026-10-12,83.33,41,Regular
+CUST-0757,José Gómez Álvarez,Valladolid,BASICO,20,7,583.31,83.33,2026-09-26,100.0,57,Regular
+CUST-1468,Joaquín López Domínguez,Zaragoza,ESTANDAR,33,6,621.74,103.62,2026-10-29,100.0,24,Regular
+CUST-1499,Pablo Molina,Málaga,VIP,83,23,2292.34,99.67,2026-11-11,95.65,11,Champion
+CUST-0460,María Muñoz Gil,Madrid,ESTANDAR,27,4,426.53,106.63,2026-08-31,100.0,83,Regular
+CUST-0789,Javier Torres Gómez,Madrid,BASICO,37,17,1803.05,106.06,2026-10-18,94.12,35,Champion
+CUST-0512,Álvaro Alonso Jiménez,Madrid,ESTANDAR,45,13,1416.03,108.93,2026-07-15,76.92,130,At Risk / Churn
+CUST-0372,Rubén Ortega,Barcelona,BASICO,40,6,1885.73,314.29,2026-10-09,83.33,44,Loyal High-Value
+CUST-0479,Inés Sánchez Serrano,Madrid,VIP,32,20,2131.12,106.56,2026-10-03,84.21,50,Champion
+CUST-0323,Antonio Pérez,Madrid,VIP,52,25,2366.4,94.66,2026-11-21,86.96,1,Champion
+CUST-1120,Lucía Díaz Gil,Barcelona,ESTANDAR,52,2,136.35,68.18,2026-04-06,100.0,230,At Risk / Churn
+CUST-1079,Nuria Ruiz González,Málaga,SIN_SEGMENTO,50,6,341.4,56.9,2026-09-28,83.33,55,Regular
+CUST-1587,Beatriz Ramos,Madrid,BASICO,22,4,327.66,81.92,2026-03-03,100.0,264,At Risk / Churn
+CUST-0767,Irene Sánchez,Barcelona,VIP,52,17,3432.72,201.92,2026-11-06,88.24,16,Champion
+CUST-0014,Daniel Gutiérrez Vázquuz,Madrid,ESTANDAR,38,12,1867.7,155.64,2026-10-16,91.67,37,Champion
+CUST-0209,Rocío Ruiz,Madrid,ESTANDAR,50,5,342.9,68.58,2026-07-16,100.0,129,At Risk / Churn
+CUST-0064,María Martínez Rodríguez,Valencia,BASICO,27,32,4255.59,132.99,2026-10-17,78.13,36,Champion
+CUST-0639,Nuria López,Madrid,ESTANDAR,48,16,1089.41,68.09,2026-08-16,81.25,98,Regular
+CUST-0181,Raquel Moreno Muñoz,Madrid,BASICO,61,5,165.7,33.14,2026-09-10,60.0,73,Regular
+CUST-0867,Francisco Ruiz,Valencia,BASICO,63,13,1057.94,81.38,2026-10-22,83.33,31,Regular
+CUST-0925,Cristina Navarro Rodriguez,Valencia,VIP,33,10,758.08,75.81,2026-11-04,90.0,18,Regular
+CUST-1195,Lucía Muñoz,Barcelona,BASICO,35,6,1357.71,226.29,2026-11-07,83.33,15,Regular
+CUST-1146,Antonio Pérez Muñoz,Madrid,BASICO,38,8,1806.19,225.77,2026-11-06,87.5,16,Loyal High-Value
+CUST-1642,Lucía Martín Molina,Zaragoza,BASICO,34,12,1331.53,110.96,2026-11-11,91.67,11,Regular
+CUST-1960,Elena Martín Ramos,Barcelona,VIP,24,3,213.3,71.1,2026-11-20,66.67,2,Regular
+CUST-0076,Francisco Blanco Gutiérrez,Madrid,ESTANDAR,44,13,2268.29,174.48,2026-11-15,92.31,7,Champion
+CUST-1524,Rocío Moreno Rodríguez,Palma,BASICO,27,6,841.39,140.23,2026-10-18,66.67,35,Regular
+CUST-1764,Sergio Sánchez,Palma,ESTANDAR,26,16,1188.93,74.31,2026-11-18,100.0,4,Regular
+CUST-1302,Mónica Sánchez Gómez,Palma,ESTANDAR,57,5,263.6,52.72,2026-10-22,100.0,31,Regular
+CUST-1915,Irene Ramos,Madrid,ESTANDAR,46,8,448.67,56.08,2026-11-10,100.0,12,Regular
+CUST-0229,Adrián Vázquez Ruiz,Madrid,ESTANDAR,46,3,181.19,60.4,2026-10-10,66.67,43,Regular
+CUST-1500,Joaquín Díaz Ramos,Barcelona,ESTANDAR,55,5,1288.01,257.6,2026-08-20,80.0,94,Regular
+CUST-0894,María Navarro,Valencia,ESTANDAR,52,8,1188.23,148.53,2026-10-14,87.5,39,Regular
+CUST-0351,Beatriz Sánchez Álvarez,Desconocida,BASICO,42,8,639.92,79.99,2026-11-21,75.0,1,Regular
+CUST-1897,David Romero Martín,Valencia,SIN_SEGMENTO,32,5,1209.64,241.93,2026-10-12,80.0,41,Regular
+CUST-0653,Javier Serrano,Málaga,BASICO,35,18,2497.64,138.76,2026-11-12,94.44,10,Champion
+CUST-1368,Marta Muñoz,Zaragoza,ESTANDAR,31,6,1726.07,287.68,2026-08-29,66.67,85,Regular
+CUST-1025,Adrián Gil,Palma,BASICO,44,11,715.16,65.01,2026-11-06,90.91,16,Regular
+CUST-0286,Carmen López Hernández,Madrid,BASICO,53,3,283.01,94.34,2026-11-21,100.0,1,Regular
+CUST-1994,Elena Rodríguez Rodríguez,Valencia,VIP,39,4,343.78,85.95,2026-04-26,100.0,210,At Risk / Churn
+CUST-0201,Irene Ramírez Vázquez,Málaga,ESTANDAR,42,5,575.7,115.14,2026-10-14,80.0,39,Regular
+CUST-1531,Laura Díaz,Valladolid,BASICO,44,44,4633.86,105.32,2026-11-22,85.37,0,Champion
+CUST-1821,David Fernández,Valencia,ESTANDAR,31,3,890.77,296.92,2026-09-05,66.67,78,Regular
+CUST-0796,Paula Castro Molina,Madrid,VIP,52,8,1051.02,131.38,2026-08-21,87.5,93,Regular
+CUST-0250,Elena Rodríguez,Barcelona,ESTANDAR,51,3,389.38,129.79,2026-10-25,100.0,28,Regular
+CUST-0246,Antonio Fernández,Barcelona,BASICO,45,20,3413.48,170.67,2026-09-16,94.74,67,Champion
+CUST-1649,Laura Pérez Martínez,Madrid,SIN_SEGMENTO,39,16,3079.23,192.45,2026-11-18,87.5,4,Champion
+CUST-0003,Nuria Torres Díaz,Madrid,BASICO,21,8,2796.06,349.51,2026-10-31,75.0,22,Loyal High-Value
+CUST-0279,Carlos Moreno,Barcelona,ESTANDAR,53,6,440.57,73.43,2026-11-04,83.33,18,Regular
+CUST-0368,Carlos Sánchez,Madrid,BASICO,47,11,1627.45,147.95,2026-11-07,90.91,15,Regular
+CUST-1505,Francisco Muñoz Hernández,Barcelona,VIP,41,10,1133.9,113.39,2026-10-29,90.0,24,Regular
+CUST-1916,Marta Ramos Moreno,Sevilla,BASICO,65,4,568.42,142.11,2026-06-08,75.0,167,At Risk / Churn
+CUST-0803,Antonio Vázquez,Sevilla,BASICO,28,11,573.44,52.13,2026-10-11,90.91,42,Regular
+CUST-1353,David Castro Vázquez,Barcelona,ESTANDAR,58,7,680.56,97.22,2026-11-07,100.0,15,Regular
+CUST-1166,Manuel Martínez Domínguez,Madrid,ESTANDAR,59,16,2287.03,142.94,2026-11-12,75.0,10,Champion
+CUST-1717,Laura López Blanco,Madrid,BASICO,22,10,1780.0,178.0,2026-10-23,90.0,30,Loyal High-Value
+CUST-1731,Francisco Gómez Vázquez,Barcelona,ESTANDAR,54,8,933.58,116.7,2026-09-05,87.5,78,Regular
+CUST-1538,Miguel Álvarez,Madrid,ESTANDAR,38,6,860.42,143.4,2026-08-02,83.33,112,Regular
+CUST-1267,Nuria Dominguez,Sevilla,BASICO,23,8,572.02,71.5,2026-11-14,75.0,8,Regular
+CUST-0685,Laura Gutiérrez Serrano,Barcelona,ESTANDAR,47,15,1239.78,82.65,2026-10-28,86.67,25,Regular
+CUST-0806,Inés Sánchez,Zaragoza,ESTANDAR,26,5,446.93,89.39,2026-10-11,80.0,42,Regular
+CUST-0882,Adrián Ortega Díaz,Barcelona,ESTANDAR,26,8,663.17,82.9,2026-11-09,75.0,13,Regular
+CUST-1944,Rubén Hernández Vázquez,Barcelona,ESTANDAR,49,12,1886.85,157.24,2026-09-14,75.0,69,Champion
+CUST-1405,Rubén Blanco,Sevilla,ESTANDAR,18,8,843.42,105.43,2026-11-05,75.0,17,Regular
+CUST-0477,Rocío López,Bilbao,ESTANDAR,44,21,1812.94,86.33,2026-10-02,95.24,51,Champion
+CUST-0592,Javier Martín,Valencia,ESTANDAR,45,5,574.67,114.93,2026-11-06,80.0,16,Regular
+CUST-1973,Ana Sánchez Alonso,Madrid,VIP,53,8,831.28,103.91,2026-11-01,75.0,21,Regular
+CUST-0985,Joaquín Martínez,Barcelona,SIN_SEGMENTO,55,8,641.7,80.21,2026-11-16,75.0,6,Regular
+CUST-1136,María Fernández,Bilbao,BASICO,36,7,2068.22,295.46,2026-11-10,100.0,12,Loyal High-Value
+CUST-1456,Sara Castro García,Valencia,ESTANDAR,46,14,835.39,59.67,2026-10-28,85.71,25,Regular
+CUST-0771,Sergio Pérez Pérez,Madrid,BASICO,68,4,442.1,110.52,2026-10-25,100.0,28,Regular
+CUST-1249,Sara Hernández Muñoz,Zaragoza,ESTANDAR,66,19,3628.15,190.96,2026-09-14,84.21,69,Champion
+CUST-0265,Joaquín Hernández Díaz,Barcelona,ESTANDAR,21,14,2770.22,197.87,2026-11-20,92.31,2,Champion
+CUST-1976,Paula Navarro Serrano,Barcelona,BASICO,52,12,1542.08,128.51,2026-09-22,91.67,61,Regular
+CUST-1965,Nuria Castro,Barcelona,VIP,43,30,4980.69,166.02,2026-11-07,83.33,15,Champion
+CUST-0669,Adrián Castro,Barcelona,ESTANDAR,23,8,448.9,56.11,2026-10-12,87.5,41,Regular
+CUST-0410,Javier Domínguez,Madrid,BASICO,58,7,546.15,78.02,2026-11-11,71.43,11,Regular
+CUST-0205,Manuel Gutiérrez Pérez,Barcelona,BASICO,24,8,982.02,122.75,2026-10-22,100.0,31,Regular
+CUST-1765,Javier Romero Gómez,Bilbao,ESTANDAR,41,6,563.01,93.84,2026-11-13,100.0,9,Regular
+CUST-0678,Paula Blanco,Sevilla,BASICO,49,5,776.54,155.31,2026-10-05,100.0,48,Regular
+CUST-1107,Rocío Martínez González,Barcelona,ESTANDAR,28,7,672.28,96.04,2026-10-11,85.71,42,Regular
+CUST-1726,Carlos Gómez Alonso,Málaga,BASICO,24,3,410.91,136.97,2026-10-30,100.0,23,Regular
+CUST-1707,David Muñoz Romero,Málaga,BASICO,18,11,1454.46,132.22,2026-09-26,72.73,57,Regular
+CUST-1844,Sergio Alonso,Barcelona,ESTANDAR,59,7,966.37,138.05,2026-08-18,85.71,96,Regular
+CUST-1948,Carmen Ruiz Ruiz,Sevilla,SIN_SEGMENTO,33,3,620.73,206.91,2026-07-12,66.67,133,At Risk / Churn
+CUST-1228,Alejandro Molina Torres,Sevilla,BASICO,19,17,3184.43,187.32,2026-11-18,88.24,4,Champion
+CUST-1785,Javier Alonso Blanco,Madrid,ESTANDAR,30,8,1058.8,132.35,2026-09-12,87.5,71,Regular
+CUST-0667,Javier Sánchez,Madrid,BASICO,34,9,1339.95,148.88,2026-08-08,100.0,106,Regular
+CUST-0679,Cristina Blanco García,Barcelona,BASICO,54,16,1722.44,107.65,2026-11-10,93.75,12,Regular
+CUST-1029,Pablo Rodríguez,Málaga,VIP,28,6,401.55,66.93,2026-08-08,83.33,106,Regular
+CUST-0047,Laura Jiménez,Barcelona,ESTANDAR,61,4,318.93,79.73,2026-10-07,100.0,46,Regular
+CUST-1676,Beatriz Martín Gil,Madrid,VIP,53,6,1181.23,196.87,2026-11-08,66.67,14,Regular
+CUST-0644,María Molina Hernández,Bilbao,BASICO,37,7,453.2,64.74,2026-09-07,85.71,76,Regular
+CUST-0936,Javier López Moreon,Valencia,ESTANDAR,46,10,504.31,50.43,2026-08-27,100.0,87,Regular
+CUST-1534,Carlos Hernández,Zaragoza,BASICO,48,5,2383.73,476.75,2026-04-25,80.0,211,Loyal High-Value
+CUST-1271,Sara Torres,Desconocida,ESTANDAR,22,5,369.27,73.85,2026-09-07,100.0,76,Regular
+CUST-1774,Adrián Hernández Álvarez,Bilbao,BASICO,18,1,73.76,73.76,2026-08-20,0.0,94,Regular
+CUST-0464,Joaquín Vázquez Castro,Madrid,BASICO,33,4,275.8,68.95,2026-08-04,100.0,110,Regular
+CUST-0024,Antonio Gutiérrez,Bilbao,ESTANDAR,38,25,2334.11,93.36,2026-11-20,83.33,2,Champion
+CUST-0587,Rubén Rodríguez Molina,Barcelona,BASICO,33,4,265.24,66.31,2026-10-19,50.0,34,Regular
+CUST-0393,Beatriz Molina Ramos,Bilbao,ESTANDAR,38,5,196.27,39.25,2026-09-13,100.0,70,Regular
+CUST-1967,Javier Ramos,Valencia,BASICO,41,5,278.8,55.76,2026-09-16,100.0,67,Regular
+CUST-0765,Irene Martín Serrano,Madrid,BASICO,48,5,605.08,121.02,2026-09-12,60.0,71,Regular
+CUST-0492,Lucía González Ortega,Barcelona,VIP,28,8,721.27,90.16,2026-11-07,62.5,15,Regular
+CUST-1829,Carmen Ruiz Moreno,Valencia,ESTANDAR,53,9,4223.76,469.31,2026-08-26,88.89,88,Loyal High-Value
+CUST-1208,Paula García,Madrid,BASICO,32,5,406.82,81.36,2026-07-12,100.0,133,At Risk / Churn
+CUST-0531,Laura López Castro,Bilbao,ESTANDAR,48,11,969.91,88.17,2026-11-21,72.73,1,Regular
+CUST-0582,Javier Ramos,Valencia,ESTANDAR,27,2,73.07,36.54,2026-09-05,100.0,78,Regular
+CUST-1855,Elena Rodríguez Gómez,Bilbao,ESTANDAR,31,7,593.06,84.72,2026-09-12,71.43,71,Regular
+CUST-0021,Manuel Muñoz Muñoz,Valencia,ESTANDAR,37,2,1072.82,536.41,2026-04-03,100.0,233,At Risk / Churn
+CUST-1155,Daniel García,Málaga,BASICO,33,6,675.91,112.65,2026-09-02,66.67,81,Regular
+CUST-1265,Raquel Muñoz,Málaga,ESTANDAR,30,7,865.79,123.68,2026-10-13,100.0,40,Regular
+CUST-0258,Lucía Navarro,Málaga,ESTANDAR,37,8,1693.24,211.66,2026-11-22,100.0,0,Regular
+CUST-1248,Joaquín Díaz,Madrid,ESTANDAR,30,3,168.82,56.27,2026-08-11,100.0,103,Regular
+CUST-1951,José González,Málaga,ESTANDAR,38,3,174.97,58.32,2026-10-28,66.67,25,Regular
+CUST-0330,Beatriz García Martín,Valencia,BASICO,69,7,1468.18,209.74,2026-08-29,85.71,85,Regular
+CUST-1895,Adrián Fernández Torres,Madrid,ESTANDAR,43,10,777.2,77.72,2026-11-07,88.89,15,Regular
+CUST-1521,Rubén Martínez,Valencia,BASICO,46,6,700.88,116.81,2026-08-01,100.0,113,Regular
+CUST-0230,Alejandro Ramírez Gil,Madrid,VIP,43,5,1362.43,272.49,2026-11-03,100.0,19,Regular
+CUST-0565,Pablo Molina,Barcelona,BASICO,51,5,310.96,62.19,2026-11-21,100.0,1,Regular
+CUST-0854,Iván Navarro Domínguez,Barcelona,SIN_SEGMENTO,31,9,1448.2,160.91,2026-11-22,87.5,0,Regular
+CUST-1304,Miguel Torres Serrano,Barcelona,BASICO,38,3,456.95,152.32,2026-05-30,66.67,176,At Risk / Churn
+CUST-1382,Irene Gómez,Madrid,ESTANDAR,48,3,2722.51,907.5,2026-04-15,100.0,221,Loyal High-Value
+CUST-0952,Ana Ortega Vázquez,Sevilla,ESTANDAR,40,8,691.49,86.44,2026-11-14,100.0,8,Regular
+CUST-1862,Daniel García Moreno,Barcelona,VIP,51,7,657.22,93.89,2026-10-29,85.71,24,Regular
+CUST-0453,Raquel Navarro Rodríguez,Madrid,ESTANDAR,27,5,618.39,123.68,2026-09-24,80.0,59,Regular
+CUST-1621,Alejandro Serrano Fernández,Valencia,ESTANDAR,57,20,2272.01,113.6,2026-11-17,100.0,5,Champion
+CUST-1054,Ana Torres Moreno,Valencia,ESTANDAR,18,4,1743.98,436.0,2026-10-05,100.0,48,Loyal High-Value
+CUST-1545,Sara López Torres,Madrid,BASICO,33,7,1118.62,159.8,2026-11-22,83.33,0,Regular
+CUST-0374,Irene Romero,Palma,VIP,52,8,850.75,106.34,2026-09-27,71.43,56,Regular
+CUST-1692,Antonio López Navarro,Barcelona,ESTANDAR,40,8,2189.54,273.69,2026-09-02,87.5,81,Loyal High-Value
+CUST-0590,Beatriz Gil,Sevilla,ESTANDAR,32,9,2121.28,235.7,2026-11-07,66.67,15,Loyal High-Value
+CUST-1200,María Navarro Rodríguez,Bilbao,SIN_SEGMENTO,34,4,411.68,102.92,2026-11-21,100.0,1,Regular
+CUST-1283,José González,Valencia,BASICO,42,2,68.16,34.08,2026-08-11,100.0,103,Regular
+CUST-0945,Joaquín Sánchez Rodríguez,Málaga,ESTANDAR,18,7,282.04,40.29,2026-09-30,71.43,53,Regular
+CUST-1028,Lucía Vázquez,Barcelona,ESTANDAR,49,6,2234.95,372.49,2026-10-13,83.33,40,Loyal High-Value
+CUST-0616,Alejandro Ortega Martín,Málaga,ESTANDAR,50,14,1814.88,129.63,2026-11-15,92.86,7,Champion
+CUST-1851,Ines Ramos,Barcelona,VIP,42,12,1324.86,110.41,2026-11-20,90.91,2,Regular
+CUST-0071,Alejandro Gutiérrez,Barcelona,ESTANDAR,30,4,1220.85,305.21,2026-10-30,75.0,23,Regular
+CUST-0111,Ana Ruiz Blanco,Barcelona,BASICO,23,7,745.3,106.47,2026-09-19,100.0,64,Regular
+CUST-1809,Iván Fernández González,Barcelona,ESTANDAR,23,4,142.07,35.52,2026-09-27,75.0,56,Regular
+CUST-0336,Manuel López,Valencia,BASICO,18,4,754.74,188.69,2026-09-06,100.0,77,Regular
+CUST-0470,Adrián Ramos Blanco,Madrid,ESTANDAR,45,1,299.2,299.2,2026-06-03,100.0,172,At Risk / Churn
+CUST-0449,Rubén Sánchez Domínguez,Valladolid,ESTANDAR,30,2,107.85,53.93,2026-04-26,50.0,210,At Risk / Churn
+CUST-0687,Raquel Torres Fernández,Valencia,ESTANDAR,35,13,929.54,71.5,2026-11-22,83.33,0,Regular
+CUST-1618,Daniel González Gutiérrez,Valencia,ESTANDAR,59,7,1162.97,166.14,2026-10-18,85.71,35,Regular
+CUST-0375,David Muñoz,Madrid,ESTANDAR,68,9,896.61,99.62,2026-11-06,100.0,16,Regular
+CUST-0861,Javier Hernández Alonso,Madrid,ESTANDAR,46,12,1969.8,164.15,2026-10-23,75.0,30,Champion
+CUST-0040,Alejandro Muñoz Navarro,Barcelona,BASICO,43,11,908.77,82.62,2026-11-20,100.0,2,Regular
+CUST-0978,Javier Ramos González,Barcelona,BASICO,47,4,420.37,105.09,2026-10-07,75.0,46,Regular
+CUST-1790,Sara Díaz Gil,Zaragoza,BASICO,56,3,282.03,94.01,2026-05-05,100.0,201,At Risk / Churn
+CUST-0379,Joaquín Moreno,Barcelona,SIN_SEGMENTO,52,18,2622.24,145.68,2026-08-11,83.33,103,Loyal High-Value
+CUST-1812,Sergio Pérez Castro,Barcelona,BASICO,50,3,193.53,64.51,2026-11-03,33.33,19,Regular
+CUST-0062,Carlos Martín,Valencia,BASICO,18,8,1354.47,169.31,2026-11-22,85.71,0,Regular
+CUST-0547,Adrián Domínguez Muñoz,Málaga,ESTANDAR,50,14,1812.53,129.47,2026-11-15,92.86,7,Champion
+CUST-0135,Beatriz Moreno Hernández,Barcelona,ESTANDAR,18,1,103.38,103.38,2025-12-09,100.0,348,At Risk / Churn
+CUST-1116,Nuria Martínez,Barcelona,BASICO,48,4,586.17,146.54,2026-05-30,100.0,176,At Risk / Churn
+CUST-0546,María González Vázquez,Barcelona,VIP,72,26,4824.19,185.55,2026-10-03,84.62,50,Champion
+CUST-0537,Rocío Gutiérrez,Valladolid,ESTANDAR,60,9,610.58,67.84,2026-07-10,100.0,135,At Risk / Churn
+CUST-0899,Ana Domínguez López,Barcelona,ESTANDAR,18,15,2946.48,196.43,2026-11-19,64.29,3,Champion
+CUST-1238,Javier Hernández,Valladolid,BASICO,19,8,1151.61,143.95,2026-11-22,100.0,0,Regular
+CUST-1801,Javier Ortega Martín,Bilbao,ESTANDAR,61,5,1310.65,262.13,2026-10-14,60.0,39,Regular
+CUST-0328,Manuel González,Valencia,ESTANDAR,43,5,523.91,104.78,2026-09-17,80.0,66,Regular
+CUST-0698,Irene Gutiérrez Jiménez,Barcelona,BASICO,48,6,498.85,83.14,2026-10-12,100.0,41,Regular
+CUST-0142,Álvaro Gil Vázquez,Desconocida,BASICO,48,15,1975.1,131.67,2026-11-05,86.67,17,Champion
+CUST-0690,Joaquín Martínez,Barcelona,ESTANDAR,25,6,833.2,138.87,2026-08-08,100.0,106,Regular
+CUST-1713,Mónica Serrano Muñoz,Málaga,ESTANDAR,51,4,262.28,65.57,2026-06-23,100.0,152,At Risk / Churn
+CUST-0310,Laura Blanco Gómez,Valencia,ESTANDAR,58,7,1856.77,265.25,2026-10-18,100.0,35,Loyal High-Value
+CUST-0443,Mrata Romero,Valencia,ESTANDAR,18,2,101.11,50.56,2026-09-29,100.0,54,Regular
+CUST-1986,Ana Molina Gil,Málaga,BASICO,41,10,1174.01,117.4,2026-10-17,70.0,36,Regular
+CUST-1767,Miguel Molina,Madrid,SIN_SEGMENTO,20,5,707.14,141.43,2026-08-30,100.0,84,Regular
+CUST-1052,Alejandro Ramírez,Zaragoza,ESTANDAR,40,13,5226.82,402.06,2026-11-05,100.0,17,Champion
+CUST-0309,David Ramírez Hernández,Sevilla,ESTANDAR,18,3,407.75,135.92,2026-09-19,100.0,64,Regular
+CUST-0092,Iván Moreno,Palma,VIP,46,8,1464.54,183.07,2026-10-11,62.5,42,Regular
+CUST-0901,Rubén Martín Hernández,Barcelona,BASICO,38,7,1284.01,183.43,2026-09-09,100.0,74,Regular
+CUST-1163,Marta López Ortega,Málaga,BASICO,50,2,123.49,61.75,2026-10-20,100.0,33,Regular
+CUST-0212,Inés Ramírez,Bilbao,VIP,54,6,1217.83,202.97,2026-10-11,100.0,42,Regular
+CUST-0037,Daniel Ramos Muñoz,Bilbao,ESTANDAR,49,7,997.21,142.46,2026-11-20,100.0,2,Regular
+CUST-1782,Sara Alonso Hernández,Barcelona,ESTANDAR,33,5,741.31,148.26,2026-09-15,100.0,68,Regular
+CUST-1362,Cristina Martínez García,Barcelona,ESTANDAR,24,7,737.38,105.34,2026-08-16,85.71,98,Regular
+CUST-1415,José Serrano Álvarez,Valencia,ESTANDAR,38,4,190.87,47.72,2026-10-30,100.0,23,Regular
+CUST-1279,Álvaro Navarro Pérez,Madrid,VIP,49,2,55.38,27.69,2026-06-10,100.0,165,At Risk / Churn
+CUST-0792,David Pérez,Barcelona,BASICO,52,3,201.36,67.12,2026-10-31,100.0,22,Regular
+CUST-1779,Adrián Fernández Serrano,Sevilla,ESTANDAR,54,7,1139.96,162.85,2026-08-19,100.0,95,Regular
+CUST-1151,Ines Ramirez Serrano,Zaragoza,ESTANDAR,21,13,1050.21,80.79,2026-11-16,83.33,6,Regular
+CUST-1172,María Hernández,Bilbao,ESTANDAR,37,5,474.67,94.93,2026-06-24,100.0,151,At Risk / Churn
+CUST-1261,Sara Hernández,Madrid,ESTANDAR,45,6,2521.77,420.29,2026-11-02,83.33,20,Loyal High-Value
+CUST-0799,Ana Serrano Gutiérrez,Sevilla,ESTANDAR,37,5,175.69,35.14,2026-05-21,80.0,185,At Risk / Churn
+CUST-0497,Inés Fernández,Madrid,ESTANDAR,18,9,929.26,103.25,2026-11-15,88.89,7,Regular
+CUST-1626,Alejandro Navarro Moreno,Barcelona,ESTANDAR,42,11,919.1,83.55,2026-11-21,90.0,1,Regular
+CUST-0970,Sara Ruiz Ramírez,Madrid,BASICO,52,11,1182.72,107.52,2026-11-06,100.0,16,Regular
+CUST-0049,Beatriz López Torres,Palma,BASICO,52,2,99.75,49.88,2026-08-29,100.0,85,Regular
+CUST-1718,Antonio Castro Molina,Madrid,ESTANDAR,34,4,555.17,138.79,2026-11-21,100.0,1,Regular
+CUST-1586,María Gutiérrez Ortega,Madrid,ESTANDAR,53,4,1877.47,469.37,2026-09-06,75.0,77,Loyal High-Value
+CUST-1984,Rocío Romero Domínguez,Valladolid,ESTANDAR,63,5,507.48,101.5,2026-10-28,80.0,25,Regular
+CUST-0086,José Gutiérrez,Barcelona,BASICO,55,4,342.78,85.7,2026-10-06,75.0,47,Regular
+CUST-1372,Pablo Gómez Muñoz,Madrid,ESTANDAR,42,11,1323.51,120.32,2026-11-12,90.91,10,Regular
+CUST-0440,Pablo García Torres,Zaragoza,ESTANDAR,30,5,349.39,69.88,2026-09-23,80.0,60,Regular
+CUST-1068,Sergio Ramírez Castro,Madrid,SIN_SEGMENTO,46,10,595.55,59.55,2026-10-08,90.0,45,Regular
+CUST-1378,Irenef Ernández,Málaga,ESTANDAR,42,3,336.66,112.22,2026-05-11,100.0,195,At Risk / Churn
+CUST-0148,Rocío Martín,Madrid,BASICO,51,6,877.32,146.22,2026-10-22,83.33,31,Regular
+CUST-1612,Cristina Gómez Rodríguez,Barcelona,ESTANDAR,40,7,433.43,61.92,2026-10-27,85.71,26,Regular
+CUST-1950,María Sánchez,Madrid,ESTANDAR,64,2,140.13,70.07,2026-03-26,100.0,241,At Risk / Churn
+CUST-0358,Alvaro Romero Hernandez,Madrid,ESTANDAR,24,10,616.44,61.64,2026-11-16,80.0,6,Regular
+CUST-1398,José Rodríguez,Madrid,BASICO,31,4,1107.97,276.99,2026-09-21,100.0,62,Regular
+CUST-1636,Pablo Díaz,Madrid,ESTANDAR,55,4,785.02,196.26,2026-11-09,75.0,13,Regular
+CUST-0722,Rocío Ramos Blanco,Valencia,BASICO,18,7,781.85,111.69,2026-11-16,71.43,6,Regular
+CUST-1038,María Gómez Molina,Madrid,ESTANDAR,41,3,190.59,63.53,2026-10-20,100.0,33,Regular
+CUST-1229,Carlos Navarro,Zaragoza,BASICO,29,8,674.44,84.31,2026-10-04,87.5,49,Regular
+CUST-1307,Beatriz Blanco,Valencia,VIP,37,17,2358.32,138.72,2026-10-08,88.24,45,Champion
+CUST-0083,Rubén Romero,Zaragoza,ESTANDAR,62,7,465.17,66.45,2026-10-09,71.43,44,Regular
+CUST-0536,Rocío Pérez Ortega,Madrid,ESTANDAR,40,7,694.86,99.27,2026-10-19,85.71,34,Regular
+CUST-0051,An Romero,Barcelona,BASICO,34,4,2180.53,545.13,2026-08-10,100.0,104,Loyal High-Value
+CUST-1691,Ana Navarro Vázquez,Palma,ESTANDAR,50,6,852.83,142.14,2026-11-04,100.0,18,Regular
+CUST-1487,Lucía Domínguez Muñoz,Madrid,ESTANDAR,56,6,741.3,123.55,2026-04-17,83.33,219,At Risk / Churn
+CUST-1873,Nuria López Moreno,Valladolid,ESTANDAR,55,3,128.68,42.89,2026-09-25,100.0,58,Regular
+CUST-1667,Manuel Fernández,Desconocida,VIP,36,2,117.93,58.97,2025-12-14,100.0,343,At Risk / Churn
+CUST-1997,María Ramos Domínguez,Sevilla,ESTANDAR,19,6,610.75,101.79,2026-08-02,66.67,112,Regular
+CUST-1484,Carmen Domínguez,Sevilla,BASICO,20,4,848.64,212.16,2026-09-01,100.0,82,Regular
+CUST-1613,Iván Gil García,Madrid,ESTANDAR,28,3,184.49,61.5,2026-08-13,100.0,101,Regular
+CUST-0466,Antonio Castro Castro,Madrid,VIP,30,3,158.81,52.94,2026-08-22,100.0,92,Regular
+CUST-0179,Sergio Molina Domínguez,Madrid,BASICO,18,9,329.26,36.58,2026-11-10,100.0,12,Regular
+CUST-1738,David Domínguez,Valencia,ESTANDAR,32,1,232.17,232.17,2025-12-13,100.0,344,At Risk / Churn
+CUST-1977,Paula Ramos Navarro,Bilbao,VIP,59,2,193.3,96.65,2026-08-25,100.0,89,Regular
+CUST-1458,Inés López Vázquez,Zaragoza,ESTANDAR,36,4,918.43,229.61,2026-08-20,50.0,94,Regular
+CUST-1519,Daniel Vázquez,Barcelona,SIN_SEGMENTO,28,7,400.55,57.22,2026-07-12,100.0,133,At Risk / Churn
+CUST-1926,Javier Martín,Sevilla,SIN_SEGMENTO,33,3,182.76,60.92,2026-11-22,50.0,0,Regular
+CUST-0186,Elena Moreno Martínez,Madrid,ESTANDAR,36,7,455.48,65.07,2026-08-14,100.0,100,Regular
+CUST-1031,David García Castro,Barcelona,BASICO,38,11,1019.97,92.72,2026-06-01,90.91,174,At Risk / Churn
+CUST-0935,Pablo Ramírez Castro,Sevilla,ESTANDAR,39,6,766.17,127.7,2026-10-16,83.33,37,Regular
+CUST-1498,Antonio Vázquez Serrano,Barcelona,ESTANDAR,25,7,1042.03,148.86,2026-11-13,100.0,9,Regular
+CUST-0677,María Sánchez Pérez,Sevilla,ESTANDAR,35,6,1209.26,201.54,2026-09-09,66.67,74,Regular
+CUST-1496,Rocío Molina,Madrid,BASICO,54,2,353.06,176.53,2026-01-16,100.0,310,At Risk / Churn
+CUST-0539,Francisco Jiménez Hernández,Madrid,ESTANDAR,18,5,437.42,87.48,2026-07-27,100.0,118,Regular
+CUST-0962,Pablo Alonso,Madrid,ESTANDAR,46,2,292.46,146.23,2026-05-08,100.0,198,At Risk / Churn
+CUST-0652,David Ramos,Barcelona,SIN_SEGMENTO,18,5,1471.43,294.29,2026-11-13,100.0,9,Regular
+CUST-0827,Raquel Rodríguez Sánchez,Desconocida,ESTANDAR,63,2,460.55,230.28,2026-06-13,50.0,162,At Risk / Churn
+CUST-0108,Iván Navarro,Barcelona,ESTANDAR,30,3,3719.0,1239.67,2026-09-30,100.0,53,Loyal High-Value
+CUST-1598,Cristina López Jiménez,Madrid,ESTANDAR,46,4,373.2,93.3,2026-11-22,66.67,0,Regular
+CUST-0095,Iván Moreno Molina,Sevilla,ESTANDAR,60,3,267.62,89.21,2026-09-23,66.67,60,Regular
+CUST-0670,Daniel Molina García,Valencia,ESTANDAR,45,12,2633.8,219.48,2026-11-18,91.67,4,Champion
+CUST-0341,Lucía Ramos,Barcelona,BASICO,29,4,144.79,36.2,2026-09-24,100.0,59,Regular
+CUST-0762,Elena Díaz García,Barcelona,BASICO,37,9,787.62,87.51,2026-11-22,100.0,0,Regular
+CUST-1434,Nuria López Pérez,Madrid,BASICO,58,7,2098.27,299.75,2026-10-24,57.14,29,Loyal High-Value
+CUST-1931,Alejandro Sánchez Gutiérrez,Sevilla,ESTANDAR,22,6,309.04,51.51,2026-09-02,66.67,81,Regular
+CUST-1062,Pablo Sánchez,Valladolid,ESTANDAR,25,11,1095.89,99.63,2026-11-11,63.64,11,Regular
+CUST-1515,Cristina Martínez,Valencia,ESTANDAR,58,5,444.56,88.91,2026-10-13,80.0,40,Regular
+CUST-1004,Antonio Navarro,Bilbao,SIN_SEGMENTO,57,3,937.29,312.43,2026-04-13,66.67,223,At Risk / Churn
+CUST-1503,Mónica Pérez Vázquez,Sevilla,BASICO,41,4,186.5,46.63,2026-06-28,100.0,147,At Risk / Churn
+CUST-1955,Nuria Serrano Ruiz,Madrid,BASICO,31,2,743.79,371.9,2026-11-16,100.0,6,Regular
+CUST-0154,Inés Navarro Romero,Zaragoza,SIN_SEGMENTO,20,5,1119.5,223.9,2026-05-03,100.0,203,At Risk / Churn
+CUST-1794,Raquel González Muñoz,Madrid,ESTANDAR,56,6,532.21,88.7,2026-06-10,66.67,165,At Risk / Churn
+CUST-1892,Miguel Navarro Ruiz,Bilbao,ESTANDAR,43,5,340.44,68.09,2026-08-10,80.0,104,Regular
+CUST-0503,María Molina Gómez,Valencia,BASICO,61,4,153.47,38.37,2026-11-19,100.0,3,Regular
+CUST-0611,Elena Moreno Alonso,Sevilla,BASICO,42,5,239.97,47.99,2026-11-20,100.0,2,Regular
+CUST-0785,Elena Alonso Sánchez,Madrid,ESTANDAR,51,4,1224.89,306.22,2026-11-21,100.0,1,Regular
+CUST-1815,Marta Gutiérrez Vázquez,Barcelona,ESTANDAR,42,9,1600.66,177.85,2026-08-05,88.89,109,Regular
+CUST-1535,Carlos Gómez Serrano,Málaga,ESTANDAR,25,6,1540.21,256.7,2026-08-01,100.0,113,Regular
+CUST-1641,Rocío Vázquez Vázquez,Barcelona,ESTANDAR,63,4,948.25,237.06,2026-07-04,100.0,141,At Risk / Churn
+CUST-1917,Elena Navarro Ortega,Bilbao,BASICO,51,4,1231.12,307.78,2026-04-29,100.0,207,At Risk / Churn
+CUST-1013,Iván Muñoz Álvarez,Madrid,BASICO,56,4,1516.11,379.03,2026-10-21,75.0,32,Regular
+CUST-0433,Puala Fernández Fernández,Sevilla,ESTANDAR,32,2,155.84,77.92,2026-05-20,100.0,186,At Risk / Churn
+CUST-1522,Rocío Romero Vázquez,Madrid,ESTANDAR,34,11,1296.56,117.87,2026-09-01,90.91,82,Regular
+CUST-1111,Manuel Martín Molina,Valencia,ESTANDAR,62,2,203.94,101.97,2026-09-05,100.0,78,Regular
+CUST-0332,Manuel Alonso,Barcelona,SIN_SEGMENTO,40,3,379.3,126.43,2026-10-18,66.67,35,Regular
+CUST-0868,María Ruiz Blanco,Madrid,BASICO,52,5,735.29,147.06,2026-06-24,100.0,151,At Risk / Churn
+CUST-0668,Mónica López Vázquez,Barcelona,SIN_SEGMENTO,48,2,345.97,172.99,2026-11-03,100.0,19,Regular
+CUST-0974,Rubén Muñoz,Madrid,BASICO,48,3,172.66,57.55,2026-04-17,100.0,219,At Risk / Churn
+CUST-1450,Laura González,Málaga,ESTANDAR,29,3,95.06,31.69,2026-09-03,66.67,80,Regular
+CUST-1746,Antonio Sánchez,Barcelona,VIP,43,3,231.49,77.16,2026-09-27,100.0,56,Regular
+CUST-1246,Adrián Martínez,Madrid,BASICO,70,3,179.64,59.88,2026-03-28,66.67,239,At Risk / Churn
+CUST-0127,José Hernández Fernández,Barcelona,ESTANDAR,18,3,473.75,157.92,2026-10-17,66.67,36,Regular
+CUST-0100,Mónica Díaz Molina,Valencia,BASICO,57,1,214.95,214.95,2026-01-16,,310,At Risk / Churn
+CUST-0993,Carlos Vázquez Alonso,Barcelona,ESTANDAR,35,2,153.21,76.6,2026-11-10,50.0,12,Regular
+CUST-1854,Sara García,Madrid,BASICO,38,5,514.44,102.89,2026-05-02,80.0,204,At Risk / Churn
+CUST-1467,Mónic Aruiz Álvarez,Madrid,BASICO,18,5,386.96,77.39,2026-10-17,100.0,36,Regular
+CUST-1065,Irene Díaz,Valencia,BASICO,49,5,478.78,95.76,2026-10-12,80.0,41,Regular
+CUST-1313,Carlos Moreno Vázquez,Bilbao,BASICO,68,2,874.79,437.4,2026-04-05,100.0,231,At Risk / Churn
+CUST-0688,Inés López,Valencia,BASICO,55,12,1331.77,110.98,2026-10-15,83.33,38,Regular
+CUST-0253,Elena Navarro,Palma,VIP,33,5,183.66,36.73,2026-10-24,80.0,29,Regular
+CUST-1301,David Ramírez,Madrid,BASICO,18,2,101.23,50.62,2026-09-24,100.0,59,Regular
+CUST-0342,Joaquín García Gómez,Madrid,ESTANDAR,40,3,199.26,66.42,2026-03-24,100.0,243,At Risk / Churn
+CUST-0409,Elena Muñoz Serrano,Madrid,ESTANDAR,33,4,255.47,63.87,2026-10-10,100.0,43,Regular
+CUST-1057,Álvaro Gil Ramos,Valencia,SIN_SEGMENTO,37,4,328.64,82.16,2026-10-31,100.0,22,Regular
+CUST-1814,Miguel Torres,Madrid,BASICO,29,2,77.23,38.61,2026-10-10,100.0,43,Regular
+CUST-0929,Adrián Gutiérrez,Valencia,SIN_SEGMENTO,40,6,706.81,117.8,2026-11-05,100.0,17,Regular
+CUST-1460,Antonio Gutiérrez,Barcelona,ESTANDAR,29,5,833.75,166.75,2026-11-17,100.0,5,Regular
+CUST-1491,Inés Díaz,Barcelona,ESTANDAR,24,2,75.53,37.77,2026-03-23,100.0,244,At Risk / Churn
+CUST-1296,Lucía Díaz,Bilbao,ESTANDAR,25,6,361.8,60.3,2026-11-01,50.0,21,Regular
+CUST-1582,Manuel Molina,Bilbao,BASICO,20,3,276.08,92.03,2026-11-17,100.0,5,Regular
+CUST-0643,Adrián Moreno,Barcelona,BASICO,37,2,857.39,428.7,2025-12-15,100.0,342,At Risk / Churn
+CUST-1242,David Álvarez,Valladolid,BASICO,38,2,46.08,23.04,2026-06-04,50.0,171,At Risk / Churn
+CUST-1446,David Álvarez González,Valencia,VIP,36,4,840.88,210.22,2026-10-23,75.0,30,Regular
+CUST-0171,José Ramírez,Madrid,VIP,24,2,485.77,242.89,2026-01-30,100.0,296,At Risk / Churn
+CUST-1201,Irene Muñoz Moreno,Sevilla,ESTANDAR,44,6,811.42,135.24,2026-07-16,83.33,129,At Risk / Churn
+CUST-1687,Alejandro Gil Pérez,Bilbao,ESTANDAR,51,5,429.98,86.0,2026-11-13,100.0,9,Regular
+CUST-0922,Elena García Rodríguez,Bilbao,ESTANDAR,52,4,427.35,106.84,2026-10-31,100.0,22,Regular
+CUST-0943,Beatriz Hernández Gutiérrez,Valencia,SIN_SEGMENTO,39,3,125.71,41.9,2026-07-01,33.33,144,At Risk / Churn
+CUST-1338,Manuel Martínez Blanco,Sevilla,ESTANDAR,25,4,693.72,173.43,2026-08-30,100.0,84,Regular
+CUST-1863,Álvaro Blanco Vázquez,Valencia,ESTANDAR,37,4,329.4,82.35,2026-10-26,75.0,27,Regular
+CUST-1796,Sara Martínez,Desconocida,ESTANDAR,27,2,155.28,77.64,2026-06-06,100.0,169,At Risk / Churn
+CUST-0172,José Gil Díaz,Madrid,ESTANDAR,29,2,227.92,113.96,2026-08-29,100.0,85,Regular
+CUST-0347,Mónica Ramírez,Valencia,BASICO,19,4,726.81,181.7,2026-09-18,100.0,65,Regular
+CUST-1936,Iván Serrano Ramírez,Barcelona,ESTANDAR,49,3,256.47,85.49,2026-11-15,100.0,7,Regular
+CUST-0750,Nuria Hernández Sánchez,Valladolid,ESTANDAR,49,1,53.36,53.36,2025-12-13,100.0,344,At Risk / Churn
+CUST-1556,Rocío García Domínguez,Barcelona,ESTANDAR,46,3,130.85,43.62,2026-09-08,100.0,75,Regular
+CUST-1147,Marta Díaz Ramos,Madrid,VIP,58,1,65.69,65.69,2025-11-30,100.0,357,At Risk / Churn
+CUST-1386,Javier Castro Ortega,Sevilla,BASICO,35,1,105.9,105.9,2026-06-22,100.0,153,At Risk / Churn
+CUST-1402,Nuria Ruiz Alonso,Zaragoza,VIP,37,2,102.37,51.19,2026-05-23,100.0,183,At Risk / Churn
+CUST-0301,Sergio Domínguez,Barcelona,ESTANDAR,53,3,696.19,232.06,2026-11-16,66.67,6,Regular
+CUST-0686,Iván Torres Navarro,Málaga,ESTANDAR,49,4,612.73,153.18,2026-05-11,100.0,195,At Risk / Churn
+CUST-1492,Marta Moreno,Valencia,BASICO,32,1,65.72,65.72,2026-10-17,100.0,36,Regular
+CUST-0195,Mónica Jiménez,Madrid,SIN_SEGMENTO,27,2,568.98,284.49,2026-05-14,100.0,192,At Risk / Churn
+CUST-1493,José Domínguez Ramírez,Madrid,VIP,43,1,20.09,20.09,2026-01-10,100.0,316,At Risk / Churn
+CUST-0822,Mónica Domínguez Pérez,Madrid,ESTANDAR,56,1,56.75,56.75,2025-11-29,0.0,358,At Risk / Churn
+CUST-1156,Francisco Hernández Rodríguez,Madrid,ESTANDAR,,10,3408.34,340.83,2026-10-28,100.0,25,Loyal High-Value
+CUST-1594,Beatriz Martín,Madrid,VIP,,7,1945.59,277.94,2026-10-17,57.14,36,Loyal High-Value
+CUST-0420,Pablo Martín,Barcelona,BASICO,,24,4095.11,170.63,2026-10-25,95.83,28,Champion
+CUST-1766,Paula Gómez Sánchez,Barcelona,SIN_SEGMENTO,,10,3157.71,315.77,2026-11-10,80.0,12,Loyal High-Value
+CUST-0236,Adrián Moreno Ramírez,Valencia,ESTANDAR,,36,6208.55,172.46,2026-11-22,100.0,0,Champion
+CUST-1874,Marta Gómez Molina,Málaga,ESTANDAR,,7,1584.55,226.36,2026-05-24,85.71,182,At Risk / Churn
+CUST-0145,Carmen Fernández Castro,Málaga,BASICO,,5,902.89,180.58,2026-08-21,80.0,93,Regular
+CUST-0930,Inés Navarro,Zaragoza,BASICO,,5,295.77,59.15,2026-10-31,100.0,22,Regular
+CUST-0303,,Madrid,SIN_SEGMENTO,57,58,10020.69,172.77,2026-11-05,84.21,17,Champion
+CUST-0110,Rocío González Hernández,Barcelona,BASICO,,9,2075.27,230.59,2026-09-15,77.78,68,Loyal High-Value
+CUST-1638,Cristina Moreno Gil,Valencia,ESTANDAR,,11,1183.97,107.63,2026-11-12,90.0,10,Regular
+CUST-0082,Iván González Gómez,Madrid,BASICO,,14,1590.31,113.59,2026-10-27,100.0,26,Regular
+CUST-1697,Raquel Sánchez Ramírez,Valladolid,ESTANDAR,,9,670.01,74.45,2026-10-13,88.89,40,Regular
+CUST-1614,Manuel Hernández,Barcelona,ESTANDAR,,28,2747.84,98.14,2026-10-05,92.59,48,Champion
+CUST-1173,Adrián Jiménez Alonso,Barcelona,ESTANDAR,,19,1925.37,101.34,2026-11-08,89.47,14,Champion
+CUST-0521,Sergio Martínez Romero,Bilbao,BASICO,,7,1746.87,249.55,2026-09-29,100.0,54,Loyal High-Value
+CUST-0946,,Málaga,VIP,55,10,717.41,71.74,2026-10-21,100.0,32,Regular
+CUST-1681,Joaquín Serrano,Madrid,ESTANDAR,,14,2100.97,150.07,2026-10-31,85.71,22,Champion
+CUST-0975,Rubén González,Barcelona,SIN_SEGMENTO,,9,1228.48,136.5,2026-11-15,75.0,7,Regular
+CUST-0747,Adrián Ortega Gómez,Sevilla,BASICO,,8,1500.57,187.57,2026-09-22,71.43,61,Regular
+CUST-1653,Beatriz Alonso Muñoz,Madrid,ESTANDAR,,3,1355.26,451.75,2026-10-18,66.67,35,Regular
+CUST-0837,Álvaro Serrano Gil,Madrid,VIP,,8,686.25,85.78,2026-08-29,87.5,85,Regular
+CUST-1058,Marta Romero Moreno,Barcelona,BASICO,,12,1383.34,115.28,2026-11-05,75.0,17,Regular
+CUST-0676,Rocío Ortega Martínez,Madrid,BASICO,,15,2023.18,134.88,2026-11-07,80.0,15,Champion
+CUST-0413,Marta Rodríguez González,Madrid,ESTANDAR,,4,1238.51,309.63,2026-07-19,100.0,126,At Risk / Churn
+CUST-0656,Monica Molina Vazquez,Barcelona,ESTANDAR,,8,8575.91,1071.99,2026-11-11,87.5,11,Loyal High-Value
+CUST-1509,Ana Hernández,Barcelona,BASICO,,16,1989.93,124.37,2026-08-23,75.0,91,Loyal High-Value
+CUST-0418,Marat Serrano,Madrid,ESTANDAR,,4,440.98,110.25,2026-01-13,75.0,313,At Risk / Churn
+CUST-1581,David Martínez Fernández,Valladolid,ESTANDAR,,5,250.12,50.02,2026-08-29,80.0,85,Regular
+CUST-1735,Manuel Gutiérrez Navarro,Madrid,ESTANDAR,,15,3003.87,200.26,2026-10-18,93.33,35,Champion
+CUST-0625,Laura Romero Molina,Valencia,BASICO,,5,271.26,54.25,2026-08-13,100.0,101,Regular
+CUST-0703,Elena Vázquez,Madrid,BASICO,,5,457.03,91.41,2026-10-07,80.0,46,Regular
+CUST-0700,Adrián Blanco,Madrid,ESTANDAR,,5,287.16,57.43,2026-10-10,100.0,43,Regular
+CUST-0933,Mónica Navarro,Sevilla,BASICO,,17,3099.45,182.32,2026-11-14,80.0,8,Champion
+CUST-0721,Irene Muñoz Muñoz,Valencia,SIN_SEGMENTO,,8,1337.58,167.2,2026-09-29,87.5,54,Regular
+CUST-0532,Manuel Gutiérrez,Desconocida,VIP,,5,258.73,51.75,2026-10-20,100.0,33,Regular
+CUST-1219,Rubén Sánchez Moreno,Sevilla,BASICO,,5,896.07,179.21,2026-09-26,80.0,57,Regular
+CUST-0281,Francisco García Vázquez,Sevilla,ESTANDAR,,3,1850.19,616.73,2026-11-01,0.0,21,Loyal High-Value
+CUST-0734,Javier Navarro,Valencia,BASICO,,18,1849.46,102.75,2026-11-17,94.44,5,Champion
+CUST-1634,Manuel Hernández Ruiz,Barcelona,ESTANDAR,,2,72.8,36.4,2026-09-02,100.0,81,Regular
+CUST-1367,Lucía Ruiz Díaz,Bilbao,BASICO,,2,21.9,10.95,2026-08-24,100.0,90,Regular
+CUST-1437,Cristina Vázquez Molina,Madrid,BASICO,,2,83.32,41.66,2026-04-11,50.0,225,At Risk / Churn
+CUST-0556,Inés Serrano González,Valencia,ESTANDAR,,5,972.8,194.56,2026-10-16,100.0,37,Regular
+CUST-1177,Daniel Domínguez,Madrid,ESTANDAR,,3,169.49,56.5,2026-09-26,100.0,57,Regular
+CUST-1806,Mauuel Molina,Barcelona,BASICO,,7,1298.73,185.53,2026-08-02,71.43,112,Regular
+CUST-1623,Joaquín Romero,Zaragoza,ESTANDAR,,9,892.61,99.18,2026-09-26,100.0,57,Regular
+CUST-0815,Irene Sánchez Rodríguez,Madrid,ESTANDAR,,6,1148.07,191.35,2026-08-05,66.67,109,Regular
+CUST-1688,María Martínez Martín,Desconocida,SIN_SEGMENTO,,3,177.68,59.23,2026-10-01,100.0,52,Regular
+CUST-1098,,Bilbao,ESTANDAR,38,3,168.87,56.29,2026-09-06,100.0,77,Regular
+CUST-1243,Inés Gutiérrez,Madrid,VIP,53,39,8954.23,229.6,2026-10-12,87.18,41,Champion
+CUST-0695,María Martín Molina,Valencia,BASICO,45,4,2920.43,730.11,2026-06-05,50.0,170,Loyal High-Value
+CUST-0824,Paula Díaz Romero,Valencia,BASICO,47,10,1662.28,166.23,2026-11-05,100.0,17,Regular
+CUST-0183,Antnio Ramírez Moreno,Madrid,BASICO,32,426,54763.29,128.55,2026-11-22,85.75,0,Champion
+CUST-1943,Rocío Molina Navarro,Madrid,ESTANDAR,23,16,2743.24,171.45,2026-11-01,75.0,21,Champion
+CUST-1536,Inés Pérez,Madrid,VIP,46,35,3917.47,111.93,2026-11-05,88.24,17,Champion
+CUST-1090,José Martín,Madrid,SIN_SEGMENTO,36,24,3738.49,155.77,2026-11-07,91.67,15,Champion
+CUST-0318,Miguel Hernádez,Sevilla,BASICO,18,9,1588.3,176.48,2026-10-30,66.67,23,Regular
+CUST-0951,Sergio Alonso Gómez,Madrid,ESTANDAR,52,65,8398.16,129.2,2026-11-19,86.15,3,Champion
+CUST-1320,Alejandro López,Barcelona,SIN_SEGMENTO,38,8,910.81,113.85,2026-10-08,100.0,45,Regular
+CUST-1164,Inés Moreno,Madrid,BASICO,44,102,16721.07,163.93,2026-11-13,85.29,9,Champion
+CUST-0999,Elena Moreno,Valencia,VIP,51,3,430.11,143.37,2026-03-13,66.67,254,At Risk / Churn
+CUST-1037,Miguel Torres,Sevilla,SIN_SEGMENTO,36,88,13874.93,157.67,2026-11-11,87.5,11,Champion
+CUST-0709,Ana Sánchez Rodríguez,Sevilla,BASICO,61,8,807.15,100.89,2026-10-20,87.5,33,Regular
+CUST-1026,Sergio Castro Romero,Madrid,ESTANDAR,63,7,1307.07,186.72,2026-10-02,100.0,51,Regular
+CUST-0025,Paula Torres Álvarez,Madrid,ESTANDAR,41,10,686.62,68.66,2026-10-02,70.0,51,Regular
+CUST-1286,Manuel Gil Martín,Sevilla,BASICO,40,10,1720.92,172.09,2026-10-28,100.0,25,Regular
+CUST-0579,Francisco Torres Pérez,Madrid,ESTANDAR,37,6,293.9,48.98,2026-11-06,100.0,16,Regular
+CUST-1999,Pablo Torres Domínguez,Barcelona,BASICO,31,6,302.72,50.45,2026-11-07,83.33,15,Regular
+CUST-0354,Sergio García,Madrid,SIN_SEGMENTO,28,17,16307.41,959.26,2026-11-03,94.12,19,Champion
+CUST-1745,Carlos González Sánchez,Zaragoza,ESTANDAR,50,28,5324.45,190.16,2026-11-13,82.14,9,Champion
+CUST-1569,Sara Ramos,Madrid,BASICO,18,18,1488.34,82.69,2026-10-26,82.35,27,Regular
+CUST-0392,Rocío Romero,Barcelona,ESTANDAR,50,5,845.39,169.08,2026-07-26,100.0,119,Regular
+CUST-0169,Sergio Martínez,Madrid,BASICO,36,27,4378.62,162.17,2026-11-22,84.62,0,Champion
+CUST-0300,David Fernández,Barcelona,ESTANDAR,43,96,16583.26,172.74,2026-11-21,86.17,1,Champion
+CUST-1206,Sergio Torres,Madrid,BASICO,24,26,6183.42,237.82,2026-11-13,88.46,9,Champion
+CUST-0088,Beatriz Sánchez,Madrid,ESTANDAR,32,11,1328.24,120.75,2026-11-15,81.82,7,Regular
+CUST-0986,Lucía Castro,Málaga,BASICO,33,7,1736.24,248.03,2026-10-17,71.43,36,Loyal High-Value
+CUST-0768,David Muñoz,Palma,ESTANDAR,20,10,931.33,93.13,2026-11-21,88.89,1,Regular
+CUST-0137,Iván Molina,Barcelona,BASICO,48,4,1044.06,261.02,2026-09-18,66.67,65,Regular
+CUST-0588,Miguel Torres,Barcelona,BASICO,62,5,742.14,148.43,2026-10-04,80.0,49,Regular
+CUST-1071,Inés Ruiz Domínguez,Valencia,ESTANDAR,55,73,17482.76,239.49,2026-11-20,90.14,2,Champion
+CUST-1591,Rocío Martín,Madrid,ESTANDAR,36,19,3494.48,183.92,2026-11-14,83.33,8,Champion
+CUST-1763,Carlos Sánchez Moreno,Barcelona,ESTANDAR,53,22,2765.72,125.71,2026-10-25,90.91,28,Champion
+CUST-1978,Cristina Rodriguez,Valladolid,ESTANDAR,24,7,764.14,109.16,2026-10-02,85.71,51,Regular
+CUST-0204,Marta Domínguez Molina,Madrid,BASICO,50,23,4546.95,197.69,2026-11-17,80.95,5,Champion
+CUST-1440,Sergio Muñoz,Valencia,SIN_SEGMENTO,43,32,4654.16,145.44,2026-11-21,77.42,1,Champion
+CUST-0895,Marta Rodríguez Díaz,Bilbao,BASICO,54,15,10231.81,682.12,2026-11-09,100.0,13,Champion
+CUST-0134,Pablo Domínguze,Sevilla,BASICO,32,6,490.71,81.79,2026-10-13,66.67,40,Regular
+CUST-1005,Raquel Ruiz Sánchez,Madrid,ESTANDAR,51,39,4965.88,127.33,2026-11-01,87.18,21,Champion
+CUST-0334,Antonio Navarro Moreno,Madrid,BASICO,31,21,2822.2,134.39,2026-09-30,85.71,53,Champion
+CUST-0606,Mónica Alonso Gutiérrez,Zaragoza,BASICO,38,7,624.3,89.19,2026-11-18,85.71,4,Regular
+CUST-1462,Marta Romero Gil,Madrid,BASICO,60,44,4922.76,111.88,2026-11-11,90.91,11,Champion
+CUST-1615,Raquel Díaz Sánchez,Madrid,ESTANDAR,61,50,6898.49,137.97,2026-11-12,92.0,10,Champion
+CUST-1880,Inés Romero,Barcelona,ESTANDAR,39,7,871.24,124.46,2026-10-31,100.0,22,Regular
+CUST-0079,Cristina Serrano,Zaragoza,ESTANDAR,32,9,1346.58,149.62,2026-11-15,88.89,7,Regular
+CUST-0061,Alejandro Alonso,Bilbao,VIP,24,25,4447.3,177.89,2026-11-21,80.0,1,Champion
+CUST-0221,Laura Jiménez García,Málaga,ESTANDAR,62,14,908.54,64.9,2026-11-13,92.86,9,Regular
+CUST-1970,Javier Domínguez,Valencia,ESTANDAR,39,6,711.91,118.65,2026-10-21,66.67,32,Regular
+CUST-0689,Rubén Martínez Molina,Valencia,ESTANDAR,18,5,277.49,55.5,2026-09-20,100.0,63,Regular
+CUST-1406,María López,Madrid,ESTANDAR,18,2,86.66,43.33,2026-09-15,50.0,68,Regular
+CUST-1754,Cristina García Ortega,Madrid,SIN_SEGMENTO,25,6,1953.68,325.61,2026-10-30,100.0,23,Loyal High-Value
+CUST-1914,Marta Ramos,Zaragoza,VIP,57,5,364.87,72.97,2026-11-13,100.0,9,Regular
+CUST-0811,Miguel Jiménez,Bilbao,ESTANDAR,29,35,4851.19,138.61,2026-11-08,82.86,14,Champion
+CUST-0194,Ana Domínguez Navarro,Bilbao,BASICO,36,4,610.34,152.59,2026-09-15,100.0,68,Regular
+CUST-1187,María Romero Ortega,Barcelona,VIP,52,10,908.39,90.84,2026-03-25,90.0,242,At Risk / Churn
+CUST-0701,Raquel Rodríguez Castro,Madrid,BASICO,29,6,339.29,56.55,2026-10-05,83.33,48,Regular
+CUST-0947,Javier Vázquez Gil,Madrid,BASICO,48,3,157.74,52.58,2026-06-25,100.0,150,At Risk / Churn
+CUST-1934,Iván Molina Ramos,Madrid,BASICO,61,4,750.05,187.51,2026-03-26,75.0,241,At Risk / Churn
+CUST-0442,Carmen Gutiérrez Navarro,Bilbao,BASICO,63,23,3827.69,166.42,2026-10-31,91.3,22,Champion
+CUST-1241,Raquel Pérez,Zaragoza,SIN_SEGMENTO,44,5,391.54,78.31,2026-08-24,100.0,90,Regular
+CUST-1293,Ana Sánchez,Valencia,BASICO,47,4,166.95,41.74,2026-05-15,100.0,191,At Risk / Churn
+CUST-1504,Carmen Romero,Sevilla,ESTANDAR,34,12,760.52,63.38,2026-11-22,81.82,0,Regular
+CUST-1409,Ana Jiménez Ortega,Valencia,ESTANDAR,48,5,673.82,134.76,2026-10-27,100.0,26,Regular
+CUST-0614,Marta Gómez Molina,Sevilla,ESTANDAR,34,11,1232.21,112.02,2026-08-26,90.91,88,Regular
+CUST-1439,María Hernández,Desconocida,ESTANDAR,59,21,2740.02,130.48,2026-11-11,80.95,11,Champion
+CUST-1295,Rubén Ortega,Zaragoza,BASICO,38,7,655.44,93.63,2026-10-07,100.0,46,Regular
+CUST-0429,Laura Martínez Blanco,Sevilla,BASICO,35,27,6539.33,242.2,2026-10-07,88.89,46,Champion
+CUST-1066,Pablo García,Valencia,ESTANDAR,39,28,3671.8,131.14,2026-11-10,89.29,12,Champion
+CUST-0397,Adrián Vázquez,Zaragoza,VIP,45,6,1873.87,312.31,2026-04-08,50.0,228,Loyal High-Value
+CUST-0099,Sara Rodríguez Gutiérrez,Valencia,SIN_SEGMENTO,54,15,1792.65,119.51,2026-11-08,86.67,14,Champion
+CUST-0491,Lucía Martínez,Sevilla,VIP,31,8,4409.16,551.15,2026-10-23,87.5,30,Loyal High-Value
+CUST-0467,Cristina Álvarez Castro,Zaragoza,BASICO,40,7,876.61,125.23,2026-11-13,85.71,9,Regular
+CUST-0167,Cristina Rodríguez García,Barcelona,VIP,74,8,1984.71,248.09,2026-10-12,87.5,41,Loyal High-Value
+CUST-1517,Manuel Martínez,Bilbao,BASICO,31,26,1881.6,72.37,2026-11-22,92.31,0,Champion
+CUST-0237,Lucía Moreno,Málaga,BASICO,39,6,675.81,112.63,2026-10-26,83.33,27,Regular
+CUST-1593,Javier López,Bilbao,ESTANDAR,36,10,1908.53,190.85,2026-11-06,90.0,16,Loyal High-Value
+CUST-0296,Joaquín Torres García,Sevilla,BASICO,56,10,2301.69,230.17,2026-10-03,100.0,50,Loyal High-Value
+CUST-1023,Sergio Pérez Ruiz,Madrid,ESTANDAR,63,8,711.48,88.93,2026-10-21,75.0,32,Regular
+CUST-1202,Marta Sánchez Fernández,Valencia,ESTANDAR,49,5,273.97,54.79,2026-07-18,80.0,127,At Risk / Churn
+CUST-0292,Rubén Jiménez González,Madrid,BASICO,41,121,15780.21,130.41,2026-11-21,91.67,1,Champion
+CUST-0664,Beatriz Gómez Gómez,Zaragoza,BASICO,49,18,3003.42,166.86,2026-11-12,100.0,10,Champion
+CUST-1723,Sergio Domínguez,Sevilla,ESTANDAR,22,4,855.81,213.95,2026-11-20,100.0,2,Regular
+CUST-1205,Pablo Alonso Pérez,Madrid,BASICO,39,15,1432.13,95.48,2026-11-21,78.57,1,Regular
+CUST-1035,Marta González,Barcelona,ESTANDAR,24,11,1491.31,135.57,2026-08-09,90.91,105,Regular
+CUST-0860,Miguel Blanco,Madrid,BASICO,64,3,522.64,174.21,2026-05-24,100.0,182,At Risk / Churn
+CUST-0050,Mónica Romero,Bilbao,ESTANDAR,22,6,870.51,145.09,2026-11-14,100.0,8,Regular
+CUST-1920,Carlos Romero,Barcelona,BASICO,38,14,1218.46,87.03,2026-11-09,78.57,13,Regular
+CUST-0589,Nuria Rodriguez Perez,Málaga,BASICO,29,1,148.47,148.47,2026-05-27,100.0,179,At Risk / Churn
+CUST-1823,Elena Díaz Castro,Sevilla,ESTANDAR,53,17,1960.59,115.33,2026-10-04,94.12,49,Champion
+CUST-1289,Irene Moreno,Palma,SIN_SEGMENTO,47,3,414.11,138.04,2026-09-18,100.0,65,Regular
+CUST-0081,Álvaro Moreno,Sevilla,VIP,58,20,2277.07,113.85,2026-11-11,80.0,11,Champion
+CUST-1741,Daniel Navarro Fernández,Barcelona,ESTANDAR,41,5,1744.13,348.83,2026-09-24,80.0,59,Loyal High-Value
+CUST-0821,Francisco Ramos Domínguez,Málaga,BASICO,41,28,10892.78,389.03,2026-11-07,85.71,15,Champion
+CUST-0277,Sara Vázquez,Madrid,ESTANDAR,18,19,2336.54,122.98,2026-08-12,88.89,102,Loyal High-Value
+CUST-1922,Irene Blanco Gil,Bilbao,ESTANDAR,38,7,899.83,128.55,2026-10-27,66.67,26,Regular
+CUST-1412,Irene Ruiz González,Barcelona,ESTANDAR,46,39,3851.38,98.75,2026-11-09,86.84,13,Champion
+CUST-1958,Cristina Sánchez Vázquez,Madrid,BASICO,40,11,1935.83,175.98,2026-09-25,72.73,58,Champion
+CUST-0569,Beatriz Jiménez,Zaragoza,ESTANDAR,43,24,2885.4,120.22,2026-11-21,82.61,1,Champion
+CUST-1150,Beatriz Martín Domínguez,Valladolid,SIN_SEGMENTO,26,4,2421.25,605.31,2026-07-22,100.0,123,Loyal High-Value
+CUST-1881,Pablo García,Zaragoza,BASICO,32,7,380.93,54.42,2026-10-02,85.71,51,Regular
+CUST-0289,Joaquín Ramos Hernández,Madrid,BASICO,34,16,2440.88,152.56,2026-11-01,100.0,21,Champion
+CUST-0705,Daniel García,Barcelona,VIP,46,10,1498.08,149.81,2026-11-10,90.0,12,Regular
+CUST-0248,Javier Serrano,Barcelona,BASICO,45,6,1083.72,180.62,2026-07-29,83.33,116,Regular
+CUST-0584,Lucía Serrano,Valencia,BASICO,36,11,859.94,78.18,2026-10-22,100.0,31,Regular
+CUST-1081,Sergio Moreno Gil,Madrid,BASICO,32,8,840.23,105.03,2026-08-20,100.0,94,Regular
+CUST-0858,Marta Gutiérrez,Madrid,ESTANDAR,28,4,367.49,91.87,2026-08-09,75.0,105,Regular
+CUST-1244,Beatriz Pérez Álvarez,Barcelona,ESTANDAR,54,5,974.52,194.9,2026-11-11,80.0,11,Regular
+CUST-1839,Álvaro Martínez,Madrid,BASICO,26,11,2129.17,193.56,2026-10-29,100.0,24,Champion
+CUST-0909,Paula Alonso,Zaragoza,ESTANDAR,58,5,292.15,58.43,2026-09-17,80.0,66,Regular
+CUST-1793,Laura García,Barcelona,ESTANDAR,43,4,173.54,43.39,2026-08-29,100.0,85,Regular
+CUST-0769,Ana Hernández Blanco,Madrid,ESTANDAR,40,11,1658.01,150.73,2026-11-10,90.91,12,Regular
+CUST-1905,Daniel García Ruiz,Málaga,VIP,63,5,813.07,162.61,2026-06-13,100.0,162,At Risk / Churn
+CUST-1842,Paula Rmos Jiménez,Barcelona,BASICO,39,6,1232.28,205.38,2026-11-19,100.0,3,Regular
+CUST-1885,Raquel Gil,Barcelona,ESTANDAR,48,7,617.06,88.15,2026-09-07,85.71,76,Regular
+CUST-0838,Alejandro Hernández Romero,Sevilla,BASICO,23,5,919.28,183.86,2026-11-04,80.0,18,Regular
+CUST-1528,Daniel Molina Romero,Sevilla,BASICO,51,9,965.05,107.23,2026-09-28,100.0,55,Regular
+CUST-1348,Pablo Rodríguez,Madrid,ESTANDAR,28,6,1092.7,182.12,2026-10-29,100.0,24,Regular
+CUST-0956,Javier Molina Rodríguez,Valencia,SIN_SEGMENTO,36,5,528.38,105.68,2026-08-18,100.0,96,Regular
+CUST-0776,Carlos Ramos Ramírez,Sevilla,VIP,36,9,1838.58,204.29,2026-10-06,100.0,47,Loyal High-Value
+CUST-1125,Daniel Gómez,Sevilla,BASICO,46,5,1333.72,266.74,2026-04-05,100.0,231,At Risk / Churn
+CUST-1607,María Gil,Barcelona,BASICO,29,19,3829.27,201.54,2026-11-10,100.0,12,Champion
+CUST-1361,Paula Ruiz,Zaragoza,ESTANDAR,19,5,532.38,106.48,2026-11-03,80.0,19,Regular
+CUST-0763,David Ramírez,Madrid,BASICO,58,17,2073.31,121.96,2026-08-22,100.0,92,Loyal High-Value
+CUST-1270,Beatriz González Ramírez,Barcelona,ESTANDAR,32,5,275.43,55.09,2026-11-05,100.0,17,Regular
+CUST-1392,Iván Sánchez Rodríguez,Barcelona,ESTANDAR,39,45,5606.47,124.59,2026-11-18,86.67,4,Champion
+CUST-1337,Carlos Serrano,Valencia,VIP,20,27,2868.29,106.23,2026-11-22,84.0,0,Champion
+CUST-0333,Alejandro López,Sevilla,ESTANDAR,18,5,1270.26,254.05,2026-08-04,100.0,110,Regular
+CUST-0634,Cristina Moreno Ortega,Madrid,ESTANDAR,22,5,411.98,82.4,2026-11-09,100.0,13,Regular
+CUST-0451,Iván Domínguez Hernández,Valladolid,BASICO,34,19,2189.31,115.23,2026-11-09,89.47,13,Champion
+CUST-1808,Antonio Hernández,Valladolid,SIN_SEGMENTO,30,5,598.14,119.63,2026-06-09,100.0,166,At Risk / Churn
+CUST-0448,Cristina Díaz Hernández,Madrid,SIN_SEGMENTO,39,85,11553.13,135.92,2026-11-21,85.71,1,Champion
+CUST-1020,Marta Hernández,Palma,VIP,47,6,512.26,85.38,2026-10-29,100.0,24,Regular
+CUST-0006,Manuel Jiménez Muñoz,Sevilla,SIN_SEGMENTO,53,10,670.81,67.08,2026-10-05,90.0,48,Regular
+CUST-1325,Rocío Martínez Díaz,Barcelona,VIP,59,7,1146.14,163.73,2026-10-17,71.43,36,Regular
+CUST-1748,José Alonso Díaz,Barcelona,ESTANDAR,18,16,2350.82,146.93,2026-10-24,93.75,29,Champion
+CUST-1651,David Gutiérrez Molina,Barcelona,ESTANDAR,18,17,2603.57,153.15,2026-11-09,100.0,13,Champion
+CUST-1178,Alejandro Hernández,Valencia,ESTANDAR,21,14,1200.79,85.77,2026-11-17,100.0,5,Regular
+CUST-1047,Beatriz Muñoz,Barcelona,BASICO,49,8,805.42,100.68,2026-10-23,100.0,30,Regular
+CUST-1929,Laura Domínguez,Málaga,ESTANDAR,40,20,3387.46,169.37,2026-11-14,90.0,8,Champion
+CUST-1705,Iván Ramírez,Madrid,SIN_SEGMENTO,49,4,1369.44,342.36,2026-09-18,100.0,65,Regular
+CUST-0220,Raquel Gómez Ortega,Madrid,BASICO,27,7,1270.81,181.54,2026-10-30,85.71,23,Regular
+CUST-0400,Álvaro Navarro Navarro,Zaragoza,ESTANDAR,27,5,661.99,132.4,2026-08-27,80.0,87,Regular
+CUST-1561,Mónica Romero Jiménez,Madrid,ESTANDAR,57,4,1138.9,284.73,2026-10-04,75.0,49,Regular
+CUST-0115,Carlos Gómez Alonso,Zaragoza,BASICO,54,6,1603.04,267.17,2026-02-02,83.33,293,At Risk / Churn
+CUST-1171,Javier Muñoz,Zaragoza,ESTANDAR,42,16,2468.13,154.26,2026-10-25,87.5,28,Champion
+CUST-1319,Daniel López Hernández,Madrid,VIP,23,11,928.95,84.45,2026-11-11,60.0,11,Regular
+CUST-0325,Ana Sánchez García,Málaga,ESTANDAR,55,47,5464.42,116.26,2026-11-19,88.89,3,Champion
+CUST-1993,David García,Barcelona,ESTANDAR,60,2,68.76,34.38,2026-07-26,0.0,119,Regular
+CUST-1981,Inés Gutiérrez,Madrid,BASICO,50,22,2810.62,127.76,2026-10-29,81.82,24,Champion
+CUST-1562,Cristina Domínguez Ramírez,Madrid,VIP,23,8,539.36,67.42,2026-08-29,75.0,85,Regular
+CUST-1268,Javier Moreno,Madrid,VIP,32,4,1357.32,339.33,2026-10-11,75.0,42,Regular
+CUST-1204,Sara Fernández Díaz,Barcelona,ESTANDAR,79,11,1304.51,118.59,2026-10-16,100.0,37,Regular
+CUST-0120,Carmen Gil Muñoz,Málaga,BASICO,45,4,417.04,104.26,2026-02-12,100.0,283,At Risk / Churn
+CUST-1579,Marta Torres López,Bilbao,ESTANDAR,28,11,996.87,90.62,2026-07-06,63.64,139,At Risk / Churn
+CUST-0039,Iván Jiménez,Madrid,BASICO,31,1,65.22,65.22,2026-01-10,100.0,316,At Risk / Churn
+CUST-0538,Beatriz Ruiz Ortega,Desconocida,ESTANDAR,18,12,853.89,71.16,2026-11-13,91.67,9,Regular
+CUST-0052,Raquel Romero,Palma,VIP,56,3,485.8,161.93,2026-01-08,100.0,318,At Risk / Churn
+CUST-1602,Sara Muñoz,Valencia,SIN_SEGMENTO,42,10,1837.91,183.79,2026-10-18,90.0,35,Loyal High-Value
+CUST-1903,Pablo Gil,Madrid,BASICO,49,6,4991.09,831.85,2026-09-14,100.0,69,Loyal High-Value
+CUST-1088,Marta Alonso Moreno,Madrid,ESTANDAR,61,4,659.12,164.78,2026-07-12,75.0,133,At Risk / Churn
+CUST-0206,Nuria Molina Gil,Barcelona,BASICO,40,4,703.57,175.89,2026-10-04,100.0,49,Regular
+CUST-0129,Pablo Sánchez Alonso,Barcelona,VIP,50,6,947.47,157.91,2026-09-30,100.0,53,Regular
+CUST-0337,Miguel Castro,Sevilla,ESTANDAR,25,12,2684.14,223.68,2026-10-21,75.0,32,Champion
+CUST-0223,Paula Castro Moreno,Zaragoza,BASICO,35,8,722.74,90.34,2026-11-08,87.5,14,Regular
+CUST-0624,Marta Ramírez,Valencia,ESTANDAR,30,21,2260.74,107.65,2026-11-14,85.0,8,Champion
+CUST-0526,Mónica López Ruiz,Barcelona,ESTANDAR,35,7,1053.82,150.55,2026-11-14,71.43,8,Regular
+CUST-1853,Raquel Fernández González,Madrid,BASICO,46,6,288.15,48.03,2026-11-04,100.0,18,Regular
+CUST-0202,José Gil,Madrid,SIN_SEGMENTO,62,10,1363.85,136.39,2026-08-12,90.0,102,Regular
+CUST-1137,Pablo Navarro Gil,Sevilla,ESTANDAR,50,14,3031.6,216.54,2026-11-17,100.0,5,Champion
+CUST-1662,José Hernández Díaz,Barcelona,ESTANDAR,39,14,3536.64,252.62,2026-10-18,100.0,35,Champion
+CUST-1648,Rubén Rodríguez,Barcelona,ESTANDAR,36,5,1291.5,258.3,2026-08-11,100.0,103,Regular
+CUST-0528,Marta Moreno,Zaragoza,SIN_SEGMENTO,67,5,1497.06,299.41,2026-02-09,80.0,286,At Risk / Churn
+CUST-1925,Paula Gómez,Madrid,ESTANDAR,27,19,3840.66,202.14,2026-10-01,89.47,52,Champion
+CUST-1055,Lucía Ramos Ortega,Barcelona,ESTANDAR,18,12,1684.03,140.34,2026-09-15,91.67,68,Regular
+CUST-0853,David Ramírez Gutiérrez,Valencia,SIN_SEGMENTO,52,10,1446.62,144.66,2026-09-03,90.0,80,Regular
+CUST-0966,Javier Navarro Ramos,Barcelona,BASICO,36,4,1924.94,481.24,2026-07-25,100.0,120,Loyal High-Value
+CUST-1998,Francisco Moreno,Zaragoza,ESTANDAR,33,10,1018.69,101.87,2026-06-06,90.0,169,At Risk / Churn
+CUST-1250,Alejandro Romero Pérez,Madrid,VIP,70,7,1354.68,193.53,2026-10-25,100.0,28,Regular
+CUST-0770,Francisco Alonso Ramírez,Madrid,BASICO,59,3,550.8,183.6,2026-07-25,66.67,120,Regular
+CUST-1760,Carlos Pérez Romero,Madrid,BASICO,38,2,65.52,32.76,2026-06-21,100.0,154,At Risk / Churn
+CUST-1942,Miguel Vázquez Martínez,Madrid,VIP,44,4,588.77,147.19,2026-11-07,100.0,15,Regular
+CUST-1142,Inés Ramos,Málaga,ESTANDAR,44,8,618.56,77.32,2026-11-13,62.5,9,Regular
+CUST-1077,Sergio Gutiérrez Alonso,Madrid,VIP,60,11,1678.15,152.56,2026-10-23,90.91,30,Regular
+CUST-0436,Mónica Ramírez Díaz,Barcelona,VIP,43,4,2289.27,572.32,2026-11-17,75.0,5,Loyal High-Value
+CUST-0715,Sara Castro,Valladolid,ESTANDAR,46,6,754.6,125.77,2026-11-22,60.0,0,Regular
+CUST-0035,Paula Castro,Sevilla,BASICO,37,5,440.09,88.02,2026-08-21,80.0,93,Regular
+CUST-1682,Cristina Molina Moreno,Valladolid,ESTANDAR,42,23,2561.74,111.38,2026-11-17,86.96,5,Champion
+CUST-0168,José Alonso Gómez,Barcelona,BASICO,40,8,1267.1,158.39,2026-09-18,87.5,65,Regular
+CUST-0782,Miguel Gutiérrez,Barcelona,BASICO,23,11,1154.15,104.92,2026-09-28,81.82,55,Regular
+CUST-1306,Raquel Gutiérrez Gómez,Valencia,ESTANDAR,33,26,3825.27,147.13,2026-10-13,92.0,40,Champion
+CUST-1778,José Ramírez,Madrid,ESTANDAR,38,15,1327.52,88.5,2026-11-13,73.33,9,Regular
+CUST-1021,Álvaro López Navarro,Madrid,BASICO,45,25,2784.6,111.38,2026-10-25,88.0,28,Champion
+CUST-1299,Alejandro Sánchez Moreno,Málaga,BASICO,34,9,1384.82,153.87,2026-10-04,77.78,49,Regular
+CUST-0109,Carmen Domínguez Gutiérrez,Madrid,BASICO,53,7,1263.85,180.55,2026-11-14,71.43,8,Regular
+CUST-1315,Álvaro Martín Romero,Barcelona,VIP,43,6,755.73,125.96,2026-09-21,100.0,62,Regular
+CUST-0857,Joaquín Torres,Sevilla,ESTANDAR,18,8,1319.77,164.97,2026-11-16,62.5,6,Regular
+CUST-0235,Laura Moreno,Barcelona,SIN_SEGMENTO,67,5,227.46,45.49,2026-10-10,60.0,43,Regular
+CUST-0880,David Gil Pérez,Madrid,BASICO,58,9,3676.33,408.48,2026-11-12,77.78,10,Loyal High-Value
+CUST-1543,Carlos Ramos Fernández,Valencia,BASICO,34,7,657.18,93.88,2026-02-25,100.0,270,At Risk / Churn
+CUST-1631,Carmen Vázquez Martínez,Bilbao,BASICO,37,6,861.59,143.6,2026-11-19,60.0,3,Regular
+CUST-1769,Paula Muñoz,Barcelona,BASICO,53,2,206.18,103.09,2026-04-08,100.0,228,At Risk / Churn
+CUST-1720,Inés Pérez Ortega,Valencia,SIN_SEGMENTO,20,5,1052.93,210.59,2026-09-30,100.0,53,Regular
+CUST-1845,Daniel Molina Rodríguez,Barcelona,SIN_SEGMENTO,59,6,445.93,74.32,2026-11-15,100.0,7,Regular
+CUST-1749,Javier Romero,Barcelona,BASICO,55,4,679.63,169.91,2026-11-18,100.0,4,Regular
+CUST-1032,Daniel Gómez Gómez,Bilbao,BASICO,36,11,1301.71,118.34,2026-09-26,100.0,57,Regular
+CUST-1043,Irene Jiménez,Madrid,BASICO,51,10,1608.29,160.83,2026-11-22,100.0,0,Regular
+CUST-0903,Irene Muñoz,Valladolid,VIP,41,14,6600.67,471.48,2026-09-26,84.62,57,Champion
+CUST-1030,Javier Sánchez Moreno,Valladolid,BASICO,55,2,10888.52,5444.26,2026-11-13,100.0,9,Loyal High-Value
+CUST-1659,Paula Rodríguez González,Málaga,SIN_SEGMENTO,41,5,382.57,76.51,2026-07-11,80.0,134,At Risk / Churn
+CUST-0104,Nuria Rodríguez López,Sevilla,ESTANDAR,53,9,642.5,71.39,2026-10-24,100.0,29,Regular
+CUST-0955,Sergio González Sánchez,Barcelona,ESTANDAR,38,5,1318.6,263.72,2026-08-29,100.0,85,Regular
+CUST-0259,Elena Domínguez,Málaga,ESTANDAR,51,3,182.86,60.95,2026-03-10,100.0,257,At Risk / Churn
+CUST-1737,Iván Ramos,Palma,ESTANDAR,18,4,618.37,154.59,2026-08-13,100.0,101,Regular
+CUST-0783,Paula Gil,Valencia,VIP,36,3,600.05,200.02,2026-07-23,100.0,122,At Risk / Churn
+CUST-1813,Laura Molina Ruiz,Madrid,ESTANDAR,46,17,2913.84,171.4,2026-10-09,82.35,44,Champion
+CUST-0402,Mónica Gómez,Madrid,SIN_SEGMENTO,18,4,673.75,168.44,2026-09-29,100.0,54,Regular
+CUST-1595,Mónica Navarro Fernández,Madrid,ESTANDAR,27,3,76.8,25.6,2026-08-04,66.67,110,Regular
+CUST-0586,Manuel González Serrano,Zaragoza,ESTANDAR,56,6,818.4,136.4,2026-11-15,66.67,7,Regular
+CUST-1287,Cristina Ramírez Rodríguez,Sevilla,ESTANDAR,36,15,2314.83,154.32,2026-11-04,100.0,18,Champion
+CUST-1284,Mónica Ruiz Fernández,Zaragoza,ESTANDAR,39,4,314.53,78.63,2026-11-07,100.0,15,Regular
+CUST-1365,Rocío Ramos,Valencia,SIN_SEGMENTO,35,5,1952.22,390.44,2026-09-24,60.0,59,Loyal High-Value
+CUST-0826,María Alonso García,Madrid,ESTANDAR,52,5,730.0,146.0,2026-10-20,100.0,33,Regular
+CUST-1039,Ana Ruiz Hernández,Sevilla,ESTANDAR,35,5,656.26,131.25,2026-10-03,100.0,50,Regular
+CUST-0485,Iván Rodríguez Fernández,Zaragoza,BASICO,21,7,1151.17,164.45,2026-08-23,71.43,91,Regular
+CUST-0280,Cristina Romero Ramos,Barcelona,ESTANDAR,64,5,989.13,197.83,2026-08-28,100.0,86,Regular
+CUST-1419,Daniel Alonso Ramírez,Málaga,BASICO,57,7,636.24,90.89,2026-11-18,100.0,4,Regular
+CUST-1635,Álvaro Ruiz Castro,Barcelona,VIP,48,5,570.16,114.03,2026-10-31,100.0,22,Regular
+CUST-0902,José Serrano Jiménez,Bilbao,BASICO,26,5,463.1,92.62,2026-03-19,75.0,248,At Risk / Churn
+CUST-1358,Pablo López Navarro,Barcelona,BASICO,21,10,1574.71,157.47,2026-08-25,70.0,89,Regular
+CUST-0844,Cristina Torres Domínguez,Barcelona,VIP,48,4,742.52,185.63,2026-10-28,100.0,25,Regular
+CUST-1627,David Alonso Domínguez,Madrid,BASICO,25,20,4795.78,239.79,2026-10-03,90.0,50,Champion
+CUST-0119,Alejandro Martínez,Palma,ESTANDAR,29,3,231.19,77.06,2026-01-20,100.0,306,At Risk / Churn
+CUST-0977,Adrián Torres Castro,Barcelona,ESTANDAR,19,9,1274.04,141.56,2026-11-08,88.89,14,Regular
+CUST-0649,Carlos Molina,Zaragoza,BASICO,20,11,1260.71,114.61,2026-10-19,100.0,34,Regular
+CUST-0416,Álvaro Domínguez,Madrid,ESTANDAR,43,9,591.73,65.75,2026-09-26,88.89,57,Regular
+CUST-0875,José Domínguez,Málaga,ESTANDAR,57,12,1245.81,103.82,2026-11-02,100.0,20,Regular
+CUST-0845,Raquel Castro Rodríguez,Barcelona,VIP,22,4,198.18,49.55,2026-07-18,50.0,127,At Risk / Churn
+CUST-0905,Antonio Vázquez,Sevilla,ESTANDAR,43,9,1299.64,144.4,2026-10-23,100.0,30,Regular
+CUST-1776,Carmen Vázquez Ruiz,Valencia,VIP,52,18,2654.34,147.46,2026-10-06,94.44,47,Champion
+CUST-1474,Irene Moreno,Barcelona,ESTANDAR,61,11,2829.07,257.19,2026-09-17,90.91,66,Champion
+CUST-0432,Antonio Ortega Castro,Madrid,BASICO,43,9,713.18,79.24,2026-05-27,100.0,179,At Risk / Churn
+CUST-1730,Laura Navarro Torres,Bilbao,BASICO,43,11,993.54,90.32,2026-11-11,90.91,11,Regular
+CUST-0996,Joaquín Ruiz Ramos,Madrid,BASICO,29,15,2697.28,179.82,2026-07-27,80.0,118,Loyal High-Value
+CUST-0746,Alejandro González Ramírez,Palma,BASICO,27,3,136.22,45.41,2026-11-18,66.67,4,Regular
+CUST-0505,Carmen Vázquez,Barcelona,BASICO,36,20,8535.8,426.79,2026-10-25,90.0,28,Champion
+CUST-0896,Marta Ramos,Valencia,SIN_SEGMENTO,36,17,1705.55,100.33,2026-11-20,87.5,2,Regular
+CUST-1831,Adrián Ramírez Serrano,Málaga,BASICO,45,4,280.22,70.05,2026-08-23,75.0,91,Regular
+CUST-1442,Alejandro López,Palma,ESTANDAR,28,4,195.79,48.95,2026-04-26,75.0,210,At Risk / Churn
+CUST-0122,Mónica Serrano Alonso,Bilbao,ESTANDAR,47,4,259.34,64.84,2026-08-30,75.0,84,Regular
+CUST-0642,Carmen Gutiérrez,Barcelona,BASICO,19,4,896.06,224.02,2026-11-07,100.0,15,Regular
+CUST-1512,Antonio Gutiérrez,Barcelona,BASICO,51,10,828.26,82.83,2026-09-20,90.0,63,Regular
+CUST-0828,Carmen Gil Molina,Zaragoza,BASICO,53,9,2000.1,222.23,2026-11-05,77.78,17,Loyal High-Value
+CUST-1974,Marta Ramírez,Bilbao,VIP,25,5,294.21,58.84,2026-10-24,60.0,29,Regular
+CUST-1183,Carmen García Romero,Valencia,BASICO,18,8,444.11,55.51,2026-09-06,87.5,77,Regular
+CUST-1380,Mónica Blanco,Madrid,ESTANDAR,43,5,346.78,69.36,2026-10-24,60.0,29,Regular
+CUST-0026,Miguel Jiménez,Madrid,BASICO,43,7,519.46,74.21,2026-09-21,100.0,62,Regular
+CUST-0380,Joaquín García,Bilbao,SIN_SEGMENTO,18,4,546.33,136.58,2026-10-19,100.0,34,Regular
+CUST-0403,Rubén Martín Molina,Madrid,ESTANDAR,36,4,666.87,166.72,2026-07-07,75.0,138,At Risk / Churn
+CUST-0883,Marta González,Madrid,BASICO,39,4,797.18,199.3,2026-09-25,100.0,58,Regular
+CUST-0007,Carlos González,Málaga,SIN_SEGMENTO,34,11,1325.92,120.54,2026-10-15,90.91,38,Regular
+CUST-1175,Inés Ramos,Valencia,ESTANDAR,50,9,607.61,67.51,2026-09-26,100.0,57,Regular
+CUST-1864,Beatriz Díaz Navarro,Sevilla,ESTANDAR,40,4,218.19,54.55,2026-10-29,100.0,24,Regular
+CUST-0036,Cristina Moreno,Zaragoza,VIP,37,2,228.04,114.02,2026-03-15,100.0,252,At Risk / Churn
+CUST-0072,Pablo Hernández,Madrid,BASICO,62,6,1011.16,168.53,2026-09-27,83.33,56,Regular
+CUST-0992,Iván Torres,Bilbao,ESTANDAR,18,3,200.71,66.9,2026-11-04,66.67,18,Regular
+CUST-0164,Adrián Castro,Sevilla,ESTANDAR,61,2,74.11,37.06,2026-04-11,100.0,225,At Risk / Churn
+CUST-0574,David Martínez Serrano,Barcelona,BASICO,56,8,1544.26,193.03,2026-11-22,71.43,0,Regular
+CUST-1429,Irene Ramos,Sevilla,VIP,31,6,1260.9,210.15,2026-07-24,100.0,121,At Risk / Churn
+CUST-1847,Alejandro Moreno Hernández,Madrid,ESTANDAR,39,6,834.88,139.15,2026-11-16,80.0,6,Regular
+CUST-0395,David Ruiz,Valencia,ESTANDAR,22,12,1887.1,157.26,2026-11-16,75.0,6,Champion
+CUST-1292,Paula Díaz Domínguez,Barcelona,ESTANDAR,61,7,875.45,125.06,2026-11-18,100.0,4,Regular
+CUST-1954,Cristina Ruiz Gutiérrez,Bilbao,ESTANDAR,48,9,543.84,60.43,2026-11-17,88.89,5,Regular
+CUST-0684,Manuel Torres Blanco,Sevilla,VIP,33,14,1563.0,111.64,2026-09-07,85.71,76,Regular
+CUST-0041,Adrián Ramírez Molina,Palma,ESTANDAR,32,7,545.79,77.97,2026-08-08,100.0,106,Regular
+CUST-0149,Raquel Ortega,Valladolid,ESTANDAR,48,6,706.96,117.83,2026-07-12,66.67,133,At Risk / Churn
+CUST-0886,María Torres,Zaragoza,ESTANDAR,32,7,717.09,102.44,2026-08-10,71.43,104,Regular
+CUST-1570,Miguel Hernández,Bilbao,VIP,44,2,152.65,76.33,2026-06-24,100.0,151,At Risk / Churn
+CUST-0674,Beatriz Lopez,Madrid,SIN_SEGMENTO,57,16,1700.32,106.27,2026-11-19,75.0,3,Regular
+CUST-1010,Sara Sánchez Jiménez,Bilbao,ESTANDAR,51,6,2789.81,464.97,2026-08-25,100.0,89,Loyal High-Value
+CUST-1234,Manuel López,Madrid,BASICO,60,10,702.57,70.26,2026-09-07,90.0,76,Regular
+CUST-0141,Alejandro Gutiérrez Gil,Barcelona,SIN_SEGMENTO,37,6,558.99,93.17,2026-09-26,100.0,57,Regular
+CUST-0355,José Ramos,Sevilla,BASICO,49,16,2533.41,158.34,2026-11-18,87.5,4,Champion
+CUST-0166,Inés Martínez,Barcelona,BASICO,41,3,221.17,73.72,2026-03-16,66.67,251,At Risk / Churn
+CUST-1184,Pablo Moreno Ramos,Valencia,BASICO,33,10,1790.37,179.04,2026-11-07,90.0,15,Loyal High-Value
+CUST-0486,Carlos López Martín,Madrid,BASICO,47,6,444.73,74.12,2026-10-10,100.0,43,Regular
+CUST-1294,Daniel Ortega Gil,Zaragoza,ESTANDAR,59,8,837.98,104.75,2026-10-26,87.5,27,Regular
+CUST-0068,David Alonso Ortega,Barcelona,VIP,25,12,1203.63,100.3,2026-11-15,91.67,7,Regular
+CUST-0534,Monica Diaz,Madrid,BASICO,41,11,2662.96,242.09,2026-11-21,90.0,1,Champion
+CUST-0078,Rocío Álvarez,Madrid,ESTANDAR,36,5,282.88,56.58,2026-11-21,75.0,1,Regular
+CUST-0707,Sergio Alonso,Bilbao,BASICO,58,8,2003.73,250.47,2026-11-09,100.0,13,Loyal High-Value
+CUST-1868,Paula Hernández,Bilbao,ESTANDAR,44,8,704.23,88.03,2026-09-09,75.0,74,Regular
+CUST-1502,Carlos Gómez,Valladolid,SIN_SEGMENTO,35,4,535.71,133.93,2026-11-07,100.0,15,Regular
+CUST-1084,Pablo Jiménez,Valladolid,ESTANDAR,32,6,321.74,53.62,2026-10-27,100.0,26,Regular
+CUST-0808,Carlos Alonso Álvarez,Valencia,VIP,19,3,734.26,244.75,2026-11-20,66.67,2,Regular
+CUST-1791,Miguel Ramírez,Málaga,ESTANDAR,44,1,49.21,49.21,2025-12-21,100.0,336,At Risk / Churn
+CUST-1871,Manuel Serrano,Madrid,ESTANDAR,31,3,418.59,139.53,2026-08-01,100.0,113,Regular
+CUST-1759,Elena Hernández,Barcelona,VIP,29,6,879.69,146.61,2026-08-29,100.0,85,Regular
+CUST-0361,Carlos Navarro Domínguez,Madrid,VIP,30,2,71.17,35.58,2026-06-07,100.0,168,At Risk / Churn
+CUST-0797,Carmen Vázquez,Palma,BASICO,39,3,247.11,82.37,2026-08-11,66.67,103,Regular
+CUST-0121,Marta Gómez Castro,Barcelona,VIP,51,2,172.85,86.43,2026-09-01,0.0,82,Regular
+CUST-0211,Javier Ortega Ruiz,Palma,ESTANDAR,46,12,780.22,65.02,2026-11-14,91.67,8,Regular
+CUST-1322,Irene Ramírez,Málaga,ESTANDAR,45,5,867.44,173.49,2026-11-08,80.0,14,Regular
+CUST-0774,Iván Castro,Barcelona,ESTANDAR,34,4,603.15,150.79,2026-08-25,100.0,89,Regular
+CUST-1226,Lucía Ramírez García,Barcelona,VIP,61,13,2415.52,185.81,2026-11-09,92.31,13,Champion
+CUST-1129,Laura Alonso,Desconocida,BASICO,19,6,350.49,58.42,2026-09-26,83.33,57,Regular
+CUST-1003,Joaquín Alonso,Barcelona,BASICO,59,11,902.53,82.05,2026-11-22,100.0,0,Regular
+CUST-0287,Daniel Torres Molina,Barcelona,SIN_SEGMENTO,40,5,283.03,56.61,2026-11-08,80.0,14,Regular
+CUST-1935,Elena Romero González,Madrid,ESTANDAR,71,5,534.14,106.83,2026-10-03,100.0,50,Regular
+CUST-0913,Carlos Hernandez Martin,Madrid,SIN_SEGMENTO,56,3,928.93,309.64,2026-09-06,66.67,77,Regular
+CUST-0407,Rubén Martínez Alonso,Barcelona,VIP,31,2,383.11,191.56,2026-01-08,50.0,318,At Risk / Churn
+CUST-1211,María Serrano Torres,Madrid,ESTANDAR,45,6,1006.38,167.73,2026-11-11,83.33,11,Regular
+CUST-0891,Inés Gómez Ruiz,Valencia,ESTANDAR,26,7,829.3,118.47,2026-08-27,85.71,87,Regular
+CUST-1216,Ana Martín,Sevilla,BASICO,34,9,1162.05,129.12,2026-10-21,77.78,32,Regular
+CUST-1471,Ana Gutiérrez Navarro,Bilbao,ESTANDAR,26,4,755.78,188.95,2026-08-08,100.0,106,Regular
+CUST-1042,Cristina Díaz,Madrid,ESTANDAR,47,4,242.73,60.68,2026-06-07,100.0,168,At Risk / Churn
+CUST-1606,Carlos Martín Moreno,Barcelona,SIN_SEGMENTO,55,6,550.59,91.77,2026-09-03,83.33,80,Regular
+CUST-0185,Lucía Sánchez,Madrid,ESTANDAR,43,6,350.73,58.46,2026-11-02,83.33,20,Regular
+CUST-0499,Javier Jimenez Moreno,Palma,ESTANDAR,37,4,186.18,46.55,2026-07-27,100.0,118,Regular
+CUST-1212,Carlos Moreno,Barcelona,BASICO,31,4,1824.04,456.01,2026-09-14,25.0,69,Loyal High-Value
+CUST-1722,Daniel Gómez Gil,Barcelona,VIP,43,8,879.83,109.98,2026-10-27,100.0,26,Regular
+CUST-0807,Sergio Pérez Castro,Barcelona,BASICO,35,4,845.64,211.41,2026-09-10,75.0,73,Regular
+CUST-0599,Raquel Serrano Moreno,Bilbao,BASICO,44,6,1284.65,214.11,2026-10-19,83.33,34,Regular
+CUST-0254,Cristina Ruiz Martínez,Madrid,BASICO,38,3,152.95,50.98,2026-11-05,100.0,17,Regular
+CUST-1045,Joaquín Moreno,Madrid,BASICO,42,3,469.15,156.38,2026-08-02,100.0,112,Regular
+CUST-0417,Sara Moreno Gil,Palma,BASICO,34,7,1152.53,164.65,2026-11-08,71.43,14,Regular
+CUST-1870,Elena Jiménez Torres,Madrid,VIP,33,8,869.29,108.66,2026-10-18,87.5,35,Regular
+CUST-0991,Marta Muñoz,Barcelona,BASICO,42,5,580.03,116.01,2026-10-19,100.0,34,Regular
+CUST-0791,Francisco Molina Alonso,Madrid,BASICO,18,5,1105.27,221.05,2026-11-06,100.0,16,Regular
+CUST-0942,Nuria Díaz,Málaga,BASICO,53,2,141.54,70.77,2026-04-07,100.0,229,At Risk / Churn
+CUST-1085,Francisco Pérez Hernández,Madrid,BASICO,35,6,1201.06,200.18,2026-07-17,80.0,128,At Risk / Churn
+CUST-1856,Carlos Pérez Ruiz,Barcelona,ESTANDAR,53,5,402.59,80.52,2026-11-19,80.0,3,Regular
+CUST-1443,Paula Vázquez,Madrid,VIP,24,4,175.58,43.89,2026-10-06,100.0,47,Regular
+CUST-1985,Beatriz Sánchez Torres,Madrid,ESTANDAR,18,15,1928.39,128.56,2026-10-29,80.0,24,Champion
+CUST-1329,Javier Martínez,Madrid,ESTANDAR,18,5,433.2,86.64,2026-10-27,60.0,26,Regular
+CUST-0500,Elena Navarro Moreno,Málaga,ESTANDAR,64,4,137.57,34.39,2026-11-02,100.0,20,Regular
+CUST-0725,Laura Díaz,Madrid,VIP,40,8,913.63,114.2,2026-11-09,87.5,13,Regular
+CUST-1476,Rubén Hernández Ruiz,Palma,ESTANDAR,63,2,61.46,30.73,2026-05-26,100.0,180,At Risk / Churn
+CUST-1308,Iván Álvarez Jiménez,Palma,ESTANDAR,59,3,623.83,207.94,2026-11-19,100.0,3,Regular
+CUST-0948,José Romero,Barcelona,ESTANDAR,50,12,1627.58,135.63,2026-11-04,100.0,18,Regular
+CUST-0469,Ivan Vazquez,Málaga,ESTANDAR,48,5,202.51,40.5,2026-09-12,80.0,71,Regular
+CUST-1427,Nuria Serrano Fernández,Barcelona,BASICO,26,4,617.64,154.41,2026-08-03,75.0,111,Regular
+CUST-1608,Mónica Sánchez,Madrid,BASICO,55,1,154.98,154.98,2026-01-12,0.0,314,At Risk / Churn
+CUST-0816,Lucía Gutiérrez Ruiz,Madrid,ESTANDAR,29,9,1061.72,117.97,2026-10-19,88.89,34,Regular
+CUST-0262,Francisco López Ramos,Barcelona,BASICO,32,3,1594.9,531.63,2026-07-14,100.0,131,At Risk / Churn
+CUST-1923,Iván Fernández,Madrid,SIN_SEGMENTO,38,4,993.85,248.46,2026-11-06,75.0,16,Regular
+CUST-0157,Javier Ramírez,Bilbao,ESTANDAR,40,4,611.79,152.95,2026-11-19,100.0,3,Regular
+CUST-1269,Carlos Gómez Díaz,Madrid,BASICO,54,4,160.57,40.14,2026-09-25,75.0,58,Regular
+CUST-1275,Ana Torres Martínez,Sevilla,VIP,46,7,1556.61,222.37,2026-09-19,85.71,64,Regular
+CUST-1680,Ana Jiménez,Sevilla,VIP,53,2,152.66,76.33,2026-04-27,50.0,209,At Risk / Churn
+CUST-1075,Francisco Martínez,Barcelona,BASICO,34,4,288.86,72.22,2026-06-28,75.0,147,At Risk / Churn
+CUST-0907,Francisco Domínguez Pérez,Madrid,BASICO,65,6,846.47,141.08,2026-09-20,83.33,63,Regular
+CUST-0542,Mónica Ortega,Valencia,VIP,57,6,851.45,141.91,2026-09-08,60.0,75,Regular
+CUST-1857,Inés Alonso,Madrid,ESTANDAR,24,3,369.99,123.33,2026-06-26,100.0,149,At Risk / Churn
+CUST-0804,Nuria Torres Ruiz,Madrid,ESTANDAR,45,3,568.69,189.56,2026-04-22,100.0,214,At Risk / Churn
+CUST-1964,María Ortega,Bilbao,BASICO,56,7,1344.12,192.02,2026-10-02,100.0,51,Regular
+CUST-0696,Sergio Gil,Málaga,ESTANDAR,47,4,1944.42,486.11,2026-08-08,100.0,106,Loyal High-Value
+CUST-1563,Nuria Gutiérrez López,Madrid,BASICO,37,2,91.47,45.74,2026-08-20,100.0,94,Regular
+CUST-0063,Laura Molina,Barcelona,SIN_SEGMENTO,59,2,118.57,59.29,2026-07-29,100.0,116,Regular
+CUST-0619,Sergio Morno,Valencia,BASICO,37,3,168.64,56.21,2026-09-03,100.0,80,Regular
+CUST-0399,Álvaro Molina,Valencia,ESTANDAR,32,4,582.89,145.72,2026-09-04,100.0,79,Regular
+CUST-0009,Inés Martínez,Valencia,ESTANDAR,29,4,291.95,72.99,2026-10-18,75.0,35,Regular
+CUST-0741,Álvaro Fernández Ramos,Zaragoza,VIP,49,5,441.72,88.34,2026-09-04,60.0,79,Regular
+CUST-1529,Manuel Rodríguez,Madrid,BASICO,20,2,336.17,168.08,2026-10-06,0.0,47,Regular
+CUST-1114,Laura López Navarro,Zaragoza,ESTANDAR,29,5,729.12,145.82,2026-06-16,75.0,159,At Risk / Churn
+CUST-0446,Marta Sánchez,Sevilla,ESTANDAR,44,7,1252.22,178.89,2026-11-21,66.67,1,Regular
+CUST-0889,Laura Gutiérrez Nvaarro,Madrid,VIP,54,1,193.5,193.5,2025-11-25,,362,At Risk / Churn
+CUST-1420,José García,Madrid,ESTANDAR,48,3,277.96,92.65,2026-11-01,100.0,21,Regular
+CUST-0660,Ana Romero,Barcelona,ESTANDAR,35,5,794.99,159.0,2026-09-19,100.0,64,Regular
+CUST-0029,Elena Romero Sánchez,Zaragoza,ESTANDAR,33,5,1455.52,291.1,2026-09-23,100.0,60,Regular
+CUST-0627,Marta Vázquez Jiménez,Barcelona,BASICO,18,4,198.24,49.56,2026-09-06,100.0,77,Regular
+CUST-1297,Mónica García Ramos,Madrid,ESTANDAR,71,5,646.04,129.21,2026-10-01,100.0,52,Regular
+CUST-0364,José Castro Navarro,Madrid,SIN_SEGMENTO,37,7,701.29,100.18,2026-05-25,57.14,181,At Risk / Churn
+CUST-0140,Ana González,Barcelona,BASICO,69,6,927.16,154.53,2026-08-29,100.0,85,Regular
+CUST-1303,Paula Vázquez Martínez,Sevilla,VIP,51,8,1341.65,167.71,2026-11-06,100.0,16,Regular
+CUST-1036,Iván Díaz Álvarez,Bilbao,BASICO,23,9,1752.04,194.67,2026-11-21,87.5,1,Loyal High-Value
+CUST-0102,Inés Gutiérrez Gil,Madrid,VIP,46,2,1501.36,750.68,2026-04-20,100.0,216,At Risk / Churn
+CUST-1067,Daniel Muñoz,Valencia,ESTANDAR,46,13,1217.87,93.68,2026-11-09,100.0,13,Regular
+CUST-0553,Inés Díaz,Barcelona,BASICO,43,5,270.29,54.06,2026-10-13,60.0,40,Regular
+CUST-1694,Ana Martín,Palma,ESTANDAR,62,5,445.8,89.16,2026-08-01,100.0,113,Regular
+CUST-0704,Laura Romero,Zaragoza,BASICO,57,6,1223.85,203.98,2026-09-19,83.33,64,Regular
+CUST-0008,Marta Álvarez Álvarez,Barcelona,VIP,30,4,632.82,158.2,2026-04-12,100.0,224,At Risk / Churn
+CUST-0161,Irene Serrano Martínez,Barcelona,BASICO,55,8,1979.09,247.39,2026-10-23,100.0,30,Loyal High-Value
+CUST-1678,Francisco Moreno,Zaragoza,ESTANDAR,60,5,856.99,171.4,2026-09-30,100.0,53,Regular
+CUST-0219,Ana Molina,Barcelona,BASICO,49,4,256.54,64.13,2026-09-04,100.0,79,Regular
+CUST-1494,Raquel Molina Blanco,Valencia,ESTANDAR,49,4,1364.28,341.07,2026-06-24,100.0,151,At Risk / Churn
+CUST-1800,Irene Jiménez García,Bilbao,ESTANDAR,47,4,417.85,104.46,2026-11-13,75.0,9,Regular
+CUST-1703,Adrián Martínez Ramírez,Málaga,ESTANDAR,18,3,190.55,63.52,2026-07-26,100.0,119,Regular
+CUST-1340,Rocío Ortega,Valencia,BASICO,51,4,221.26,55.32,2026-11-11,100.0,11,Regular
+CUST-1008,Nuria Gil,Valencia,ESTANDAR,60,3,310.79,103.6,2026-10-24,100.0,29,Regular
+CUST-1537,Irene Sánchez Moreno,Palma,BASICO,57,13,1056.55,81.27,2026-10-17,100.0,36,Regular
+CUST-1472,Álvaro Gómez Romero,Palma,BASICO,51,7,645.07,92.15,2026-10-16,100.0,37,Regular
+CUST-1858,Raquel Moreno Pérez,Valencia,ESTANDAR,35,3,310.54,103.51,2026-06-27,66.67,148,At Risk / Churn
+CUST-1963,Manuel Ramírez Moreno,Madrid,SIN_SEGMENTO,47,5,2329.62,465.92,2026-09-10,100.0,73,Loyal High-Value
+CUST-0560,Carmen Ortega Pérez,Málaga,BASICO,52,6,365.09,60.85,2026-08-13,80.0,101,Regular
+CUST-0241,Adrián Vázquez Martínez,Zaragoza,ESTANDAR,18,7,1203.52,171.93,2026-05-12,100.0,194,At Risk / Churn
+CUST-0516,Marta Blanco Pérez,Madrid,VIP,28,2,92.64,46.32,2026-01-25,100.0,301,At Risk / Churn
+CUST-1331,Laura Ruiz Navarro,Palma,VIP,46,4,1568.72,392.18,2026-11-18,75.0,4,Regular
+CUST-0784,Irene Ramos Vázquez,Sevilla,BASICO,27,3,591.32,197.11,2026-06-09,100.0,166,At Risk / Churn
+CUST-1431,Joaquín Castro Gómez,Madrid,SIN_SEGMENTO,40,4,196.31,49.08,2026-11-16,75.0,6,Regular
+CUST-0331,Álvaro Díaz Martín,Madrid,BASICO,37,8,1085.55,135.69,2026-11-06,87.5,16,Regular
+CUST-0147,Beatriz Torres Vázquez,Barcelona,VIP,50,9,720.37,80.04,2026-09-09,100.0,74,Regular
+CUST-1022,David Blanco Ramos,Madrid,ESTANDAR,73,6,851.46,141.91,2026-06-26,83.33,149,At Risk / Churn
+CUST-1558,Carlos Gutiérrez,Madrid,ESTANDAR,72,3,602.97,200.99,2026-11-11,100.0,11,Regular
+CUST-1775,Alejandro Ruiz Garcia,Zaragoza,ESTANDAR,51,2,488.17,244.09,2026-08-20,100.0,94,Regular
+CUST-1118,Javier González,Barcelona,SIN_SEGMENTO,85,2,68.34,34.17,2026-05-20,50.0,186,At Risk / Churn
+CUST-0825,Pablo Navarro Fernández,Barcelona,VIP,47,3,312.07,104.02,2026-07-18,100.0,127,At Risk / Churn
+CUST-0515,Marta García,Málaga,SIN_SEGMENTO,78,6,328.01,54.67,2026-07-25,100.0,120,Regular
+CUST-0997,Daniel Domínguez García,Málaga,ESTANDAR,39,4,1149.78,287.45,2026-09-27,100.0,56,Regular
+CUST-0238,Beatriz Hernández Gutiérrez,Valladolid,BASICO,47,4,214.2,53.55,2026-06-28,100.0,147,At Risk / Churn
+CUST-0381,Antonio Vázquez Serrano,Zaragoza,ESTANDAR,59,4,189.52,47.38,2026-09-29,75.0,54,Regular
+CUST-0444,Pablo González Martínez,Madrid,ESTANDAR,26,2,434.58,217.29,2026-07-14,100.0,131,At Risk / Churn
+CUST-1448,Inés Rodríguez Jiménez,Barcelona,ESTANDAR,39,4,227.17,56.79,2026-05-09,75.0,197,At Risk / Churn
+CUST-0445,José Hernández,Madrid,ESTANDAR,18,3,293.35,97.78,2026-05-09,100.0,197,At Risk / Churn
+CUST-1272,Miguel Díaz,Madrid,BASICO,26,1,508.54,508.54,2026-02-13,100.0,282,At Risk / Churn
+CUST-1743,Paula Ruiz Ruiz,Bilbao,BASICO,51,5,1247.16,249.43,2026-11-15,100.0,7,Regular
+CUST-1803,Elena Martínez,Valencia,VIP,37,4,176.35,44.09,2026-05-07,75.0,199,At Risk / Churn
+CUST-1006,Marta Navarro Gil,Madrid,BASICO,49,2,153.85,76.93,2026-06-02,100.0,173,At Risk / Churn
+CUST-0182,Javier Domínguez Ortega,Madrid,BASICO,37,5,476.77,95.35,2026-07-13,80.0,132,At Risk / Churn
+CUST-0378,David Ruiz Molina,Barcelona,BASICO,18,2,99.44,49.72,2026-06-30,100.0,145,At Risk / Churn
+CUST-1455,Irene Vázquez Martínez,Valladolid,VIP,30,3,741.95,247.32,2026-07-06,66.67,139,At Risk / Churn
+CUST-1893,Antonio Martín,Valladolid,VIP,46,4,580.15,145.04,2026-11-15,100.0,7,Regular
+CUST-1835,Daniel Díaz Hernández,Madrid,ESTANDAR,41,3,179.66,59.89,2026-08-21,100.0,93,Regular
+CUST-1099,Mónica González,Barcelona,VIP,53,2,162.13,81.07,2026-07-14,100.0,131,At Risk / Churn
+CUST-0312,Elena Romero Torres,Barcelona,BASICO,32,1,176.49,176.49,2026-03-30,100.0,237,At Risk / Churn
+CUST-0117,Carlos Muñoz Castro,Valladolid,ESTANDAR,39,1,431.36,431.36,2026-01-14,100.0,312,At Risk / Churn
+CUST-0877,Sergio Rodríguez Fernández,Valencia,ESTANDAR,56,3,248.35,82.78,2026-10-13,66.67,40,Regular
+CUST-0359,Rubén Alonso Pérez,Sevilla,SIN_SEGMENTO,30,2,69.95,34.98,2026-05-22,100.0,184,At Risk / Churn
+CUST-0735,David Álvarez Martín,Madrid,BASICO,63,3,532.37,177.46,2026-11-05,33.33,17,Regular
+CUST-0454,Francisco Navarro López,Barcelona,BASICO,34,5,427.14,85.43,2026-11-20,100.0,2,Regular
+CUST-0681,Daniel Díaz,Barcelona,ESTANDAR,32,6,1754.08,292.35,2026-11-12,50.0,10,Loyal High-Value
+CUST-0641,Iván Sánchez,Barcelona,BASICO,33,1,12.81,12.81,2026-08-21,100.0,93,Regular
+CUST-0112,Carmen Torres Sánchez,Palma,BASICO,57,1,158.85,158.85,2026-01-04,100.0,322,At Risk / Churn
+CUST-0973,Cristina Serrano Ruiz,Zaragoza,ESTANDAR,48,1,14.56,14.56,2026-03-18,100.0,249,At Risk / Churn
+CUST-1511,Miguel Gutiérrez,Sevilla,BASICO,45,4,470.16,117.54,2026-11-01,50.0,21,Regular
+CUST-0227,Ana Muñoz Alonso,Málaga,ESTANDAR,34,1,134.7,134.7,2026-02-26,100.0,269,At Risk / Churn
+CUST-0557,Inés Rodríguez Martínez,Málaga,BASICO,52,1,43.69,43.69,2026-06-20,0.0,155,At Risk / Churn
+CUST-1063,Sara Fernández Blanco,Madrid,ESTANDAR,24,1,103.77,103.77,2025-12-05,100.0,352,At Risk / Churn
+CUST-0107,Marta Muñoz Álvarez,Madrid,SIN_SEGMENTO,31,1,239.67,239.67,2026-09-12,100.0,71,Regular
+CUST-0093,Nuria Sánchez Blanco,Madrid,BASICO,23,1,37.83,37.83,2026-06-21,100.0,154,At Risk / Churn
+CUST-0924,Manuel López Ramírez,Madrid,ESTANDAR,57,1,324.24,324.24,2026-10-31,100.0,22,Regular
+CUST-1866,Inés Álvarez,Barcelona,ESTANDAR,38,1,15.05,15.05,2026-06-28,100.0,147,At Risk / Churn
+CUST-1328,Joaquín Sánchez,Barcelona,BASICO,48,1,23.41,23.41,2026-02-27,100.0,268,At Risk / Churn
+CUST-0087,Adrián Martín,Málaga,SIN_SEGMENTO,38,1,54.37,54.37,2026-01-29,100.0,297,At Risk / Churn
+CUST-0320,Javier Álvarez Molina,Valencia,BASICO,,26,2321.51,89.29,2026-11-17,88.0,5,Champion
+CUST-0091,Álvaro Muñoz Rodríguez,Madrid,VIP,,4,1167.18,291.8,2026-03-12,75.0,255,At Risk / Churn
+CUST-1706,Paula Vázquez Ramírez,Barcelona,ESTANDAR,,21,1909.95,90.95,2026-11-13,95.24,9,Champion
+CUST-1273,Laura Gómez,Valencia,ESTANDAR,,12,903.22,75.27,2026-10-10,91.67,43,Regular
+CUST-1323,Sergio Fernández,Barcelona,BASICO,,7,696.44,99.49,2026-10-26,100.0,27,Regular
+CUST-1921,Manuel Gutiérrez,Bilbao,BASICO,,69,7652.71,110.91,2026-11-19,85.07,3,Champion
+CUST-1478,Paula Ruiz,Madrid,ESTANDAR,,3,107.46,35.82,2026-09-20,100.0,63,Regular
+CUST-1357,,Madrid,ESTANDAR,25,5,497.99,99.6,2026-03-05,100.0,262,At Risk / Churn
+CUST-0842,,Valencia,BASICO,51,6,609.8,101.63,2026-10-28,66.67,25,Regular
+CUST-1734,Carlos Castro,Barcelona,BASICO,,7,699.67,99.95,2026-07-18,71.43,127,At Risk / Churn
+CUST-1288,Rocío González,Bilbao,BASICO,,13,2906.51,223.58,2026-10-16,69.23,37,Champion
+CUST-0573,Álvaro González Ramos,Madrid,ESTANDAR,,5,359.0,71.8,2026-07-26,100.0,119,Regular
+CUST-0926,Sara Castro Muñoz,Bilbao,BASICO,,3,292.83,97.61,2026-09-02,100.0,81,Regular
+CUST-1224,Iván Gómez,Palma,BASICO,,8,444.57,55.57,2026-11-17,100.0,5,Regular
+CUST-0631,Paula Molina,Valencia,VIP,,5,523.81,104.76,2026-10-13,100.0,40,Regular
+CUST-0033,Pablo Pérez,Sevilla,ESTANDAR,,27,3463.1,128.26,2026-11-21,88.0,1,Champion
+CUST-0291,David Torres,Madrid,ESTANDAR,,5,339.35,67.87,2026-10-17,100.0,36,Regular
+CUST-0369,Joaquín García Ortega,Bilbao,ESTANDAR,,3,566.98,188.99,2026-07-22,100.0,123,At Risk / Churn
+CUST-1827,Laura Rodríguez Ortega,Madrid,BASICO,,8,743.39,92.92,2026-08-11,87.5,103,Regular
+CUST-0739,Laura Gil Hernández,Barcelona,BASICO,,24,3534.69,147.28,2026-11-14,87.5,8,Champion
+CUST-1849,María Navarro Castro,Barcelona,ESTANDAR,,7,1254.74,179.25,2026-10-23,85.71,30,Regular
+CUST-0489,,Barcelona,ESTANDAR,51,8,478.79,59.85,2026-11-15,75.0,7,Regular
+CUST-0859,Laura Sánchez Sánchez,Madrid,BASICO,,3,292.2,97.4,2026-04-07,66.67,229,At Risk / Churn
+CUST-1727,Antonio Navarro,Barcelona,ESTANDAR,,6,6026.0,1004.33,2026-11-04,66.67,18,Loyal High-Value
+CUST-1798,María Navarro,Barcelona,ESTANDAR,,3,186.83,62.28,2026-09-05,100.0,78,Regular
+CUST-1824,Cristina Pérez Ruiz,Barcelona,BASICO,,6,774.1,129.02,2026-09-26,83.33,57,Regular
+CUST-0032,Sergio Hernández Serrano,Barcelona,BASICO,,4,667.41,166.85,2026-10-16,100.0,37,Regular
+CUST-0224,Sergio Martínez,Barcelona,BASICO,,6,761.04,126.84,2026-09-09,83.33,74,Regular
+CUST-1783,Nuria Díaz,Zaragoza,ESTANDAR,,11,1989.9,180.9,2026-10-10,90.91,43,Champion
+CUST-0163,,Madrid,ESTANDAR,,6,759.04,126.51,2026-10-14,100.0,39,Regular
+CUST-0065,,Barcelona,ESTANDAR,28,5,3660.6,732.12,2026-11-20,75.0,2,Loyal High-Value
+CUST-1665,Miguel López,Barcelona,ESTANDAR,,6,695.27,115.88,2026-11-01,100.0,21,Regular
+CUST-1258,Francisco Romero,Madrid,SIN_SEGMENTO,,2,115.23,57.62,2026-09-11,100.0,72,Regular
+CUST-0693,Irene Vázquez Gutiérrez,Valladolid,ESTANDAR,,2,305.6,152.8,2025-12-03,100.0,354,At Risk / Churn
+CUST-0090,Marta García Martín,Madrid,BASICO,,1,9.58,9.58,2026-04-04,100.0,232,At Risk / Churn
