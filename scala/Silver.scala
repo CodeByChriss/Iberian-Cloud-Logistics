@@ -1,3 +1,5 @@
+// SILVER en Scala (solo DataFrames): lee Bronze, limpia, se queda con la última versión y valida.
+// Lo inválido simplemente NO pasa a Silver (no hay cuarentena). Se lanza con jobs/run_silver.sh
 import org.apache.spark.sql.{Column, DataFrame}
 import org.apache.spark.sql.functions._
 import org.apache.spark.sql.expressions.Window
@@ -8,14 +10,16 @@ val base = sys.env.getOrElse("BASE_PATH", "/data")
 def readTable(layer: String, name: String): DataFrame = spark.read.format(fmt).load(s"$base/lakehouse/$layer/$name")
 def writeTable(df: DataFrame, layer: String, name: String): Unit = df.write.format(fmt).mode("overwrite").save(s"$base/lakehouse/$layer/$name")
 def tableExists(layer: String, name: String): Boolean = scala.util.Try(readTable(layer, name)).isSuccess
+// ===== IO_END =====
 
 spark.conf.set("spark.sql.shuffle.partitions", "4")
 spark.conf.set("spark.sql.legacy.timeParserPolicy", "CORRECTED")   // fecha mal formateada -> null (no error)
 spark.conf.set("spark.sql.ansi.enabled", "false")                  // cast inválido -> null (no error)
 
-// Opciones que entendemos como nulos
+// ---------------------------------------------------------------- Utilidades
 val nullTokens = Seq("", "null", "none", "n/a", "na", "#n/a", "nan", "-", "--", "s/d", "sin dato")
 
+// trim + "nulos disfrazados" (N/A, -, '') -> null de verdad
 def cleanNull(c: Column): Column = {
   val t = trim(c)
   when(lower(t).isin(nullTokens: _*), lit(null).cast("string")).otherwise(t)
@@ -29,7 +33,7 @@ def keyOf(s: String): String =
   s.toLowerCase.map(ch => "áéíóúüñ".indexOf(ch) match { case -1 => ch; case i => "aeiouun"(i) })
    .filter(ch => (ch >= 'a' && ch <= 'z') || (ch >= '0' && ch <= '9'))
 
-// valor a partir de sinónimos, tolerando erratas (distancia de Levenshtein)
+// valor canónico a partir de sinónimos, tolerando erratas (distancia de Levenshtein)
 def canon(c: Column, synonyms: Seq[(String, Seq[String])], default: String): Column = {
   val key = normKey(cleanNull(c))
   val conds = for ((canonical, syns) <- synonyms; s <- syns) yield {
@@ -73,7 +77,7 @@ def latestPerKey(df: DataFrame, key: String, tsCol: String, tieCols: String*): D
     .filter("_rn = 1").drop("_rn")
 }
 
-// Catálogos (conocimiento de negocio)
+// ---------------------------------------------------------------- Catálogos (conocimiento de negocio)
 val citySyn = Seq("Madrid" -> Seq("madrid"), "Barcelona" -> Seq("barcelona"), "Valencia" -> Seq("valencia"),
   "Sevilla" -> Seq("sevilla"), "Bilbao" -> Seq("bilbao"), "Zaragoza" -> Seq("zaragoza"), "Málaga" -> Seq("malaga"),
   "Palma" -> Seq("palma", "palma de mallorca"), "Valladolid" -> Seq("valladolid"))
@@ -90,7 +94,7 @@ val statusSyn   = Seq("DELIVERED" -> Seq("delivered", "entregado", "entregada"),
 
 val emailRe = "^[a-z0-9._%+\\-]+@[a-z0-9\\-]+(\\.[a-z0-9\\-]+)*\\.[a-z]{2,}$"
 
-// CLIENTES
+// ---------------------------------------------------------------- CLIENTES
 def cleanCustomers(raw: DataFrame): DataFrame = {
   val isTest = lower(coalesce(col("full_name"), lit(""))).contains("test") ||
                lower(coalesce(col("email"), lit(""))).startsWith("test@")
@@ -120,7 +124,7 @@ def cleanCustomers(raw: DataFrame): DataFrame = {
     .withColumn("processed_at", current_timestamp())
 }
 
-// PEDIDOS
+// ---------------------------------------------------------------- PEDIDOS
 def cleanOrders(raw: DataFrame, customers: DataFrame): DataFrame = {
   val delivered = col("delivery_status").isin("DELIVERED", "RETURNED")
   val n = raw
@@ -165,11 +169,11 @@ def cleanOrders(raw: DataFrame, customers: DataFrame): DataFrame = {
             "actual_delivery_days", "actual_days_imputed", "delay_days", "is_on_time", "updated_at")
 }
 
-// Ejecución
+// ---------------------------------------------------------------- Ejecución
 val bronzeCustomers = readTable("bronze", "customers")
 val bronzeOrders = {
   val b = readTable("bronze", "orders")                                    // histórico + lo llegado por streaming
-  if (tableExists("bronze", "orders_stream")) b.unionByName(readTable("bronze", "orders_stream")) else b
+  if (tableExists("bronze", "orders_stream")) b.unionByName(readTable("bronze", "orders_stream"), allowMissingColumns = true) else b
 }
 
 writeTable(cleanCustomers(bronzeCustomers), "silver", "customers")
