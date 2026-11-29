@@ -10,12 +10,20 @@
 ![Docker](https://img.shields.io/badge/Docker-cl%C3%BAster%20Spark-2496ED?logo=docker&logoColor=white)
 ![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-Trial-117865?logo=microsoft&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-web-F2C811?logo=powerbi&logoColor=black)
+![Fabric Apps](https://img.shields.io/badge/Fabric%20Apps-Rayfin%20SDK-117865?logo=microsoft&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-app%20web-3178C6?logo=typescript&logoColor=white)
+![SQL analytics endpoint](https://img.shields.io/badge/SQL%20analytics%20endpoint-Lakehouse-0078D4)
 
 Pipeline de **Big Data** con arquitectura **Medallion** (Bronze → Silver → Gold) sobre datos de e-commerce y logística muy sucios, con **ingesta en tiempo real**, tres **data marts** y un **dashboard en Power BI web**. Se desarrolla y prueba en un clúster Spark en **Docker** y se lleva a **Microsoft Fabric**.
 
-![(Captura principal del proyecto: el dashboard de Power BI, página Comercial)](images/Iberian_ComercialDashboard.png)
+<p align="center">
+  <img src="images/Iberian_ComercialDashboard.png" alt="Captura principal del proyecto: el dashboard de Power BI, página Comercial" width="500" />
+  <img src="images/Iberian_AppSales.png" alt="Descripción 2" width="400" />
+</p>
 
 </div>
+
+>La guía completa, con el código explicado paso a paso, está en [`IberianCloudLogistics.pdf`](IberianCloudLogistics.pdf).
 
 ## Qué hace
 
@@ -48,6 +56,7 @@ Apache Spark 3.5 (PySpark y Scala) · Delta Lake · Docker Compose · Microsoft 
 │   └── run_silver.sh · run_all.sh
 ├── scala/Silver.scala          capa Silver: toda la limpieza
 ├── fabric/                     notebook para Microsoft Fabric
+├── Iberian_App/                Fabric App
 └── data/                       datos y lakehouse generados
 ```
 
@@ -134,6 +143,25 @@ python fabric/build_fabric_notebook.py
 
 > **Cuenta:** Fabric y Power BI web piden una cuenta de trabajo o de centro educativo; un correo personal no vale directamente. La prueba gratuita dura 60 días. Los CSV de `data/export_bi/` permiten rehacer el dashboard aunque caduque la prueba.
 
+## Fabric App
+
+Además del dashboard, los tres data marts Gold se consumen desde una **Fabric App** (SDK Rayfin, TypeScript) desplegada en el mismo workspace de Microsoft Fabric. La app lee las tablas `gold_dm_*` del Lakehouse a través de su **SQL analytics endpoint** con el conector `fabric-sqlanalytics` (solo lectura) y las muestra en tres páginas, igual que el informe de Power BI.
+
+| Página | Tabla Gold | Qué muestra |
+|---|---|---|
+| Ventas | `gold_dm_sales_performance` | Facturación, pedidos y ticket medio por ciudad y mes |
+| Logística | `gold_dm_logistics_sla` | Rendimiento y retrasos por transportista |
+| Clientes | `gold_dm_customer_360_rfm` | Segmentos RFM y clientes en riesgo |
+
+### Ventas
+![(Página de Ventas de la Fabric App: tarjetas de facturación y pedidos, y gráficos por ciudad y mes)](images/Iberian_AppSales.png)
+
+### Logística
+![(Página de Logística de la Fabric App: SLA y retraso medio por transportista)](images/Iberian_AppLogistics.png)
+
+### Clientes
+![(Página de Clientes de la Fabric App: reparto por segmento RFM y clientes en riesgo)](images/Iberian_AppCustomer.png)
+
 ## Plan de producción
 
 1. **Desarrollo y pruebas** en Docker, con el generador de datos.
@@ -143,10 +171,6 @@ python fabric/build_fabric_notebook.py
 5. **Operación:** Monitor hub, `OPTIMIZE` periódico y alerta si sube el porcentaje de filas descartadas.
 
 `datagen.py` no se despliega: solo simula la fuente. En producción, la lectura del streaming se sustituye por Kafka, Event Hubs o un Eventstream sin tocar el resto.
-
-## Documentación
-
-La guía completa, con el código explicado paso a paso, está en [`IberianCloudLogistics.pdf`](IberianCloudLogistics.pdf).
 
 ## Limitaciones
 
