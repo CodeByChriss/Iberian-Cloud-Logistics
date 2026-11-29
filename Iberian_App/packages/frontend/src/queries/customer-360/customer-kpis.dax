@@ -1,0 +1,8 @@
+EVALUATE
+ROW(
+  "TotalCustomers", COUNTROWS('gold_dm_customer_360_rfm'),
+  "TotalLTV", SUM('gold_dm_customer_360_rfm'[monetary_ltv]),
+  "AvgTicket", AVERAGE('gold_dm_customer_360_rfm'[avg_ticket]),
+  "AvgOnTimePct", AVERAGE('gold_dm_customer_360_rfm'[customer_on_time_experience_pct]),
+  "AvgRecencyDays", AVERAGE('gold_dm_customer_360_rfm'[recency_days])
+)

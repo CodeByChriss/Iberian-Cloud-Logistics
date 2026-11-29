@@ -1,0 +1,21 @@
+EVALUATE
+TOPN(
+  500,
+  CALCULATETABLE(
+    SELECTCOLUMNS(
+      'gold_dm_logistics_sla',
+      "Carrier", 'gold_dm_logistics_sla'[carrier],
+      "City", 'gold_dm_logistics_sla'[city],
+      "DeliveryStatus", 'gold_dm_logistics_sla'[delivery_status],
+      "TotalShipments", 'gold_dm_logistics_sla'[total_shipments],
+      "MeasuredShipments", 'gold_dm_logistics_sla'[sla_measured_shipments],
+      "OnTimePct", 'gold_dm_logistics_sla'[sla_on_time_pct],
+      "AvgPromisedDays", 'gold_dm_logistics_sla'[avg_promised_days],
+      "AvgActualDays", 'gold_dm_logistics_sla'[avg_actual_days],
+      "AvgDelayDays", 'gold_dm_logistics_sla'[avg_delay_days],
+      "AvgShippingCost", 'gold_dm_logistics_sla'[avg_shipping_cost]
+    )
+  ),
+  [TotalShipments], DESC
+)
+ORDER BY [TotalShipments] DESC

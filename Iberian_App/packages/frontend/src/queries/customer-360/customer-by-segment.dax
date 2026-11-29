@@ -1,0 +1,8 @@
+EVALUATE
+SUMMARIZECOLUMNS(
+  'gold_dm_customer_360_rfm'[segment],
+  "Customers", COUNTROWS('gold_dm_customer_360_rfm'),
+  "TotalLTV", SUM('gold_dm_customer_360_rfm'[monetary_ltv]),
+  "AvgOnTimePct", AVERAGE('gold_dm_customer_360_rfm'[customer_on_time_experience_pct])
+)
+ORDER BY [TotalLTV] DESC

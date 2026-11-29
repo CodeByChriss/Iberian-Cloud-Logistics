@@ -1,0 +1,13 @@
+{
+  "mark": { "type": "bar", "cornerRadiusEnd": 4 },
+  "encoding": {
+    "y": { "field": "ProductCategory", "type": "nominal", "sort": "-x", "title": null },
+    "x": { "field": "GrossRevenue", "type": "quantitative", "title": "Gross Revenue (€)" },
+    "tooltip": [
+      { "field": "ProductCategory", "type": "nominal", "title": "Category" },
+      { "field": "GrossRevenue", "type": "quantitative", "title": "Gross Revenue (€)" },
+      { "field": "BilledAmount", "type": "quantitative", "title": "Billed Amount (€)" },
+      { "field": "UnitsSold", "type": "quantitative", "title": "Units Sold" }
+    ]
+  }
+}

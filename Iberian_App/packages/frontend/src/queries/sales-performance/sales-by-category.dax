@@ -1,0 +1,8 @@
+EVALUATE
+SUMMARIZECOLUMNS(
+  'gold_dm_sales_performance'[product_category],
+  "GrossRevenue", SUM('gold_dm_sales_performance'[total_gross_revenue]),
+  "BilledAmount", SUM('gold_dm_sales_performance'[total_billed_amount]),
+  "UnitsSold", SUM('gold_dm_sales_performance'[total_units_sold])
+)
+ORDER BY [GrossRevenue] DESC

@@ -11,6 +11,8 @@ services:
       enabled: false
     allowedRedirectUris:
       - http://localhost:5173
+      - http://127.0.0.1:5173
+      - https://ivory-dune-292a4e563c-spaincentral.webapp.fabricapps.net
   data:
     enabled: false
     path: packages/data
@@ -24,3 +26,27 @@ services:
     assetAccess: protected
     embedded:
       only: false
+  storage:
+    enabled: false
+  functions:
+    enabled: false
+connectors:
+  - name: iberian_lakehouse
+    config:
+      workspaceId: 71e089a2-f29e-432f-855b-9754efd8abac
+      itemId: f00a3440-2d51-447a-9598-be47cfaf4829
+    auth:
+      type: application
+    operations:
+      - name: read
+    type: fabric-sqlanalytics
+  - name: iberian_gold
+    type: fabric-semanticmodel
+    config:
+      workspaceId: 71e089a2-f29e-432f-855b-9754efd8abac
+      itemId: 5de44a54-7945-4a3f-85f9-4a6981dae66b
+    auth:
+      type: delegated
+    version: "1"
+    operations:
+      - name: executeQuery

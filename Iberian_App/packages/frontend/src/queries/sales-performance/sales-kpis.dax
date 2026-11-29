@@ -1,0 +1,11 @@
+EVALUATE
+ROW(
+  "TotalGrossRevenue", SUM('gold_dm_sales_performance'[total_gross_revenue]),
+  "TotalBilledAmount", SUM('gold_dm_sales_performance'[total_billed_amount]),
+  "TotalOrders", SUM('gold_dm_sales_performance'[total_orders]),
+  "TotalUnitsSold", SUM('gold_dm_sales_performance'[total_units_sold]),
+  "AvgOrderTicket", DIVIDE(
+    SUM('gold_dm_sales_performance'[total_billed_amount]),
+    SUM('gold_dm_sales_performance'[total_orders])
+  )
+)

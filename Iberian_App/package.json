@@ -21,8 +21,8 @@
   "scripts": {
     "dev": "rayfin dev",
     "dev:frontend": "npm run -w @rayfin-app/frontend dev",
-    "build": "npm run -w @rayfin-app/shared build && npm run -w @rayfin-app/data build && npm run -w @rayfin-app/frontend build",
-    "build:fabric": "npm run -w @rayfin-app/shared build && npm run -w @rayfin-app/data build && npm run -w @rayfin-app/frontend build:fabric",
+    "build": "npm run -w @rayfin-app/data build && npm run -w @rayfin-app/frontend build",
+    "build:fabric": "npm run -w @rayfin-app/data build && npm run -w @rayfin-app/frontend build:fabric",
     "lint": "npm run -w @rayfin-app/frontend lint",
     "preview": "npm run -w @rayfin-app/frontend preview",
     "test": "npm run -w @rayfin-app/frontend test",
@@ -30,11 +30,29 @@
     "typecheck": "tsc -b",
     "pack:add": "node scripts/scaffold.mjs",
     "test:template": "node scripts/run-template-tests.mjs",
-    "rayfin:up": "rayfin up"
+    "rayfin:up": "rayfin up",
+    "schema:sql": "fabric-app-semantic-model-tools query-schema",
+    "schema:refresh": "fabric-app-semantic-model-tools query-schema --refresh",
+    "validate:visual": "node scripts/validate-visual.mjs",
+    "validate:visual:preview": "node scripts/validate-visual.mjs --allow-incomplete"
   },
   "devDependencies": {
     "@microsoft/rayfin-cli": "^2.0.1",
     "@microsoft/rayfin-guide": "^2.0.1",
     "typescript": "~6.0.2"
-  }
+  },
+  "dependencies": {
+    "@microsoft/rayfin-connector-fabric-graphql": "^2.0.1",
+    "@microsoft/rayfin-connectors": "^2.0.1"
+  },
+  "rayfinScriptBases": {
+    "build": "npm run -w @rayfin-app/data build && npm run -w @rayfin-app/frontend build",
+    "build:fabric": "npm run -w @rayfin-app/data build && npm run -w @rayfin-app/frontend build:fabric",
+    "typecheck": "tsc -b"
+  },
+  "rayfinPacks": [
+    "analytics",
+    "connectors",
+    "visuals"
+  ]
 }

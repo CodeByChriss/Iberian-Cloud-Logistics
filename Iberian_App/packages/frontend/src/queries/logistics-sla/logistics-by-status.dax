@@ -1,0 +1,8 @@
+EVALUATE
+SUMMARIZECOLUMNS(
+  'gold_dm_logistics_sla'[delivery_status],
+  "TotalShipments", SUM('gold_dm_logistics_sla'[total_shipments]),
+  "MeasuredShipments", SUM('gold_dm_logistics_sla'[sla_measured_shipments]),
+  "AvgDelayDays", AVERAGE('gold_dm_logistics_sla'[avg_delay_days])
+)
+ORDER BY [TotalShipments] DESC

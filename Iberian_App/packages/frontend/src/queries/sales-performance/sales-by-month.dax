@@ -1,0 +1,8 @@
+EVALUATE
+SUMMARIZECOLUMNS(
+  'gold_dm_sales_performance'[year_month],
+  "GrossRevenue", SUM('gold_dm_sales_performance'[total_gross_revenue]),
+  "BilledAmount", SUM('gold_dm_sales_performance'[total_billed_amount]),
+  "TotalOrders", SUM('gold_dm_sales_performance'[total_orders])
+)
+ORDER BY 'gold_dm_sales_performance'[year_month] ASC

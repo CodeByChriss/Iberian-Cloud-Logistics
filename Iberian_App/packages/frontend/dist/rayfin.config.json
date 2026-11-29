@@ -1,0 +1,8 @@
+{
+  "apiUrl": "https://spaincentral.pbidedicated.windows.net/v1/tenants/68519e48-83f3-435f-a38a-1a7aa77ba987/workspaces/71e089a2-f29e-432f-855b-9754efd8abac/appbackends/335b105b-3d4b-43e0-b752-9fabcc8fb31e/BaaSService/",
+  "publishableKey": "pk-XSlrYUNrg9whTb0I10cT",
+  "workspaceId": "71e089a2-f29e-432f-855b-9754efd8abac",
+  "itemId": "335b105b-3d4b-43e0-b752-9fabcc8fb31e",
+  "portalUrl": "https://app.fabric.microsoft.com",
+  "tenantId": "68519e48-83f3-435f-a38a-1a7aa77ba987"
+}

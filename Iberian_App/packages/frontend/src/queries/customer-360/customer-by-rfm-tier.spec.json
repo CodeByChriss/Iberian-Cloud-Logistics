@@ -1,0 +1,13 @@
+{
+  "mark": { "type": "bar", "cornerRadiusEnd": 4 },
+  "encoding": {
+    "y": { "field": "RfmTier", "type": "nominal", "sort": "-x", "title": null },
+    "x": { "field": "TotalLTV", "type": "quantitative", "title": "Total LTV (€)" },
+    "tooltip": [
+      { "field": "RfmTier", "type": "nominal", "title": "RFM Tier" },
+      { "field": "Customers", "type": "quantitative", "title": "Customers" },
+      { "field": "TotalLTV", "type": "quantitative", "title": "Total LTV (€)" },
+      { "field": "AvgTicket", "type": "quantitative", "title": "Avg Ticket (€)" }
+    ]
+  }
+}

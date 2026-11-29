@@ -1,0 +1,13 @@
+{
+  "mark": { "type": "bar", "cornerRadiusEnd": 4 },
+  "encoding": {
+    "x": { "field": "Segment", "type": "nominal", "sort": "-y", "title": null, "axis": { "labelAngle": 0 } },
+    "y": { "field": "Customers", "type": "quantitative", "title": "Customers" },
+    "tooltip": [
+      { "field": "Segment", "type": "nominal", "title": "Segment" },
+      { "field": "Customers", "type": "quantitative", "title": "Customers" },
+      { "field": "TotalLTV", "type": "quantitative", "title": "Total LTV (€)" },
+      { "field": "AvgOnTimePct", "type": "quantitative", "title": "On-Time Exp %" }
+    ]
+  }
+}

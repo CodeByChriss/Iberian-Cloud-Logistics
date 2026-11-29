@@ -1,0 +1,12 @@
+{
+  "mark": { "type": "bar", "cornerRadiusEnd": 4 },
+  "encoding": {
+    "x": { "field": "DeliveryStatus", "type": "nominal", "sort": "-y", "title": null, "axis": { "labelAngle": -20 } },
+    "y": { "field": "TotalShipments", "type": "quantitative", "title": "Total Shipments" },
+    "tooltip": [
+      { "field": "DeliveryStatus", "type": "nominal", "title": "Delivery Status" },
+      { "field": "TotalShipments", "type": "quantitative", "title": "Total Shipments" },
+      { "field": "MeasuredShipments", "type": "quantitative", "title": "SLA Measured" }
+    ]
+  }
+}

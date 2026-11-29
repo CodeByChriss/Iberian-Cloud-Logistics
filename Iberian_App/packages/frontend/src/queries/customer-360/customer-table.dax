@@ -1,0 +1,23 @@
+EVALUATE
+TOPN(
+  500,
+  CALCULATETABLE(
+    SELECTCOLUMNS(
+      'gold_dm_customer_360_rfm',
+      "CustomerID", 'gold_dm_customer_360_rfm'[customer_id],
+      "FullName", 'gold_dm_customer_360_rfm'[full_name],
+      "City", 'gold_dm_customer_360_rfm'[city],
+      "Segment", 'gold_dm_customer_360_rfm'[segment],
+      "RFMTier", 'gold_dm_customer_360_rfm'[rfm_tier],
+      "Age", 'gold_dm_customer_360_rfm'[age],
+      "FrequencyOrders", 'gold_dm_customer_360_rfm'[frequency_orders],
+      "MonetaryLTV", 'gold_dm_customer_360_rfm'[monetary_ltv],
+      "AvgTicket", 'gold_dm_customer_360_rfm'[avg_ticket],
+      "RecencyDays", 'gold_dm_customer_360_rfm'[recency_days],
+      "OnTimeExperiencePct", 'gold_dm_customer_360_rfm'[customer_on_time_experience_pct],
+      "LastOrderDate", 'gold_dm_customer_360_rfm'[last_order_date]
+    )
+  ),
+  [MonetaryLTV], DESC
+)
+ORDER BY [MonetaryLTV] DESC

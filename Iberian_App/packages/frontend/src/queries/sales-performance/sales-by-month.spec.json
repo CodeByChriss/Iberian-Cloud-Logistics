@@ -1,0 +1,13 @@
+{
+  "mark": { "type": "line", "point": true, "strokeWidth": 2.5 },
+  "encoding": {
+    "x": { "field": "YearMonth", "type": "ordinal", "title": null, "axis": { "labelAngle": -30 } },
+    "y": { "field": "GrossRevenue", "type": "quantitative", "title": "Gross Revenue (€)" },
+    "tooltip": [
+      { "field": "YearMonth", "type": "ordinal", "title": "Month" },
+      { "field": "GrossRevenue", "type": "quantitative", "title": "Gross Revenue (€)" },
+      { "field": "BilledAmount", "type": "quantitative", "title": "Billed Amount (€)" },
+      { "field": "TotalOrders", "type": "quantitative", "title": "Orders" }
+    ]
+  }
+}

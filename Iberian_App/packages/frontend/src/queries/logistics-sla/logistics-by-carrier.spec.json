@@ -1,0 +1,14 @@
+{
+  "mark": { "type": "bar", "cornerRadiusEnd": 4 },
+  "encoding": {
+    "y": { "field": "Carrier", "type": "nominal", "sort": "-x", "title": null },
+    "x": { "field": "AvgOnTimePct", "type": "quantitative", "title": "SLA On-Time %", "scale": { "domain": [0, 100] } },
+    "tooltip": [
+      { "field": "Carrier", "type": "nominal", "title": "Carrier" },
+      { "field": "AvgOnTimePct", "type": "quantitative", "title": "SLA On-Time %" },
+      { "field": "TotalShipments", "type": "quantitative", "title": "Shipments" },
+      { "field": "AvgDelayDays", "type": "quantitative", "title": "Avg Delay (Days)" },
+      { "field": "AvgShippingCost", "type": "quantitative", "title": "Avg Cost (€)" }
+    ]
+  }
+}

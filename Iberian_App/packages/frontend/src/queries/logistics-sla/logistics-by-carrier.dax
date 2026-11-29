@@ -1,0 +1,12 @@
+EVALUATE
+SUMMARIZECOLUMNS(
+  'gold_dm_logistics_sla'[carrier],
+  "TotalShipments", SUM('gold_dm_logistics_sla'[total_shipments]),
+  "AvgOnTimePct", DIVIDE(
+    SUMX('gold_dm_logistics_sla', 'gold_dm_logistics_sla'[sla_on_time_pct] * 'gold_dm_logistics_sla'[sla_measured_shipments]),
+    SUM('gold_dm_logistics_sla'[sla_measured_shipments])
+  ),
+  "AvgDelayDays", AVERAGE('gold_dm_logistics_sla'[avg_delay_days]),
+  "AvgShippingCost", AVERAGE('gold_dm_logistics_sla'[avg_shipping_cost])
+)
+ORDER BY [TotalShipments] DESC

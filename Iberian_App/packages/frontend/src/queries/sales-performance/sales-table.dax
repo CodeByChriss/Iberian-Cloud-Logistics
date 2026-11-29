@@ -1,0 +1,20 @@
+EVALUATE
+TOPN(
+  500,
+  CALCULATETABLE(
+    SELECTCOLUMNS(
+      'gold_dm_sales_performance',
+      "YearMonth", 'gold_dm_sales_performance'[year_month],
+      "City", 'gold_dm_sales_performance'[city],
+      "Segment", 'gold_dm_sales_performance'[segment],
+      "ProductCategory", 'gold_dm_sales_performance'[product_category],
+      "TotalOrders", 'gold_dm_sales_performance'[total_orders],
+      "TotalUnitsSold", 'gold_dm_sales_performance'[total_units_sold],
+      "TotalGrossRevenue", 'gold_dm_sales_performance'[total_gross_revenue],
+      "TotalBilledAmount", 'gold_dm_sales_performance'[total_billed_amount],
+      "AvgOrderTicket", 'gold_dm_sales_performance'[avg_order_ticket]
+    )
+  ),
+  [TotalGrossRevenue], DESC
+)
+ORDER BY [YearMonth] DESC, [TotalGrossRevenue] DESC

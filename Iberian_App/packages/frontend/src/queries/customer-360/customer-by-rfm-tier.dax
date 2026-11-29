@@ -1,0 +1,8 @@
+EVALUATE
+SUMMARIZECOLUMNS(
+  'gold_dm_customer_360_rfm'[rfm_tier],
+  "Customers", COUNTROWS('gold_dm_customer_360_rfm'),
+  "TotalLTV", SUM('gold_dm_customer_360_rfm'[monetary_ltv]),
+  "AvgTicket", AVERAGE('gold_dm_customer_360_rfm'[avg_ticket])
+)
+ORDER BY [TotalLTV] DESC
