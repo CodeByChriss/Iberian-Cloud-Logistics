@@ -1,0 +1,47 @@
+# Logs
+Iberian_App/logs
+Iberian_App/*.log
+Iberian_App/npm-debug.log*
+
+# Dependencies
+Iberian_App/node_modules
+
+# Build output
+Iberian_App/dist
+Iberian_App/*.tsbuildinfo
+Iberian_App/.vite
+Iberian_App/coverage
+
+# Written by the plugin's legacy `connect semantic model` flow. Apps built from
+# this template reach a model through a connector and never generate it, but the
+# plugin can still write it into an app that used that flow.
+Iberian_App/packages/frontend/src/fabric.generated.ts
+
+# Local function host settings may contain developer-only secrets
+Iberian_App/packages/functions/local.settings.json
+
+# Generated deployment and environment state
+Iberian_App/.env.local
+Iberian_App/rayfin/.env
+Iberian_App/rayfin/.env.secrets
+Iberian_App/rayfin/.deployments.json
+Iberian_App/packages/functions/deploymentdata.json
+
+# Added by Rayfin CLI
+Iberian_App/yarn-debug.log*
+Iberian_App/yarn-error.log*
+Iberian_App/pnpm-debug.log*
+Iberian_App/lerna-debug.log*
+Iberian_App/dist-ssr
+Iberian_App/*.local
+Iberian_App/rayfin/.env*
+Iberian_App/rayfin/.*.tmp
+Iberian_App/rayfin/.temp/
+Iberian_App/rayfin.config.json
+Iberian_App/.idea
+Iberian_App/.DS_Store
+Iberian_App/*.suo
+Iberian_App/*.ntvs*
+Iberian_App/*.njsproj
+Iberian_App/*.sln
+Iberian_App/*.sw?
