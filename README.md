@@ -17,8 +17,8 @@
 Pipeline de **Big Data** con arquitectura **Medallion** (Bronze → Silver → Gold) sobre datos de e-commerce y logística muy sucios, con **ingesta en tiempo real**, tres **data marts** y un **dashboard en Power BI web**. Se desarrolla y prueba en un clúster Spark en **Docker** y se lleva a **Microsoft Fabric**.
 
 <p align="center">
-  <img src="images/Iberian_ComercialDashboard.png" alt="Captura principal del proyecto: el dashboard de Power BI, página Comercial" width="500" />
-  <img src="images/Iberian_AppSales.png" alt="Descripción 2" width="400" />
+  <img src="images/Iberian_ComercialDashboard.png" alt="Captura principal del proyecto: el dashboard de Power BI, página Comercial" width="400" />
+  <img src="images/Iberian_AppSales.png" alt="Página de Ventas de la Fabric App: tarjetas de facturación y pedidos, y gráficos por ciudad y mes" width="400" />
 </p>
 
 </div>
